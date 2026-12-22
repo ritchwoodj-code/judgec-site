@@ -429,3 +429,8 @@ footer .large-button-text, .footer-wrap .large-button-text { white-space: nowrap
 @media screen and (max-width: 991px) {
   .jc-fields-how { border-top: 1px solid rgba(0,0,0,.12); padding-top: 24px; }
 }
+
+/* Blog card titles: block, not inline-flex, so the split-text word spans keep their spaces and wrap (tester Recheck 2) */
+a.blog-post-link { display: block; min-height: 44px; }
+/* Open phone menu: the Book button stands out from the dark panel */
+[data-nav-menu-open] .nav-button-wrap .large-button { background-color: #ff6a13; color: #1b1b1d; }
