@@ -409,3 +409,13 @@ a.blog-post-link { display: inline-flex; align-items: center; min-height: 44px; 
 /* Demo: the Missed cross reads on its dark chip (light icon, orange chip) */
 .pricing-point-wrap.lite-brown .pricing-point-icon-wrap { background-color: #ff6a13; }
 .pricing-point-wrap.lite-brown .pricing-point-icon-wrap img { filter: brightness(0) invert(1); }
+/* Footer brand column: the logo sits at the column's top-left, level with the Pages and More titles */
+.jc-footer-brand .footer-logo-wrap { justify-content: flex-start; width: auto; max-width: none; padding: 0; border-bottom: 0; min-height: 44px; }
+
+/* Header CTA at normal button size (Joseph, 21 Dec 2026: "the book failure audit is huge") */
+.nav-button-wrap { display: flex; align-items: center; padding: 0 24px; }
+.nav-button-wrap .large-button { padding: 12px 22px; min-height: 0; height: auto; }
+.nav-button-wrap .large-button-text { white-space: nowrap; }
+.nav-button-wrap .large-button-icon-wrap { margin-left: 10px; }
+footer .large-button, .footer-wrap .large-button { padding: 14px 24px; width: auto; align-self: flex-start; }
+footer .large-button-text, .footer-wrap .large-button-text { white-space: nowrap; }
