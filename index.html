@@ -1,0 +1,806 @@
+<!DOCTYPE html><!--  This site was created in Webflow. https://webflow.com  --><!--  Last Published: Mon Dec 21 2026 23:27:23 GMT+0000 (Coordinated Universal Time)  -->
+<html data-wf-page="6b29b1745fb3fa1590f3204f" data-wf-site="6b29b1725fb3fa1590f31fe7" lang="en" data-wf-external-scroll-style="">
+<head>
+  <meta charset="utf-8">
+  <title>JudgeC | Hard evaluations for frontier AI models</title>
+  <meta content="Give us a field and a model. We build tasks it gets wrong and show where each answer slips." name="description">
+  <meta content="JudgeC | Hard evaluations for frontier AI models" property="og:title">
+  <meta content="Give us a field and a model. We build tasks it gets wrong and show where each answer slips." property="og:description">
+  
+  <meta content="JudgeC | Hard evaluations for frontier AI models" name="twitter:title">
+  <meta content="Give us a field and a model. We build tasks it gets wrong and show where each answer slips." name="twitter:description">
+  
+  <meta property="og:type" content="website">
+  <meta content="summary_large_image" name="twitter:card">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  
+  <link href="/css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="/css/webflow.css" rel="stylesheet" type="text/css">
+  <link href="/css/josephs-superb-site-d9ca99.webflow.css" rel="stylesheet" type="text/css"><link href="/tokens.css" rel="stylesheet" type="text/css"><link href="/fallbacks.css" rel="stylesheet" type="text/css">
+  <link href="/vendor/ix3-hide.css" rel="stylesheet" type="text/css">
+  
+  
+  
+  
+  <script src="/vendor/wf-init.js" type="text/javascript"></script>
+  <link href="/media/favicon-official.svg" rel="icon" type="image/svg+xml">
+  <link href="/media/favicon-official-32.png" rel="icon" type="image/png" sizes="32x32">
+  <link href="/media/webclip-official-180.png" rel="apple-touch-icon">
+  
+  
+</head>
+<body>
+  <div class="banner-dark-bg-wrap">
+    <div class="banner-lite-bg-wrap">
+      <div class="body-bg">
+        <div class="banner-area">
+          <div data-animation="default" class="navbar w-nav" data-easing2="ease" data-wf-component-id="fbd7f0c9-4cb3-a471-19d9-4ef597b9a13b" data-easing="ease" data-wf-variant-state="base" data-collapse="medium" role="banner" data-duration="400">
+            <div class="nav-container w-container">
+              <div class="navbar-area">
+                <a href="/" aria-current="page" class="navbar-logo-wrap w-nav-brand w--current"><img src="/media/judgec-lockup-ink.png" alt="JudgeC" class="jc-logo-lockup" width="358" height="72"></a>
+                <nav role="navigation" class="nav-menu w-nav-menu">
+                  <div class="nav-menu-wrap" data-motion="tab-pill">
+                    <a href="/" aria-current="page" class="nav-link-wrap w-inline-block w--current">
+                      <div class="nav-icon-wrap"><img src="/images/Nav-Initial-Icon-01.svg" loading="lazy" alt="" class="nav-initial-icon"><img src="/images/Nav-Hover-Icon-01.svg" loading="lazy" alt="" class="nav-hover-icon"></div>
+                      <div>Home</div>
+                    </a>
+                    <a href="/about" class="nav-link-wrap w-inline-block">
+                      <div class="nav-icon-wrap"><img src="/images/Nav-Initial-Icon-02.svg" loading="lazy" alt="" class="nav-initial-icon"><img src="/images/Nav-Hover-Icon-02.svg" loading="lazy" alt="" class="nav-hover-icon"></div>
+                      <div>About</div>
+                    </a>
+                    <a href="/how-it-works" class="nav-link-wrap w-inline-block">
+                      <div class="nav-icon-wrap"><img src="/images/Nav-Initial-Icon-03_1.svg" loading="lazy" alt="" class="nav-initial-icon"><img src="/images/Nav-Hover-Icon-03_1.svg" loading="lazy" alt="" class="nav-hover-icon"></div>
+                      <div>How it works</div>
+                    </a>
+                    <div data-hover="true" data-delay="0" class="nav-dropdown w-dropdown">
+                      <div class="nav-dropdown-toggle w-dropdown-toggle">
+                        <div class="nav-icon-wrap"><img src="/images/Nav-Initial-Icon-04.svg" loading="lazy" alt="" class="nav-initial-icon"><img src="/images/Nav-Hover-Icon-04.svg" loading="lazy" alt="" class="nav-hover-icon"></div>
+                        <div>Pages</div>
+                        <div class="nav-icon w-icon-dropdown-toggle"></div>
+                      </div>
+                      <nav class="nav-dropdown-list w-dropdown-list">
+                        <a href="/demo" class="nav-dropdown-link w-dropdown-link">Demo</a>
+                        <a href="/case-studies" class="nav-dropdown-link w-dropdown-link">Case studies</a>
+                        
+                        <a href="/contact" class="nav-dropdown-link w-dropdown-link">Contact</a>
+                      </nav>
+                    </div>
+                    <a href="/results" class="nav-link-wrap w-inline-block">
+                      <div class="nav-icon-wrap"><img src="/images/Nav-Initial-Icon-03.svg" loading="lazy" alt="" class="nav-initial-icon"><img src="/images/Nav-Hover-Icon-03.svg" loading="lazy" alt="" class="nav-hover-icon"></div>
+                      <div>Results</div>
+                    </a>
+                  </div>
+                  <div class="nav-button-wrap">
+                    <a data-wf-component-id="30ae757b-e678-0170-f735-3488a0d2d9e1" data-wf-variant-state="base" href="/contact" class="large-button w-inline-block" data-motion="magnetic">
+                      <div class="large-button-wrap">
+                        <div class="large-button-text">Book a failure audit</div>
+                        <div class="large-button-icon-wrap"><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt="" class="button-arrow-initial-icon"><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt="" class="button-arrow-hover-icon">
+                          <div class="button-bg-wrap"></div>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </nav>
+                <div class="menu-button w-nav-button" data-motion="origin-menu">
+                  <div class="w-icon-nav-menu"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <section class="banner-section">
+            <div class="w-layout-blockcontainer regular-container w-container">
+              <div class="banner-wrap">
+                <div class="banner-title-wrap">
+                  <h1 banner="title" class="banner-title large">We build tasks from real documents, run your model, and <span class="jc-accent">grade</span> every answer.</h1>
+                </div>
+                <div class="banner-content-area">
+                  <div class="home-banner-content-wrap">
+                    <p banner="content" class="banner-content">Give us a field and a model. We'll build tasks it gets wrong and point to the exact step where each answer goes wrong.</p>
+                  </div>
+                  <div secondary="button">
+                    <a href="/demo" class="button-area w-inline-block" data-motion="magnetic">
+                      <div class="secondary-button-wrap">
+                        <div>See the examples</div>
+                        <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
+                      </div>
+                      <div class="button-overlay-wrap">
+                        <div class="button-top-left">
+                          <div class="button-vertical-line"></div>
+                          <div class="button-horizontal-line"></div>
+                        </div>
+                        <div class="button-top-right">
+                          <div class="button-vertical-line"></div>
+                          <div class="button-horizontal-line"></div>
+                        </div>
+                        <div class="button-bottom-left">
+                          <div class="button-vertical-line"></div>
+                          <div class="button-horizontal-line"></div>
+                        </div>
+                        <div class="button-bottom-right">
+                          <div class="button-vertical-line"></div>
+                          <div class="button-horizontal-line"></div>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="banner-pattern-whole-area">
+              <div class="banner-pattern-area">
+                <div class="banner-pattern-wrap left">
+                  <div class="banner-outer-line left"></div>
+                  <div class="banner-inner-line left"></div>
+                  <div class="banner-line first"></div>
+                  <div class="home-banner-line left"></div>
+                </div>
+                <div class="banner-pattern-wrap right">
+                  <div class="banner-outer-line right"></div>
+                  <div class="banner-inner-line right"></div>
+                  <div class="banner-line third"></div>
+                  <div class="home-banner-line right"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <div class="banner-circle-area">
+            <div class="banner-circle-wrap home"></div>
+          </div>
+          
+          <section class="banner-client-logo-section">
+            <div class="w-layout-blockcontainer large-container w-container">
+              <p class="jc-strip-label">Models we've tested</p><div marquee="wrap" class="banner-client-logo-area">
+                <div class="banner-client-logo-wrap">
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Opus 5.5</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Astra</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Fable 5.1</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Haiku</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">GPT-5.5</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Gemini Flash</div></div>
+                  
+                </div>
+                <div class="banner-client-logo-wrap">
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Opus 5.5</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Astra</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Fable 5.1</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Haiku</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">GPT-5.5</div></div>
+                  <div class="banner-slider-logo-wrap"><div class="jc-model-wordmark">Gemini Flash</div></div>
+                  
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <section class="section-regular lite-bg-image">
+          <div class="w-layout-blockcontainer large-container w-container">
+            <div class="optimize-grid-wrap">
+              <div class="w-layout-grid optimize-grid">
+                <div id="w-node-_14985053-3e07-6554-399d-152ff6f6448e-90f3204f" class="optimize-left-wrap">
+                  <h2 section="title" class="section-title">Opus 5.5 scored <span class="jc-accent">under 50</span> on 30 of our tasks.</h2>
+                  <div class="optimize-left-content-wrap">
+                    <p section="content" class="optimize-content">We scored Opus 5.5 on 30 of our tasks. The average was 25.8 out of 100, and every one of the 30 scored under 50.</p>
+                  </div>
+                </div>
+                <div id="w-node-_7a4b7fec-d3e0-b581-f6e8-877e1134dc71-90f3204f" class="optimize-line-divider"></div>
+                <div class="optimize-right-wrap">
+                  <h3 section="title" class="optimize-title">Our past work in numbers</h3>
+                  <div class="optimize-right-content-wrap">
+                    <p section="content" class="optimize-content">Across 4 projects, 15 occupations and 8 industry sectors, we wrote 69 tasks and evaluated 112. In all, 81 tasks passed final review.</p><p section="content" class="optimize-content">On our past tasks with dated records, the median time to final approval was 2 days or less.</p>
+                  </div>
+                  <div class="optimize-card-area">
+                    <div class="optimize-card-wrap">
+                      <div scroll="slideup" class="optimize-icon-wrap"><img src="/images/Optimize-Card-Icon.svg" loading="lazy" alt=""></div>
+                      <div class="optimize-line-wrap"></div>
+                      <div class="optimize-card-content-wrap">
+                        <p section="content" class="optimize-card-content">On another project, our tasks averaged 23.8 out of 100 on Gemini Flash.</p>
+                        <div class="optimize-card-overlay-wrap"></div>
+                      </div>
+                    </div>
+                    <div secondary="button">
+                      <a href="/results" class="button-area w-inline-block">
+                        <div class="secondary-button-wrap">
+                          <div>See the full results</div>
+                          <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
+                        </div>
+                        <div class="button-overlay-wrap">
+                          <div class="button-top-left">
+                            <div class="button-vertical-line"></div>
+                            <div class="button-horizontal-line"></div>
+                          </div>
+                          <div class="button-top-right">
+                            <div class="button-vertical-line"></div>
+                            <div class="button-horizontal-line"></div>
+                          </div>
+                          <div class="button-bottom-left">
+                            <div class="button-vertical-line"></div>
+                            <div class="button-horizontal-line"></div>
+                          </div>
+                          <div class="button-bottom-right">
+                            <div class="button-vertical-line"></div>
+                            <div class="button-horizontal-line"></div>
+                          </div>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="sub-page-line-area">
+                <div class="sub-page-line-overlay-wrap top-left">
+                  <div class="sub-page-vertical-line"></div>
+                  <div class="sub-page-horizontal-line"></div>
+                </div>
+                <div class="sub-page-line-overlay-wrap top-right">
+                  <div class="sub-page-vertical-line"></div>
+                  <div class="sub-page-horizontal-line"></div>
+                </div>
+                <div class="sub-page-line-overlay-wrap bottom-right">
+                  <div class="sub-page-vertical-line"></div>
+                  <div class="sub-page-horizontal-line"></div>
+                </div>
+                <div class="sub-page-line-overlay-wrap bottom-left">
+                  <div class="sub-page-vertical-line"></div>
+                  <div class="sub-page-horizontal-line"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section-regular lite-bg">
+          <div class="w-layout-blockcontainer large-container w-container">
+            <div>
+              <div class="services-title-wrap">
+                <h2 section="title" class="section-title">What we <span class="jc-accent">offer</span></h2>
+              </div>
+              <div class="services-whole-area">
+                <div class="services-area">
+                  <div class="w-layout-grid services-grid">
+                    <div class="services-left-area">
+                      <div animate="card">
+                        <p class="services-step-text">01</p>
+                        <h3 class="services-title">Failure audit</h3>
+                        <div class="services-content">
+                          <p>A written failure analysis of your model on tasks we build from real documents in your field, with every run graded.</p>
+                        </div>
+                        <div class="services-right-area">
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-01.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">The misses we found, grouped by kind</div>
+                          </div>
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-02.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">One command regrades every answer</div>
+                          </div>
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-04.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">Nothing from your audit goes on our site</div>
+                          </div>
+                        </div>
+                        <div class="pricing-details-wrap"><h3 class="pricing-details-title">$22,500</h3><p class="pricing-details-content">one time</p></div><div service="button1" class="services-button-wrap">
+                          <a href="/contact" class="button-area w-inline-block">
+                            <div class="secondary-button-wrap large">
+                              <div>Book a failure audit</div>
+                              <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
+                            </div>
+                            <div class="button-overlay-wrap">
+                              <div class="button-top-left">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-top-right">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-bottom-left">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-bottom-right">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="w-node-_7bf2a489-480f-2ccf-4e1f-6c997f9a7596-90f3204f" class="services-image-area">
+                      <div class="services-image-wrap"><img class="services-initial-image" src="/media/photos/P5-480.webp" width="480" height="480" alt="Drafting machine arm with a round protractor head over a sheet of technical section drawings." loading="lazy" srcset="/media/photos/P5-480.webp 480w"><img class="services-hover-image" src="/media/photos/P6-800.webp" width="800" height="800" alt="Pen and scale ruler lying on a floor plan with stairs and a bathroom." loading="lazy" srcset="/media/photos/P6-480.webp 480w, /media/photos/P6-800.webp 800w, /media/photos/P6-1200.webp 1200w"></div>
+                      <div class="services-bg-wrap"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="services-area">
+                  <div class="w-layout-grid services-grid">
+                    <div class="services-left-area">
+                      <div animate="card">
+                        <p class="services-step-text">02</p>
+                        <h3 class="services-title">Your eval machine</h3>
+                        <div class="services-content">
+                          <p>We set up the same method in your industry and run it for you, with fresh tasks each quarter.</p>
+                        </div>
+                        <div class="services-right-area">
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-06.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">A failure report each quarter</div>
+                          </div>
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-07.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">The machine stays with us</div>
+                          </div>
+                          
+                        </div>
+                        <div class="pricing-details-wrap"><h3 class="pricing-details-title">$270,000</h3><p class="pricing-details-content">per quarter</p></div><div service="button2" class="services-button-wrap">
+                          <a href="/contact" class="button-area w-inline-block">
+                            <div class="secondary-button-wrap large">
+                              <div>Ask about a machine</div>
+                              <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
+                            </div>
+                            <div class="button-overlay-wrap">
+                              <div class="button-top-left">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-top-right">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-bottom-left">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-bottom-right">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="w-node-dfa5ef3a-1ea7-8d4f-b748-6e70577a1a4c-90f3204f" class="services-image-area">
+                      <div class="services-image-wrap"><img class="services-initial-image" src="/media/photos/P7-800.webp" width="800" alt="Four black ring binders fanned out, each with a bright tab flag on its edge." loading="lazy" srcset="/media/photos/P7-480.webp 480w, /media/photos/P7-800.webp 800w, /media/photos/P7-1200.webp 1200w" height="800"><img class="services-hover-image" src="/media/photos/P8-800.webp" width="800" alt="Stacked black binders with colored tab flags beside a thick file of papers on a desk." loading="lazy" srcset="/media/photos/P8-480.webp 480w, /media/photos/P8-800.webp 800w, /media/photos/P8-1200.webp 1200w" height="800"></div>
+                      <div class="services-bg-wrap"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="services-area">
+                  <div class="w-layout-grid services-grid">
+                    <div class="services-left-area">
+                      <div animate="card">
+                        <p class="services-step-text">03</p>
+                        <h3 class="services-title">A read before review</h3>
+                        <div class="services-content">
+                          <p>A scored read of the tasks you wrote, before a review board sees them, plus a model's attempt at each one.</p>
+                        </div>
+                        <div class="services-right-area">
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-09.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">A score for every task</div>
+                          </div>
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-10.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">Notes on what a reviewer would flag</div>
+                          </div>
+                          
+                        </div>
+                        <div class="pricing-details-wrap"><h3 class="pricing-details-title">$390</h3><p class="pricing-details-content">per task</p></div><div service="button3" class="services-button-wrap">
+                          <a href="/contact" class="button-area w-inline-block">
+                            <div class="secondary-button-wrap large">
+                              <div>Ask for a read</div>
+                              <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
+                            </div>
+                            <div class="button-overlay-wrap">
+                              <div class="button-top-left">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-top-right">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-bottom-left">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-bottom-right">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="w-node-_71332e74-efb0-7bbf-5c60-c27cd3ef0f77-90f3204f" class="services-image-area">
+                      <div class="services-image-wrap"><img class="services-initial-image" src="/media/photos/P9-800.webp" width="800" alt="A row of circles with green check marks drawn in, next to a gray marker." loading="lazy" srcset="/media/photos/P9-480.webp 480w, /media/photos/P9-800.webp 800w, /media/photos/P9-1200.webp 1200w" height="800"><img class="services-hover-image" src="/media/photos/P10-480.webp" width="480" alt="Protractor and set square lying on old drawings, in black and white." loading="lazy" srcset="/media/photos/P10-480.webp 480w" height="480"></div>
+                      <div class="services-bg-wrap"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="services-area">
+                  <div class="w-layout-grid services-grid">
+                    <div class="services-left-area">
+                      <div animate="card">
+                        <p class="services-step-text">04</p>
+                        <h3 class="services-title">Fixed-price pilot</h3>
+                        <div class="services-content">
+                          <p>Twenty-five tasks in your domain, each confirmed to score under the agreed mark on 3 runs.</p>
+                        </div>
+                        <div class="services-right-area">
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-11.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">Graded with your own rubric and models</div>
+                          </div>
+                          <div class="services-right-wrap">
+                            <div class="services-icon-wrap"><img src="/images/Service-Icon-12.svg" loading="lazy" alt=""></div>
+                            <div class="services-right-text">A task that doesn't stay under the mark on all 3 runs gets replaced</div>
+                          </div>
+                          
+                        </div>
+                        <div class="pricing-details-wrap"><h3 class="pricing-details-title">$45,000</h3><p class="pricing-details-content">for 25 confirmed tasks</p></div><div class="pricing-details-wrap"><h3 class="pricing-details-title">$1,800</h3><p class="pricing-details-content">per confirmed task</p></div><div service="button4" class="services-button-wrap">
+                          <a href="/contact" class="button-area w-inline-block">
+                            <div class="secondary-button-wrap large">
+                              <div>Ask about a pilot</div>
+                              <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" width="11" alt=""></div>
+                            </div>
+                            <div class="button-overlay-wrap">
+                              <div class="button-top-left">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-top-right">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-bottom-left">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                              <div class="button-bottom-right">
+                                <div class="button-vertical-line"></div>
+                                <div class="button-horizontal-line"></div>
+                              </div>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="w-node-c126ec10-143e-b4c9-29bc-bea62790b7b0-90f3204f" class="services-image-area">
+                      <div class="services-image-wrap"><img class="services-initial-image" src="/media/photos/P11-800.webp" width="800" alt="Laptop showing a blue floor plan, set on a printed blue plan beside a rolled-up drawing." loading="lazy" srcset="/media/photos/P11-480.webp 480w, /media/photos/P11-800.webp 800w, /media/photos/P11-1200.webp 1200w" height="800"><img class="services-hover-image" src="/media/photos/R12-800.webp" width="800" alt="Grayscale close-up of a part drawing in a book with a long metal straightedge across it." loading="lazy" srcset="/media/photos/R12-480.webp 480w, /media/photos/R12-800.webp 800w, /media/photos/R12-1200.webp 1200w" height="800"></div>
+                      <div class="services-bg-wrap"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="section-outer-line-area">
+            <div class="section-outer-line-wrap">
+              <div class="section-inner-line-wrap"></div>
+            </div>
+          </div>
+        </section>
+        <section class="section-regular">
+          <div class="w-layout-blockcontainer large-container w-container">
+            <div class="section-top-wrap">
+              <div class="case-study-title-wrap">
+                <h2 section="title" class="section-title">What models <span class="jc-accent">missed</span> on three real tasks</h2>
+              </div>
+              <div secondary="button">
+                <a href="/case-studies" class="button-area w-inline-block">
+                  <div class="secondary-button-wrap">
+                    <div>All nine tasks</div>
+                    <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
+                  </div>
+                  <div class="button-overlay-wrap">
+                    <div class="button-top-left">
+                      <div class="button-vertical-line"></div>
+                      <div class="button-horizontal-line"></div>
+                    </div>
+                    <div class="button-top-right">
+                      <div class="button-vertical-line"></div>
+                      <div class="button-horizontal-line"></div>
+                    </div>
+                    <div class="button-bottom-left">
+                      <div class="button-vertical-line"></div>
+                      <div class="button-horizontal-line"></div>
+                    </div>
+                    <div class="button-bottom-right">
+                      <div class="button-vertical-line"></div>
+                      <div class="button-horizontal-line"></div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="cass-study-grid-wrap">
+              <div class="w-layout-grid cass-study-grid">
+                <div id="w-node-b1aaf5ec-4bcb-845b-eab4-f1e114e25c32-90f3204f">
+                  <div class="w-dyn-list">
+                    <div role="list" class="w-dyn-items">
+                      <div role="listitem" class="case-study-post-collection-item w-dyn-item">
+                        <div class="cass-study-card-wrap">
+                          <div class="cass-study-image-area"><div class="cass-study-image-wrap"><img class="cass-study-image" src="/media/photos/P13-800.webp" alt="Stair and room outline with dimensions, drawn above a band of roof tiles." srcset="/media/photos/P13-480.webp 480w, /media/photos/P13-800.webp 800w, /media/photos/P13-1200.webp 1200w" width="800" height="640" loading="lazy"></div></div>
+                          <div class="case-study-content-wrap">
+                            <a href="/case-studies/visitor-center-reroof-review" class="case-study-link home">Visitor center reroof review</a>
+                            <div class="case-study-button-wrap">
+                              <a href="/case-studies/visitor-center-reroof-review" class="case-study-button-area w-inline-block">
+                                <div class="case-study-bg-wrap">
+                                  <div>Read the task</div>
+                                  <div><img loading="lazy" src="/images/Lite-Arrow-Icon.svg" alt=""></div>
+                                </div>
+                                <div class="button-overlay-wrap">
+                                  <div class="button-top-left">
+                                    <div class="button-vertical-line lite-bg"></div>
+                                    <div class="button-horizontal-line lite-bg"></div>
+                                  </div>
+                                  <div class="button-top-right">
+                                    <div class="button-vertical-line lite-bg"></div>
+                                    <div class="button-horizontal-line lite-bg"></div>
+                                  </div>
+                                  <div class="button-bottom-left">
+                                    <div class="button-vertical-line lite-bg"></div>
+                                    <div class="button-horizontal-line lite-bg"></div>
+                                  </div>
+                                  <div class="button-bottom-right">
+                                    <div class="button-vertical-line lite-bg"></div>
+                                    <div class="button-horizontal-line lite-bg"></div>
+                                  </div>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    
+                  </div>
+                </div>
+                <div id="w-node-f1b5ee2a-fc4a-ae84-ab0b-dde527ea949b-90f3204f" class="case-study-card-wrap">
+                  <div class="case-study-sticky-wrap">
+                    <div class="w-dyn-list">
+                      <div role="list" class="w-dyn-items">
+                        <div role="listitem" class="case-study-post-collection-item w-dyn-item">
+                          <div class="cass-study-card-wrap">
+                            <div class="cass-study-image-area"><div class="cass-study-image-wrap"><img class="cass-study-image" src="/media/photos/P14-800.webp" alt="Two overlapping floor plan sheets showing a kitchen, a dining table and bathroom fixtures." srcset="/media/photos/P14-480.webp 480w, /media/photos/P14-800.webp 800w, /media/photos/P14-1200.webp 1200w" width="800" height="640" loading="lazy"></div></div>
+                            <div class="case-study-content-wrap">
+                              <a href="/case-studies/office-suite-pre-bid-review" class="case-study-link home">Office suite pre-bid review</a>
+                              <div class="case-study-button-wrap">
+                                <a href="/case-studies/office-suite-pre-bid-review" class="case-study-button-area w-inline-block">
+                                  <div class="case-study-bg-wrap">
+                                    <div>Read the task</div>
+                                    <div><img loading="lazy" src="/images/Lite-Arrow-Icon.svg" alt=""></div>
+                                  </div>
+                                  <div class="button-overlay-wrap">
+                                    <div class="button-top-left">
+                                      <div class="button-vertical-line lite-bg"></div>
+                                      <div class="button-horizontal-line lite-bg"></div>
+                                    </div>
+                                    <div class="button-top-right">
+                                      <div class="button-vertical-line lite-bg"></div>
+                                      <div class="button-horizontal-line lite-bg"></div>
+                                    </div>
+                                    <div class="button-bottom-left">
+                                      <div class="button-vertical-line lite-bg"></div>
+                                      <div class="button-horizontal-line lite-bg"></div>
+                                    </div>
+                                    <div class="button-bottom-right">
+                                      <div class="button-vertical-line lite-bg"></div>
+                                      <div class="button-horizontal-line lite-bg"></div>
+                                    </div>
+                                  </div>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div class="w-dyn-list">
+                    <div role="list" class="w-dyn-items">
+                      <div role="listitem" class="case-study-post-collection-item w-dyn-item">
+                        <div class="cass-study-card-wrap">
+                          <div class="cass-study-image-area"><div class="cass-study-image-wrap"><img class="cass-study-image" src="/media/photos/P15-800.webp" alt="Printed floor plan of an apartment layout on a wooden table, beside a coffee mug." srcset="/media/photos/P15-480.webp 480w, /media/photos/P15-800.webp 800w, /media/photos/P15-1200.webp 1200w" width="800" height="640" loading="lazy"></div></div>
+                          <div class="case-study-content-wrap">
+                            <a href="/case-studies/clinic-renovation-item-counts" class="case-study-link home">Clinic renovation item counts</a>
+                            <div class="case-study-button-wrap">
+                              <a href="/case-studies/clinic-renovation-item-counts" class="case-study-button-area w-inline-block">
+                                <div class="case-study-bg-wrap">
+                                  <div>Read the task</div>
+                                  <div><img loading="lazy" src="/images/Lite-Arrow-Icon.svg" alt=""></div>
+                                </div>
+                                <div class="button-overlay-wrap">
+                                  <div class="button-top-left">
+                                    <div class="button-vertical-line lite-bg"></div>
+                                    <div class="button-horizontal-line lite-bg"></div>
+                                  </div>
+                                  <div class="button-top-right">
+                                    <div class="button-vertical-line lite-bg"></div>
+                                    <div class="button-horizontal-line lite-bg"></div>
+                                  </div>
+                                  <div class="button-bottom-left">
+                                    <div class="button-vertical-line lite-bg"></div>
+                                    <div class="button-horizontal-line lite-bg"></div>
+                                  </div>
+                                  <div class="button-bottom-right">
+                                    <div class="button-vertical-line lite-bg"></div>
+                                    <div class="button-horizontal-line lite-bg"></div>
+                                  </div>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="integration-logo-section">
+          <div class="w-layout-blockcontainer large-container w-container">
+            <div class="jc-fields"><h2 class="section-title">The fields we work in</h2><div class="jc-fields-grid"><div class="jc-field-group"><h3 class="jc-field-title">Building and engineering</h3><p class="jc-field-list">Construction and cost estimating, architecture, electrical engineering, fire protection and life safety, HVAC and building systems, healthcare facilities</p></div><div class="jc-field-group"><h3 class="jc-field-title">Software and IT</h3><p class="jc-field-list">Software, network and IT risk, cybersecurity</p></div><div class="jc-field-group"><h3 class="jc-field-title">Business and finance</h3><p class="jc-field-list">Finance, data analytics, marketing, real estate, business strategy</p></div><div class="jc-field-group"><h3 class="jc-field-title">Operations and training</h3><p class="jc-field-list">Quality assurance, training and education, data entry and operations</p></div></div><div class="jc-fields-how"><h3 class="jc-field-title">How we do it:</h3><p>Every field runs the same way, using the documents people in that field work from.</p><p>We write up each wrong answer and what a professional would have caught.</p><p>With an eval machine, we do it again every quarter.</p></div></div>
+          </div>
+        </section>
+        
+        <section class="section-regular overflow-hide">
+          <div class="w-layout-blockcontainer large-container w-container">
+            <div class="align-center">
+              <div class="relative-wrap">
+                <h2 section="title" class="section-title">What a <span class="jc-accent">wrong</span> answer looks like</h2>
+              </div>
+            </div>
+            <div class="jc-example"><h3 class="jc-example-title">Example 1: The clinic water heater</h3><p class="jc-example-job"><strong>The job:</strong> A dental clinic is adding an electric tankless water heater under its sterilizer sink, and the submittal needs a yes or no.</p><blockquote class="jc-example-answer"><strong>A typical answer:</strong> "Approved. The unit fits the 24-inch sink cabinet with room for service clearance, its rated flow covers the sterilizer sink, and the listed model matches the specified type. No exceptions."</blockquote><p class="jc-example-wrong"><strong>Where it goes wrong:</strong> The outlets on that wall share a circuit with the staff room, and the panel schedule shows too little left on it to carry the heater.</p><ul class="jc-example-rubric"><li class="jc-met">Confirms the unit fits the cabinet with service clearance. <span class="jc-verdict">Met.</span></li><li class="jc-met">Confirms the flow rate covers the sink. <span class="jc-verdict">Met.</span></li><li class="jc-met">Confirms the model matches the specified type. <span class="jc-verdict">Met.</span></li><li class="jc-missed">Confirms the heater has a circuit that can carry it. <span class="jc-verdict">Missed.</span></li><li class="jc-missed">Asks for a dedicated circuit or a revised panel schedule. <span class="jc-verdict">Missed.</span></li></ul></div>
+            <div secondary="button" class="features-button-wrap">
+              <a href="/demo" class="button-area w-inline-block">
+                <div class="secondary-button-wrap">
+                  <div>See the examples</div>
+                  <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
+                </div>
+                <div class="button-overlay-wrap">
+                  <div class="button-top-left">
+                    <div class="button-vertical-line"></div>
+                    <div class="button-horizontal-line"></div>
+                  </div>
+                  <div class="button-top-right">
+                    <div class="button-vertical-line"></div>
+                    <div class="button-horizontal-line"></div>
+                  </div>
+                  <div class="button-bottom-left">
+                    <div class="button-vertical-line"></div>
+                    <div class="button-horizontal-line"></div>
+                  </div>
+                  <div class="button-bottom-right">
+                    <div class="button-vertical-line"></div>
+                    <div class="button-horizontal-line"></div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="features-pattern-area">
+              <div class="features-pattern-wrap right"><img src="/images/Features-Right-Line.png" loading="lazy" alt=""></div>
+              <div class="features-pattern-wrap left"><img src="/images/Features-Left-Line.png" loading="lazy" alt=""></div>
+            </div>
+          </div>
+        </section>
+        
+        
+        <section class="cta-section">
+          <div class="w-layout-blockcontainer large-container w-container">
+            <div class="cta-area">
+              <div class="cta-logo-area">
+                <div class="cta-logo-wrap"><img src="/media/photos/P20-800.webp" loading="lazy" alt="Handwritten page with red pen edits and circled words, next to pens, crumpled paper and a pink notebook." srcset="/media/photos/P20-480.webp 480w, /media/photos/P20-800.webp 800w, /media/photos/P20-1200.webp 1200w" width="800" height="800"></div>
+              </div>
+              <div class="cta-whole-wrap">
+                <div class="cta-wrap">
+                  <h2 section="title" class="cta-title">Have a model you'd like <span class="jc-accent">tested</span>?</h2>
+                  
+                  <div class="cta-bottom-wrap">
+                    <div class="cta-sub-title-wrap">
+                      
+                    </div>
+                    <div class="cta-link-area">
+                      
+                      
+                      <div class="cta-line-divider"></div>
+                      <a href="mailto:hello@judgec.app?subject=Failure%20audit" class="cta-link-block w-inline-block">
+                        <div><img src="/images/CTA-Icon-02.svg" loading="lazy" width="25" height="19" alt="" class="cta-icon"></div>
+                        <div>hello@judgec.app</div>
+                      </a>
+                      <div class="cta-line-divider"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="cta-line-area">
+                <div class="cta-center-line-wrap right"></div>
+                <div class="cta-center-line-wrap left"></div>
+                <div class="cta-line-wrap top-right"></div>
+                <div class="cta-line-wrap top-left"></div>
+                <div class="cta-line-wrap bottom-right"></div>
+                <div class="cta-line-wrap bottom-left"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section data-wf-component-id="57511b95-fe4e-9d6b-d9ec-9771015e6b6c" data-wf-variant-state="base">
+          <div class="w-layout-blockcontainer large-container w-container">
+            <div class="footer-wrap">
+        <a href="/" class="footer-logo-wrap w-inline-block w--current" aria-current="page">
+          <div><img src="/media/judgec-lockup-white.png" alt="JudgeC" class="jc-logo-lockup" width="358" height="72"></div>
+        </a>
+        
+      </div><div animate="card" class="footer-grid-wrap">
+              <div class="w-layout-grid footer-grid">
+                <div animate="slide-one" class="footer-widget-wrap">
+                  <div class="footer-widget-title-wrap">
+                    <h2 class="footer-widget-title">Pages</h2>
+                  </div>
+                  <div class="footer-link-area">
+                    <div class="footer-line-divider"></div>
+                    <a href="/" aria-current="page" class="footer-link w--current">Home</a>
+                    <div class="footer-line-divider"></div>
+                    <a href="/about" class="footer-link">About</a>
+                    <div class="footer-line-divider"></div>
+                    <a href="/how-it-works" class="footer-link">How it works</a>
+                    <div class="footer-line-divider"></div>
+                    <a href="/results" class="footer-link">Results</a>
+                    <div class="footer-line-divider"></div>
+                  </div>
+                </div>
+                <div animate="slide-two" class="footer-widget-wrap">
+                  <div class="footer-widget-title-wrap">
+                    <h2 class="footer-widget-title">More</h2>
+                  </div>
+                  <div class="footer-link-area">
+                    <div class="footer-line-divider"></div>
+                    <a href="/demo" class="footer-link">Demo</a>
+                    <div class="footer-line-divider"></div>
+                    <div class="footer-link-wrap">
+                      <a href="/case-studies" class="footer-link">Case studies</a>
+                      
+                    </div>
+                    <div class="footer-line-divider"></div>
+                    <div class="footer-link-wrap">
+                      <a href="/contact" class="footer-link">Contact</a>
+                      
+                    </div>
+                    <div class="footer-line-divider"></div>
+                    <div class="footer-link-wrap">
+                      <a href="/blog" class="footer-link">Blog</a>
+                      
+                    </div>
+                    <div class="footer-line-divider"></div>
+                  </div>
+                </div>
+                
+                
+              </div>
+            </div>
+            <div animate="card" class="copyright-wrap">
+              <p class="copyright-content">© 2026 JudgeC.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+  
+  <script src="/vendor/jquery-3.5.1.min.js" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+  <script src="/vendor/webflow.js" type="text/javascript"></script>
+  <script src="/vendor/gsap/gsap.min.js" type="text/javascript"></script>
+  <script src="/vendor/gsap/ScrambleTextPlugin.min.js" type="text/javascript"></script>
+  <script src="/vendor/gsap/ScrollTrigger.min.js" type="text/javascript"></script>
+  <script src="/vendor/gsap/SplitText.min.js" type="text/javascript"></script>
+  <script src="/vendor/gsap-init.js" type="text/javascript"></script>
+<script src="/motion.js" type="text/javascript"></script></body>
+</html>

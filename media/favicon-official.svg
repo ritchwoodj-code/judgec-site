@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>JudgeC</title>
+<rect width="512" height="512" rx="96" fill="#ffffff"/>
+<g fill="#1a1a1c" transform="translate(256 256) scale(0.9) translate(-256 -252.5)">
+<path d="M384 64H244
+           C135 64 48 147 48 252
+           C48 349 120 428 216 440
+           Q224 441 224 433V382
+           Q224 376 218 375
+           C157 365 112 315 112 252
+           C112 183 171 128 244 128H384
+           Q392 128 392 120V72Q392 64 384 64Z"/>
+
+  
+  <path d="M408 208H456Q464 208 464 216V280
+           C464 368 406 424 320 424H256
+           Q248 424 248 416V368Q248 360 256 360H320
+           C370 360 400 330 400 280V216
+           Q400 208 408 208Z"/>
+
+  
+  <rect x="186" y="208" width="52" height="52" rx="8"/>
+  <rect x="294" y="208" width="52" height="52" rx="8"/>
+</g>
+</svg>

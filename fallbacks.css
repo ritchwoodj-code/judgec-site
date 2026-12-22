@@ -1,0 +1,19 @@
+/* No-JS fallbacks (map section 6, Q7). Every rule is scoped to html:not(.w-mod-js), so with scripts on
+   the template looks and moves exactly as exported. */
+html:not(.w-mod-js) .faq-answer-wrap { height: auto !important; display: block !important; overflow: visible !important; }
+/* Phone and tablet (the navbar collapses at 991px): the menu and the Pages links show as a plain stacked list. */
+@media screen and (max-width: 991px) {
+  html:not(.w-mod-js) .w-nav-button { display: none !important; }
+  html:not(.w-mod-js) .navbar-area { flex-wrap: wrap; }
+  html:not(.w-mod-js) .w-nav-menu { display: block !important; position: static !important; width: 100%; order: 3; background-color: var(--bg-color--body-bg) !important; }
+  html:not(.w-mod-js) .w-dropdown-list { display: block !important; position: static !important; }
+  html:not(.w-mod-js) .w-dropdown-toggle .w-icon-dropdown-toggle { display: none; }
+}
+/* Desktop: the Pages list opens on hover or keyboard focus, with no script. */
+@media screen and (min-width: 992px) {
+  html:not(.w-mod-js) .w-dropdown:hover .w-dropdown-list, html:not(.w-mod-js) .w-dropdown:focus-within .w-dropdown-list { display: block; }
+}
+html:not(.w-mod-js) .w-slider-mask { white-space: normal !important; height: auto !important; }
+html:not(.w-mod-js) .w-slide { display: block !important; width: 100% !important; transform: none !important; }
+html:not(.w-mod-js) .w-slider-arrow-left, html:not(.w-mod-js) .w-slider-arrow-right, html:not(.w-mod-js) .w-slider-nav { display: none !important; }
+html:not(.w-mod-js) [animate], html:not(.w-mod-js) [scroll], html:not(.w-mod-js) [section] { opacity: 1 !important; visibility: visible !important; transform: none !important; }

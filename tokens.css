@@ -1,0 +1,349 @@
+/* JudgeC token layer over the AzioFlow template (5.12). Option B colors (evidence/azio-options/option-b.vars.css,
+   common.css), Oswald headings, self-hosted Roboto body (one variable file, 300 to 700; evidence/vendor-fetch), and the map section 9 type, spacing, focus and tap-target fixes. Loaded after the site CSS. */
+@font-face {
+  font-family: Oswald;
+  src: url('/vendor/fonts/oswald-latin-var.woff2') format('woff2');
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Roboto;
+  src: url('/vendor/fonts/roboto-latin-var.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root, body {
+  --bg-color--body-bg: #e6e8eb;
+  --bg-color--primary: #1a1a1c;
+  --bg-color--lite-bg: #d9dce0;
+  --bg-color--lite-secondary-bg: #eceef0;
+  --bg-color--primary-lite: #c3c7cc;
+  --bg-color--lite-primary-bg: #d9dce0;
+  --bg-color--dark-bg: #b3b8be;
+  --bg-color--primary-dark: #1a1a1c;
+  --bg-color--black: #1a1a1c;
+  --bg-color--white: #f4f5f6;
+  --bg-color--secondary: #ff6a13;
+  --bg-color--brown-bg: #8f3300;
+  --color--title-color: #1a1a1c;
+  --color--content-color: #26272b;
+  --color--lite-border-color: #3d424933;
+  --color--dark-border-color: #3d4249;
+  --color--primary-border-color: #b3b8be;
+  --_typography---font-family--title-font: Oswald, "Arial Narrow", sans-serif;
+  /* section 9: 16px floor, heading line heights 1.1 to 1.2 */
+  --_font-sizes---paragraph--x-small: 16px;
+  --_font-sizes---paragraph--xx-small: 16px;
+  --_font-sizes---line-heights--xxx-small: 110%;
+  --_spacings---paddings--x-small: 96px;
+}
+
+/* Black bands: CTA, footer, the model strip, the product window, the case-study details panel and the About process
+   points (both sit on --bg-color--primary, black under option B, so their text takes the band's light colors).
+   The FAQ band is gray, not black: Joseph's 60/30/10 (coordinator 21 Dec) put black at 41.6% with it. */
+.cta-section, section[data-wf-component-id="57511b95-fe4e-9d6b-d9ec-9771015e6b6c"],
+.banner-client-logo-section, .section-regular.overflow-hide, .case-study-details-area, .process-point-item-wrap {
+  background-color: #1a1a1c; color: #c3c7cc;
+  --color--title-color: #eceef0; --color--content-color: #c3c7cc; --color--lite-border-color: #eceef026;
+  --bg-color--brown-bg: #ff6a13; --bg-color--lite-bg: #2b2c30; --bg-color--body-bg: #2b2c30; --bg-color--primary-dark: #3a3b40;
+  --bg-color--lite-secondary-bg: #2b2c30; --bg-color--primary-lite: #3a3b40;
+}
+
+/* Text on safety-orange buttons: matte black (6.06:1); white would be 2.87:1 */
+.secondary-button-wrap { color: #1a1a1c !important; }
+
+/* The template's hard-coded beige values, pointed at the color tokens */
+.services-area { background-color: color-mix(in srgb, var(--bg-color--body-bg) 93%, transparent) !important; }
+.features-left-wrap { background-color: var(--bg-color--lite-secondary-bg) !important; }
+.mission-card-area { background-color: var(--bg-color--lite-bg) !important; }
+.solution-card-bg-wrap, .blog-author-wrap, .integration-single-image-area { background-color: var(--bg-color--primary-lite) !important; }
+.integration-robot-overlay-wrap { background-image: linear-gradient(transparent 18%, var(--bg-color--lite-bg) 88%) !important; }
+.pricing-point-wrap.lite-brown { background-color: #3d4249 !important; }
+.error-message { background-color: #8f3300; color: #f4f5f6; }
+
+/* section 9 type fixes */
+.features-point-content, .case-study-single-category-link, .pricing-tab-link { font-size: 16px; }
+.faq-question, .mission-title, .features-card-title { line-height: 1.2; }
+.faq-answer-content { max-width: 68ch; }
+
+/* section 9 section rhythm: 120 desktop (unchanged), 96 tablet, 64 phone */
+@media screen and (max-width: 991px) { :root, body { --_spacings---paddings--default: 96px; --_spacings---paddings--small: 96px; --_spacings---paddings--x-small: 96px; } }
+@media screen and (max-width: 479px) { :root, body { --_spacings---paddings--default: 64px; --_spacings---paddings--small: 64px; --_spacings---paddings--x-small: 64px; } }
+
+/* section 9 tap targets */
+.footer-link, .copyright-link { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.footer-text-field, .cta-text-field, .blog-text-field { min-height: 44px; }
+
+/* section 9 visible keyboard focus: black ring on gray grounds, orange ring inside the black bands */
+a:focus-visible, button:focus-visible, .w-dropdown-toggle:focus-visible, summary:focus-visible { outline: 3px solid #1a1a1c; outline-offset: 3px; }
+.cta-section :focus-visible, .banner-client-logo-section :focus-visible,
+.section-regular.overflow-hide :focus-visible, section[data-wf-component-id="57511b95-fe4e-9d6b-d9ec-9771015e6b6c"] :focus-visible { outline-color: #ff6a13; }
+
+/* JudgeC logo: the official lockup image in the template's logo slot (fill_logo in build.py) */
+.navbar-logo-wrap, .footer-logo-wrap { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+/* Official lockup (C-J mark + "JudgeC."), one image: 40px tall in the 88px header leaves clear space above and
+   below; 32px at 767px and under */
+.jc-logo-lockup { display: block; height: 40px; width: auto; max-width: none; }
+@media screen and (max-width: 767px) { .jc-logo-lockup { height: 32px; } }
+
+/* Model strip: plain Oswald wordmarks at the template's logo height */
+.jc-model-wordmark { font-family: var(--_typography---font-family--title-font); font-size: 32px; font-weight: 500; line-height: 1.2; color: var(--color--title-color); white-space: nowrap; }
+
+/* Offers: the pricing.html price type inside a services row */
+.services-left-area .pricing-details-wrap { margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
+
+/* webflow.js's scroll focus rule (it injects this as a <style> unless html[data-wf-external-scroll-style]) */
+.wf-force-outline-none[tabindex="-1"]:focus { outline: none; }
+
+/* Case-study list: the template floats w-col-4 cards, so a taller card snags the next row (card 4 hung under card 3
+   with nine real titles of different lengths; the Results task cards do the same). Flex-wrap keeps the template's column widths and starts each row clean. */
+.case-study-area .w-dyn-items.w-row, .integration-section .w-dyn-items.w-row { display: flex; flex-wrap: wrap; }
+.case-study-area .w-dyn-items.w-row::before, .case-study-area .w-dyn-items.w-row::after,
+.integration-section .w-dyn-items.w-row::before, .integration-section .w-dyn-items.w-row::after { display: none; }
+
+/* FAQ on the storm-gray ground (see the band rule) */
+.section-regular.primary-bg { background-color: var(--bg-color--body-bg); }
+
+/* 60/30/10 orange (Joseph 21 Dec: "10% saftey orange in keywords. certain objects, pictures, geometry ... proper
+   distribution and symmetry"). Orange text on the gray ground is 2.5:1, so on gray the orange sits behind dark text
+   (a marker band, 6.06:1 for the text) and only on black does the text itself turn orange (6.0:1). */
+.jc-accent { background-image: linear-gradient(transparent 60%, #ff6a13 60%, #ff6a13 94%, transparent 94%); padding: 0 .06em; }
+.cta-section .jc-accent, .section-regular.overflow-hide .jc-accent, .banner-client-logo-section .jc-accent { background-image: none; padding: 0; color: #ff6a13; }
+/* step numbers: an orange chip, the same on all four offers rows */
+.services-step-text { display: inline-block; background-color: #ff6a13; color: #1a1a1c; padding: 4px 12px; }
+/* the template's corner brackets around every button */
+.button-vertical-line, .button-horizontal-line { background-color: #ff6a13 !important; }
+/* line icons in the offers rows, the optimize card and the CTA: recolored to safety orange */
+img[src*="/Service-Icon-"], img[src$="Optimize-Card-Icon.svg"], .cta-icon {
+  filter: brightness(0) saturate(100%) invert(48%) sepia(93%) saturate(2611%) hue-rotate(349deg) brightness(101%) contrast(102%);
+}
+/* the offers photo panels' glow: the template's brown #af5f25cc in safety orange, as Q2 did for the hero glow */
+.services-bg-wrap { background-color: #ff6a13cc; }
+
+/* 60/30/10, coordinator option (a) 21 Dec: the three home case cards carry an orange panel under the photo, black
+   text on it (6.06:1), the same on all three. Scoped to home's cards (.case-study-post-collection-item). */
+.case-study-post-collection-item .cass-study-card-wrap { background-color: #ff6a13; }
+.case-study-post-collection-item .cass-study-card-wrap, .case-study-post-collection-item .cass-study-card-wrap a,
+.case-study-post-collection-item .cass-study-card-wrap div { color: #1a1a1c; }
+.case-study-post-collection-item .button-vertical-line, .case-study-post-collection-item .button-horizontal-line { background-color: #1a1a1c !important; }
+
+/* FAQ stays black on phones (60/30/10 at 390: gray took too much of the black with it, coordinator 21 Dec) */
+@media screen and (max-width: 767px) {
+  .section-regular.primary-bg {
+    background-color: #1a1a1c; color: #c3c7cc;
+    --color--title-color: #eceef0; --color--content-color: #c3c7cc; --color--lite-border-color: #eceef026;
+    --bg-color--brown-bg: #ff6a13; --bg-color--lite-bg: #2b2c30; --bg-color--body-bg: #2b2c30; --bg-color--primary-dark: #3a3b40;
+    --bg-color--lite-secondary-bg: #2b2c30; --bg-color--primary-lite: #3a3b40;
+  }
+}
+
+/* No dead space (Joseph: "remove empty space"; coordinator 21 Dec). The template's 552/500/400px hero bottom padding
+   held the Spline scene, which is removed; the hero now ends at the normal section padding, glow kept (Q2). */
+.banner-section { padding-bottom: var(--_spacings---paddings--default); }
+/* optimize section: the stats line sits under the H2 instead of at the column's foot */
+.optimize-left-wrap { justify-content: flex-start; gap: 32px; }
+/* "See the full results" kept on one line (it wrapped to four in the narrow card) */
+.optimize-card-area a.button-area { flex: none; white-space: nowrap; }
+/* home case cards: the "Read the task" button keeps its black plate, so its label goes light (15:1) */
+.case-study-post-collection-item .case-study-bg-wrap, .case-study-post-collection-item .case-study-bg-wrap div { color: #eceef0; }
+
+/* About: the sub-banner's bottom padding plus the process section's top padding left ~150px of plain gray; the
+   process section starts at half padding instead (coordinator 21 Dec, "remove empty space") */
+.banner-area + .section-regular.lite-bg-image { padding-top: calc(var(--_spacings---paddings--default) / 2); }
+.sub-banner-section { padding-bottom: calc(var(--_spacings---paddings--default) / 2); }
+
+/* How it works: the page's main button under the three cards */
+.jc-page-button { margin-top: 48px; }
+
+/* Results data (map Results 3, Q5): template tokens only. Block text keeps a 58ch measure (below); the chart (inlined, full
+   block width like the tables) brings its own black ground (option_b_chart in build.py); tables use the title font for headers and border-token hairlines. */
+.jc-results-block { max-width: 920px; margin: 0 auto 64px; }
+.jc-results-block .section-title { margin-bottom: 16px; }
+.jc-results-text { margin-bottom: 16px; }
+.jc-results-block[data-chart] .jc-figure { display: block; width: 100%; height: auto; margin: 16px 0 24px; }
+.jc-table { width: 100%; border-collapse: collapse; margin: 8px 0 24px; font-size: 16px; }
+.jc-table th, .jc-table td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--color--primary-border-color); }
+.jc-table thead th { font-family: var(--_typography---font-family--title-font); font-weight: 500; color: var(--color--title-color); }
+.jc-table tbody th { font-weight: 400; }
+.jc-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 16px 0 24px; }
+.jc-stat-number { font-family: var(--_typography---font-family--title-font); font-size: 48px; line-height: 1.1; color: var(--color--title-color); margin: 0; }
+.jc-stat-number::after { content: ""; display: block; width: 32px; height: 4px; margin-top: 8px; background-color: #ff6a13; }
+.jc-stat-label { margin: 4px 0 0; }
+/* a one-column table (the 30 scores) runs across in rows of six instead of 30 rows down */
+.jc-table.jc-one-col thead tr, .jc-table.jc-one-col tbody { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.jc-table.jc-one-col thead th { grid-column: 1 / -1; }
+.jc-table.jc-one-col tbody tr { display: block; }
+.jc-table.jc-one-col tbody td { display: block; }
+@media screen and (max-width: 767px) {
+  .jc-table.jc-one-col tbody { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .jc-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .jc-table { font-size: 16px; display: block; overflow-x: auto; }
+}
+
+/* Results task cards: equal height per row, buttons on one line at the foot, a short last row centred */
+.integration-section .w-dyn-items.w-row { justify-content: center; }
+.integration-section .integration-collection-item { display: flex; }
+.integration-section .integration-card-wrap { flex: 1; display: flex; flex-direction: column; }
+.integration-section .integration-details-wrap { flex: 1; display: flex; flex-direction: column; }
+.integration-section .integration-button-wrap { margin-top: auto; }
+
+/* Demo rubric rows read as one list: every row is the same plate (padding, width, type). "Missed." rows keep the
+   dark plate with light text (the template's #615247 brown was 1.35:1 on it); "Met." rows get a light plate with
+   black text. The two answer paragraphs under each example get a gap */
+.pricing-point-area .pricing-point-wrap { padding: 8px 12px; align-self: stretch; }
+.pricing-point-area .pricing-point-wrap:not(.lite-brown) { background-color: #d3d6da; color: #1a1a1c; }
+.pricing-point-wrap.lite-brown { color: #eceef0; }
+.pricing-details-content + .pricing-details-content { margin-top: 12px; }
+
+/* Tap targets (section 9, 44px): home case-card and Results card title links rendered 31 to 42px tall */
+a.case-study-link, a.integration-title { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Demo: hero text to examples was 210px (70px banner foot + the pricing section's 140px top). The section top
+   drops to 48px so the whole gap is about one normal section padding (120px) */
+.banner-area + .section-regular:has(.pricing-area) { padding-top: 48px; }
+
+/* Contact: until Simone's form lands the address is the way to book. The mail card is one link (a stretched
+   mailto, 44px+), and both cards centre their content so the lede card has no empty foot */
+.contact-top-grid .contact-wrap { justify-content: center; position: relative; }
+.contact-top-grid .contact-link::after { content: ""; position: absolute; inset: 0; }
+.contact-top-grid .contact-link { min-height: 44px; display: inline-flex; align-items: center; }
+.jc-inline-mail { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Line length (section 9, 45 to 75 characters): paragraphs that ran 78 to 95 a line at 1024 and up */
+/* 68ch measured 76 to 84 characters a line in Roboto ("ch" is the width of a zero, wider than the average
+   letter); 58ch lands near 72 */
+.sub-banner-section p.banner-content { max-width: 58ch; margin-left: auto; margin-right: auto; }
+.jc-results-block p, .w-richtext p { max-width: 58ch; }
+
+/* Motion (checklist 16; motion.js adds the classes, never with reduced motion). Mask reveal: a below-the-fold
+   section photo opens from the bottom edge as it scrolls in. Pulse: a mailto link gives one orange ring on click. */
+@media (prefers-reduced-motion: no-preference) {
+  img.jc-mask { clip-path: inset(100% 0 0 0); transition: clip-path .8s cubic-bezier(.22, 1, .36, 1); }
+  img.jc-mask.jc-shown { clip-path: none; }
+  a.jc-pulse { animation: jc-pulse .45s ease-out; }
+  @keyframes jc-pulse { from { box-shadow: 0 0 0 0 #ff6a13b3; } to { box-shadow: 0 0 0 12px #ff6a1300; } }
+}
+
+/* Home fields (map item 7, coordinator 21 Dec): the orbit section holds the H2, the four groups as a grid (4 columns,
+   2x2 at tablet, stacked on phones) and the "How we do it" lines. Orange only on each heading's short rule. */
+.jc-fields { position: relative; z-index: 1; }
+.jc-fields .section-title { margin-bottom: 48px; }
+.jc-fields-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px 32px; }
+.jc-field-title { font-family: var(--_typography---font-family--title-font); font-size: 24px; line-height: 1.2; margin: 0 0 12px; }
+.jc-field-group .jc-field-title::before { content: ""; display: block; width: 32px; height: 4px; background: #ff6a13; margin-bottom: 16px; }
+.jc-field-list { margin: 0; }
+.jc-fields-how { margin-top: 56px; max-width: 58ch; }
+.jc-fields-how p { margin: 0 0 8px; }
+@media screen and (max-width: 991px) { .jc-fields-grid { grid-template-columns: repeat(2, 1fr); } }
+@media screen and (max-width: 767px) { .jc-fields-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+/* Model strip label (SITE-BLIND-CHECK.md:55): small, light on the strip's black band, centred over the marquee */
+.jc-strip-label { margin: 0 0 16px; text-align: center; font-size: 16px; letter-spacing: .04em; text-transform: uppercase; color: #c3c7cc; }
+/* the fields section sits on the gray ground (in the black band list it put home at 34.6% black, outside 30+-5) */
+.integration-logo-section { background-color: var(--bg-color--body-bg); padding-top: var(--_spacings---paddings--default); padding-bottom: var(--_spacings---paddings--default); }
+
+/* Gestalt proximity (checklist 19, t26): a footer column title sits close to its links (12px) and well clear of the
+   logo row above; the home hero's text block sits 32px under the H1, not 72px */
+.footer-widget-title-wrap { margin-bottom: 12px; }
+.footer-grid-wrap { padding-top: 72px; }
+@media screen and (max-width: 767px) { .footer-grid-wrap { padding-top: 48px; } }
+.banner-section .banner-content-area { margin-top: 32px; }
+/* Similarity: main buttons keep one height; labels stay on one line from tablet up */
+@media screen and (min-width: 768px) { .secondary-button-wrap, .primary-button-wrap { white-space: nowrap; } }
+/* 60/30/10 at 390 (t19): with the home FAQ cut, the fields section carries the phone's black band (≤767px only;
+   on desktop it stays gray, where black would push home past 35%) */
+@media screen and (max-width: 767px) {
+  .integration-logo-section { padding-top: 40px; padding-bottom: 40px; background-color: #1a1a1c; color: #c3c7cc; --color--title-color: #eceef0; --color--content-color: #c3c7cc; }
+  .integration-logo-section .jc-field-title, .integration-logo-section .section-title { color: #eceef0; }
+}
+
+/* Reduced motion: the template's GSAP and ix3 reveals park text at opacity 0 or mid-slide in inline styles until a
+   scroll trigger fires; with motion reduced, everything shows at its end state from the start */
+@media (prefers-reduced-motion: reduce) {
+  [style*="opacity"] { opacity: 1 !important; }
+  [style*="transform"], [style*="translate"] { transform: none !important; translate: none !important; }
+  [style*="visibility"] { visibility: visible !important; }
+  [style*="clip-path"] { clip-path: none !important; }
+}
+
+/* How it works (coordinator review 21 Dec): each Q&A block puts the question left and the answer right from 992px up,
+   so the dark panel has no empty half; the ladder heading sits nearer its list than the photo; the book button is
+   the site's normal centred button, not a full-width strip */
+@media screen and (min-width: 992px) {
+  .solution-card-details-wrap .solution-left-wrap { max-width: none; width: 100%; display: grid; grid-template-columns: 5fr 7fr; column-gap: 60px; align-items: start; }
+  .solution-card-details-wrap .solution-left-wrap > * { margin-top: 0; }
+}
+.solution-left-card-wrap .solution-card-title { margin-top: 40px; margin-bottom: 16px; }
+.jc-page-button { display: flex; justify-content: center; }
+.jc-page-button .button-area { width: auto; flex: 0 0 auto; }
+/* Similarity (t26): the offer cards' .large buttons keep the standard height */
+.secondary-button-wrap.large { padding-top: 20px; padding-bottom: 20px; }
+/* Case-study cards: one height per row */
+.case-study-collection-list.w-row, .w-dyn-items.w-row:has(> .case-study-collection-item) { display: flex; flex-wrap: wrap; }
+.case-study-collection-item { display: flex; }
+.case-study-collection-item > .cass-study-card-wrap { width: 100%; }
+
+/* Site test 21 Dec, fail 1: the opened phone menu sits on the dark panel, so its links are light */
+@media screen and (max-width: 991px) {
+  .w-nav-menu .nav-link-wrap, .w-nav-menu .nav-link-wrap *, .w-nav-menu .w-dropdown-toggle, .w-nav-menu .w-dropdown-toggle *, .w-nav-menu .w-dropdown-list a { color: #eceef0; }
+  .w-nav-menu .nav-link-wrap.w--current, .w-nav-menu .nav-link-wrap.w--current * { color: #ff6a13; }
+}
+/* Fail 2: the blog's quoted model answer is a light box with an orange rule, not the template's dark quote plate */
+.jc-blog-body blockquote { background: #f4f5f6 none; color: #1a1a1c; border-left: 4px solid #ff6a13; padding: 20px 24px; margin: 24px 0; font-style: normal; }
+.jc-blog-body blockquote * { color: #1a1a1c; }
+/* Fail 3: the split-text masks are one line box tall and cut descenders (g, y, commas); the letters still slide and
+   fade in, unmasked */
+[class*="gsap_split"][class*="-mask"] { overflow: visible !important; }
+/* Fail 4: a table wider than the phone scrolls inside its box; the edge shadows show there is more (they ride the
+   scroll, background-attachment local over scroll) */
+.jc-table-scroll { overflow-x: auto; margin: 8px 0 24px;
+  background: linear-gradient(to right, #e6e8eb 30%, rgba(230,232,235,0)) left / 40px 100% no-repeat local,
+              linear-gradient(to left, #e6e8eb 30%, rgba(230,232,235,0)) right / 40px 100% no-repeat local,
+              radial-gradient(farthest-side at 0 50%, rgba(26,26,28,.25), transparent) left / 14px 100% no-repeat scroll,
+              radial-gradient(farthest-side at 100% 50%, rgba(26,26,28,.25), transparent) right / 14px 100% no-repeat scroll; }
+.jc-table-scroll .jc-table { margin: 0; min-width: 100%; width: max-content; }
+@media screen and (min-width: 768px) { .jc-table-scroll .jc-table { width: 100%; } }
+/* Fail 5: home's worked example (demo.md example 1) in place of the stock chart photo */
+.jc-example { max-width: 860px; margin: 40px auto 0; padding: 40px; background: #1a1a1c; color: #c3c7cc; }
+.jc-example .jc-example-title { color: #eceef0; margin: 0 0 16px; }
+.jc-example p, .jc-example blockquote { margin: 0 0 16px; max-width: none; }
+.jc-example strong { color: #eceef0; font-weight: 500; }
+.jc-example blockquote { border-left: 4px solid #ff6a13; padding: 12px 20px; background: #26272b; font-style: normal; font-size: inherit; }
+.jc-example-rubric { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 4px; }
+.jc-example-rubric li { display: flex; justify-content: space-between; gap: 24px; padding: 12px 16px; }
+.jc-example-rubric li.jc-met { background: #d3d6da; color: #1a1a1c; }
+.jc-example-rubric li.jc-missed { background: #3d4249; color: #eceef0; }
+.jc-example-rubric .jc-verdict { flex: 0 0 auto; font-weight: 700; }
+.jc-example-rubric li.jc-missed .jc-verdict { color: #ff8a47; }
+@media screen and (max-width: 767px) { .jc-example { padding: 24px 16px; } .jc-example-rubric li { flex-direction: column; gap: 4px; } }
+/* Fails 6, 7: a main button placed inside a card */
+.jc-inline-button { justify-content: flex-start; margin-top: 24px; }
+/* Fail 7: About's closing box spans the row (no empty grey block beside it) */
+.mission-card-area.fifth { grid-column: 1 / -1; }
+/* About process: the right column was removed, so pills and photo share one row from 992px up; equal pills;
+   the fields strip reads in sentence case */
+@media screen and (min-width: 992px) {
+  .process-grid { grid-template-columns: 1fr; }
+  .process-point-area { display: grid; grid-template-columns: 1fr 1fr; column-gap: 60px; align-items: center; }
+}
+.process-point-wrap { align-items: stretch; }
+.process-point-item-wrap { width: 100%; max-width: 360px; }
+.report-content { text-transform: none; }
+/* Fail 8: blog cards show the date and the first sentence */
+.jc-blog-card .jc-blog-date { margin: 0 0 8px; font-size: 16px; color: #3d4249; }
+.jc-blog-card .jc-blog-summary { margin: 12px 0 0; }
+/* Fail 9: blog post and case-study detail. Title, date and body share one left edge; the body column sits on the
+   page ground above the decorative grid lines; the scores box clears the CTA's round photo */
+.blog-single-area { max-width: 820px; margin-left: auto; margin-right: auto; }
+.blog-single-top-area, .blog-single-top-details-wrap, .blog-single-title-wrap, .jc-blog-body { margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; max-width: none; text-align: left; }
+.jc-blog-body, .case-study-summary-area { position: relative; z-index: 1; background-color: #e6e8eb; }
+.jc-blog-body p, .jc-blog-body li { max-width: none; }
+.case-study-single-left-wrap .sub-page-banner-title-wrap { text-align: left; margin-left: 0; }
+@media screen and (min-width: 992px) { .case-study-summary-area { margin-bottom: 120px; } }
+@media screen and (min-width: 992px) {
+  .case-study-summary-wrap { padding-left: 0; padding-right: 0; margin-left: 272px; margin-right: 20px; max-width: 820px; }
+}
