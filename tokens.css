@@ -419,3 +419,13 @@ a.blog-post-link { display: inline-flex; align-items: center; min-height: 44px; 
 .nav-button-wrap .large-button-icon-wrap { margin-left: 10px; }
 footer .large-button, .footer-wrap .large-button { padding: 14px 24px; width: auto; align-self: flex-start; }
 footer .large-button-text, .footer-wrap .large-button-text { white-space: nowrap; }
+
+/* Home "How we do it" (Joseph, 21 Dec 2026: "this isnt algined properly"): sits on the same 4-column grid as the
+   field groups above, so the heading lines up with column 1 and each line with columns 2 to 4. Full width, no 58ch cap. */
+@media screen and (min-width: 992px) {
+  .jc-fields-how { max-width: none; grid-template-columns: repeat(4, 1fr); column-gap: 32px; border-top: 1px solid rgba(0,0,0,.12); padding-top: 32px; }
+  .jc-fields-how .jc-field-title { margin: 0; }
+}
+@media screen and (max-width: 991px) {
+  .jc-fields-how { border-top: 1px solid rgba(0,0,0,.12); padding-top: 24px; }
+}
