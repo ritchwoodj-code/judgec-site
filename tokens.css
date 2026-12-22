@@ -287,10 +287,12 @@ a.case-study-link, a.integration-title { display: inline-flex; align-items: cent
 .case-study-collection-item { display: flex; }
 .case-study-collection-item > .cass-study-card-wrap { width: 100%; }
 
-/* Site test 21 Dec, fail 1: the opened phone menu sits on the dark panel, so its links are light */
+/* Site test 21 Dec, fail 1: the opened phone menu sits on the dark panel, so its links and line icons are light.
+   Scoped to the open menu ([data-nav-menu-open], set by webflow.js), so with no JS the in-flow links stay dark */
 @media screen and (max-width: 991px) {
-  .w-nav-menu .nav-link-wrap, .w-nav-menu .nav-link-wrap *, .w-nav-menu .w-dropdown-toggle, .w-nav-menu .w-dropdown-toggle *, .w-nav-menu .w-dropdown-list a { color: #eceef0; }
-  .w-nav-menu .nav-link-wrap.w--current, .w-nav-menu .nav-link-wrap.w--current * { color: #ff6a13; }
+  [data-nav-menu-open] .nav-link-wrap, [data-nav-menu-open] .nav-link-wrap *, [data-nav-menu-open] .w-dropdown-toggle, [data-nav-menu-open] .w-dropdown-toggle *, [data-nav-menu-open] .w-dropdown-list a { color: #eceef0; }
+  [data-nav-menu-open] .nav-link-wrap.w--current, [data-nav-menu-open] .nav-link-wrap.w--current * { color: #ff6a13; }
+  [data-nav-menu-open] .nav-icon-wrap img, [data-nav-menu-open] .w-dropdown-toggle img { filter: invert(1) brightness(1.8); }
 }
 /* Fail 2: the blog's quoted model answer is a light box with an orange rule, not the template's dark quote plate */
 .jc-blog-body blockquote { background: #f4f5f6 none; color: #1a1a1c; border-left: 4px solid #ff6a13; padding: 20px 24px; margin: 24px 0; font-style: normal; }
@@ -347,3 +349,63 @@ a.case-study-link, a.integration-title { display: inline-flex; align-items: cent
 @media screen and (min-width: 992px) {
   .case-study-summary-wrap { padding-left: 0; padding-right: 0; margin-left: 272px; margin-right: 20px; max-width: 820px; }
 }
+/* Footer (Joseph 21 Dec): one grid across the full width with equal gutters: brand | Pages | More | button.
+   Phone: logo and address, the two link columns side by side, the button, then the copyright */
+.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; column-gap: 48px; row-gap: 40px; justify-content: stretch; align-items: start; }
+.jc-footer-brand .jc-footer-line { margin: 16px 0 12px; max-width: 36ch; color: #c3c7cc; }
+.jc-footer-mail { display: inline-flex; align-items: center; min-height: 44px; color: #eceef0; }
+.jc-footer-cta { display: flex; justify-content: flex-end; }
+.footer-grid-wrap { padding-left: 40px; padding-right: 40px; }
+@media screen and (max-width: 991px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .jc-footer-brand, .jc-footer-cta { grid-column: 1 / -1; }
+  .jc-footer-cta { justify-content: flex-start; }
+}
+@media screen and (max-width: 767px) {
+  .jc-footer-brand .jc-footer-line { display: none; }
+  .footer-grid-wrap { padding-left: 16px; padding-right: 16px; }
+}
+/* t13, t14 and site test 10: the Missed word stays AA on its plate; the example, About strip and blog text keep a
+   readable measure; the blog title links and cards meet tap size and one row height */
+.jc-example-rubric li.jc-missed .jc-verdict { color: #ffb07a; }
+.jc-example p, .jc-example blockquote { max-width: 62ch; }
+.report-content { max-width: 58ch; margin-left: auto; margin-right: auto; }
+.jc-blog-body p, .jc-blog-body li, .jc-blog-body blockquote { max-width: 62ch; }
+a.blog-post-link { display: inline-flex; align-items: center; min-height: 44px; }
+.w-dyn-items.w-row:has(> .blog-collection-item), .w-dyn-items.w-row:has(> .related-blog-collection-item) { display: flex; flex-wrap: wrap; }
+.blog-collection-item, .related-blog-collection-item { display: flex; }
+.blog-collection-item > *, .related-blog-collection-item > * { width: 100%; }
+@media screen and (min-width: 992px) and (max-width: 1279px) { .case-study-summary-wrap { margin-left: 0; } }
+/* Recheck fail 2: under 768px a wide table becomes one card per row: the row's task as the card title, then each
+   model and its score on its own line (label from data-label, the column header) */
+@media screen and (max-width: 767px) {
+  .jc-table-scroll { overflow: visible; background: none; }
+  .jc-table-scroll .jc-table, .jc-table-scroll .jc-table tbody { display: block; width: 100%; }
+  .jc-table-scroll .jc-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .jc-table-scroll .jc-table tr { display: block; margin: 0 0 12px; padding: 12px 16px; background: #d3d6da; border-top: 3px solid #ff6a13; }
+  .jc-table-scroll .jc-table tbody th { display: block; padding: 0 0 8px; border: 0; font-family: var(--_typography---font-family--title-font); font-size: 18px; color: #1a1a1c; }
+  .jc-table-scroll .jc-table td { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid rgba(26,26,28,.15); }
+  .jc-table-scroll .jc-table td:last-child { border-bottom: 0; }
+  .jc-table-scroll .jc-table td::before { content: attr(data-label); color: #3d4249; }
+}
+/* Recheck fail 3: blog cards: date, title and summary share the content area's inset; an orange top rule */
+.jc-blog-card .blog-post-card-wrap { border-top: 3px solid #ff6a13; height: 100%; }
+.jc-blog-card .blog-post-content-area { display: flex; flex-direction: column; align-items: flex-start; }
+.jc-blog-card .jc-blog-summary { max-width: 62ch; overflow-wrap: anywhere; }
+/* Footer grid cells may shrink (the template gave each column a 200-300px floor) */
+.footer-grid > .footer-widget-wrap { min-width: 0; }
+@media screen and (max-width: 767px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; } }
+/* Site test minor items: case-card photos sit flush (text keeps the card's inset); the header button keeps one line */
+.cass-study-card-wrap { padding-left: 0; }
+.cass-study-image-area { margin-left: 0; }
+.cass-study-card-wrap > :not(.cass-study-image-area) { padding-left: 32px; padding-right: 32px; }
+.nav-button-wrap { max-width: none; }
+.nav-button-wrap .secondary-button-wrap, .nav-button-wrap .primary-button-wrap { white-space: nowrap; }
+/* Home "How we do it": the lead and its lines run across the full width beside each other from 992px up */
+@media screen and (min-width: 992px) {
+  .jc-fields-how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 48px; align-items: start; }
+  .jc-fields-how > * { margin-top: 0; }
+}
+/* Demo: the Missed cross reads on its dark chip (light icon, orange chip) */
+.pricing-point-wrap.lite-brown .pricing-point-icon-wrap { background-color: #ff6a13; }
+.pricing-point-wrap.lite-brown .pricing-point-icon-wrap img { filter: brightness(0) invert(1); }
