@@ -1,5 +1,4 @@
-/* JudgeC token layer over the AzioFlow template (5.12). Option B colors (evidence/azio-options/option-b.vars.css,
-   common.css), Oswald headings, self-hosted Roboto body (one variable file, 300 to 700; evidence/vendor-fetch), and the map section 9 type, spacing, focus and tap-target fixes. Loaded after the site CSS. */
+
 @font-face {
   font-family: Oswald;
   src: url('/vendor/fonts/oswald-latin-var.woff2') format('woff2');
@@ -35,16 +34,13 @@
   --color--dark-border-color: #3d4249;
   --color--primary-border-color: #b3b8be;
   --_typography---font-family--title-font: Oswald, "Arial Narrow", sans-serif;
-  /* section 9: 16px floor, heading line heights 1.1 to 1.2 */
+  
   --_font-sizes---paragraph--x-small: 16px;
   --_font-sizes---paragraph--xx-small: 16px;
   --_font-sizes---line-heights--xxx-small: 110%;
   --_spacings---paddings--x-small: 96px;
 }
 
-/* Black bands: CTA, footer, the model strip, the product window, the case-study details panel and the About process
-   points (both sit on --bg-color--primary, black under option B, so their text takes the band's light colors).
-   The FAQ band is gray, not black: Joseph's 60/30/10 (coordinator 21 Dec) put black at 41.6% with it. */
 .cta-section, section[data-wf-component-id="57511b95-fe4e-9d6b-d9ec-9771015e6b6c"],
 .banner-client-logo-section, .section-regular.overflow-hide, .case-study-details-area, .process-point-item-wrap {
   background-color: #1a1a1c; color: #c3c7cc;
@@ -53,11 +49,20 @@
   --bg-color--lite-secondary-bg: #2b2c30; --bg-color--primary-lite: #3a3b40;
 }
 
-/* Text on safety-orange buttons: matte black (6.06:1); white would be 2.87:1 */
 .secondary-button-wrap { color: #1a1a1c !important; }
 
-/* The template's hard-coded beige values, pointed at the color tokens */
-.services-area { background-color: color-mix(in srgb, var(--bg-color--body-bg) 93%, transparent) !important; }
+.button-area:hover .secondary-button-wrap, .secondary-button-wrap:hover { background-color: #ff8a42 !important; }
+
+.integration-card-wrap .button-area:hover .primary-button-wrap, .case-study-collection-item .case-study-button-area:hover .case-study-bg-wrap,
+.case-study-collection-item .case-study-button-area:hover .case-study-bg-wrap div { color: #1a1a1c !important; }
+.case-study-post-collection-item .case-study-button-area:hover .case-study-bg-wrap { background-color: #3a3b40 !important; }
+@media (hover: none), (max-width: 767px) { .integration-card-wrap .primary-button-wrap { background-color: #ff6a13 !important; color: #1a1a1c !important; } }   
+
+.case-study-collection-item .case-study-link:hover { color: #ff6a13 !important; }
+
+.services-area { background-color: var(--bg-color--body-bg) !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+@media screen and (max-width: 767px) { .services-image-wrap { position: relative; } }
 .features-left-wrap { background-color: var(--bg-color--lite-secondary-bg) !important; }
 .mission-card-area { background-color: var(--bg-color--lite-bg) !important; }
 .solution-card-bg-wrap, .blog-author-wrap, .integration-single-image-area { background-color: var(--bg-color--primary-lite) !important; }
@@ -65,73 +70,89 @@
 .pricing-point-wrap.lite-brown { background-color: #3d4249 !important; }
 .error-message { background-color: #8f3300; color: #f4f5f6; }
 
-/* section 9 type fixes */
 .features-point-content, .case-study-single-category-link, .pricing-tab-link { font-size: 16px; }
 .faq-question, .mission-title, .features-card-title { line-height: 1.2; }
 .faq-answer-content { max-width: 68ch; }
 
-/* section 9 section rhythm: 120 desktop (unchanged), 96 tablet, 64 phone */
 @media screen and (max-width: 991px) { :root, body { --_spacings---paddings--default: 96px; --_spacings---paddings--small: 96px; --_spacings---paddings--x-small: 96px; } }
 @media screen and (max-width: 479px) { :root, body { --_spacings---paddings--default: 64px; --_spacings---paddings--small: 64px; --_spacings---paddings--x-small: 64px; } }
 
-/* section 9 tap targets */
 .footer-link, .copyright-link { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 .footer-text-field, .cta-text-field, .blog-text-field { min-height: 44px; }
 
-/* section 9 visible keyboard focus: black ring on gray grounds, orange ring inside the black bands */
-a:focus-visible, button:focus-visible, .w-dropdown-toggle:focus-visible, summary:focus-visible { outline: 3px solid #1a1a1c; outline-offset: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible,
+[tabindex="0"]:focus-visible, .w-input:focus-visible, .w-select:focus-visible, .w-nav-button:focus-visible,
+.w-dropdown-toggle:focus-visible, .w-dropdown-link:focus-visible { outline: 3px solid #1a1a1c; outline-offset: 3px; }
 .cta-section :focus-visible, .banner-client-logo-section :focus-visible,
-.section-regular.overflow-hide :focus-visible, section[data-wf-component-id="57511b95-fe4e-9d6b-d9ec-9771015e6b6c"] :focus-visible { outline-color: #ff6a13; }
+.section-regular.overflow-hide :focus-visible, section[data-wf-component-id="57511b95-fe4e-9d6b-d9ec-9771015e6b6c"] :focus-visible,
+.cass-study-card-wrap :focus-visible, .integration-card-wrap :focus-visible,
+[data-nav-menu-open] :focus-visible { outline-color: #ff6a13; }
 
-/* JudgeC logo: the official lockup image in the template's logo slot (fill_logo in build.py) */
+.case-study-post-collection-item .cass-study-card-wrap :focus-visible { outline-color: #1a1a1c; }
+
+.section-regular.overflow-hide:has(+ .cta-section) .features-button-wrap { margin-bottom: 32px; }
+
+a, button, input, select, textarea, summary, [tabindex] { scroll-margin: 8px; }
+
+.navbar-logo-wrap:focus-visible, .w-dropdown-toggle:focus-visible { outline-offset: -3px; }
+
+.w-nav-button:focus-visible { outline-offset: -6px; outline-color: #ff6a13; }
+.w-nav-button.w--open:focus-visible { outline-color: #1a1a1c; }
+
+.services-area:focus-within { z-index: 1; }
+
+@media screen and (max-width: 767px), screen and (max-height: 719px), screen and (min-width: 1600px) and (max-height: 759px) {
+  .services-area { position: relative; top: auto; } }
+
+@media screen and (max-width: 479px) { .services-area .services-image-area { height: 244px; padding-top: 12px; padding-bottom: 12px; } }
+
+.services-button-wrap:focus-within, .services-button-wrap:focus-within * { opacity: 1 !important; visibility: visible !important; transform: none !important; }
+
+[animate]:has(:focus-visible), [banner]:has(:focus-visible), .cta-section:has(:focus-visible), .cta-logo-wrap:has(:focus-visible),
+.cta-bottom-wrap:has(:focus-visible), .cta-form-wrap:has(:focus-visible), .footer-grid:has(:focus-visible),
+.footer-link-area:has(:focus-visible), .footer-link:focus-visible,
+
+[style*="transform"]:has(:focus-visible), [style*="transform"]:focus-visible,
+[style*="translate"]:has(:focus-visible), [style*="translate"]:focus-visible {
+  transform: none !important; translate: none !important; opacity: 1 !important; }
+
 .navbar-logo-wrap, .footer-logo-wrap { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-/* Official lockup (C-J mark + "JudgeC."), one image: 40px tall in the 88px header leaves clear space above and
-   below; 32px at 767px and under */
+
 .jc-logo-lockup { display: block; height: 40px; width: auto; max-width: none; }
 @media screen and (max-width: 767px) { .jc-logo-lockup { height: 32px; } }
 
-/* Model strip: plain Oswald wordmarks at the template's logo height */
 .jc-model-wordmark { font-family: var(--_typography---font-family--title-font); font-size: 32px; font-weight: 500; line-height: 1.2; color: var(--color--title-color); white-space: nowrap; }
 
-/* Offers: the pricing.html price type inside a services row */
 .services-left-area .pricing-details-wrap { margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
 
-/* webflow.js's scroll focus rule (it injects this as a <style> unless html[data-wf-external-scroll-style]) */
 .wf-force-outline-none[tabindex="-1"]:focus { outline: none; }
 
-/* Case-study list: the template floats w-col-4 cards, so a taller card snags the next row (card 4 hung under card 3
-   with nine real titles of different lengths; the Results task cards do the same). Flex-wrap keeps the template's column widths and starts each row clean. */
 .case-study-area .w-dyn-items.w-row, .integration-section .w-dyn-items.w-row { display: flex; flex-wrap: wrap; }
 .case-study-area .w-dyn-items.w-row::before, .case-study-area .w-dyn-items.w-row::after,
 .integration-section .w-dyn-items.w-row::before, .integration-section .w-dyn-items.w-row::after { display: none; }
 
-/* FAQ on the storm-gray ground (see the band rule) */
 .section-regular.primary-bg { background-color: var(--bg-color--body-bg); }
 
-/* 60/30/10 orange (Joseph 21 Dec: "10% saftey orange in keywords. certain objects, pictures, geometry ... proper
-   distribution and symmetry"). Orange text on the gray ground is 2.5:1, so on gray the orange sits behind dark text
-   (a marker band, 6.06:1 for the text) and only on black does the text itself turn orange (6.0:1). */
 .jc-accent { background-image: linear-gradient(transparent 60%, #ff6a13 60%, #ff6a13 94%, transparent 94%); padding: 0 .06em; }
 .cta-section .jc-accent, .section-regular.overflow-hide .jc-accent, .banner-client-logo-section .jc-accent { background-image: none; padding: 0; color: #ff6a13; }
-/* step numbers: an orange chip, the same on all four offers rows */
+
 .services-step-text { display: inline-block; background-color: #ff6a13; color: #1a1a1c; padding: 4px 12px; }
-/* the template's corner brackets around every button */
+
 .button-vertical-line, .button-horizontal-line { background-color: #ff6a13 !important; }
-/* line icons in the offers rows, the optimize card and the CTA: recolored to safety orange */
+
 img[src*="/Service-Icon-"], img[src$="Optimize-Card-Icon.svg"], .cta-icon {
   filter: brightness(0) saturate(100%) invert(48%) sepia(93%) saturate(2611%) hue-rotate(349deg) brightness(101%) contrast(102%);
 }
-/* the offers photo panels' glow: the template's brown #af5f25cc in safety orange, as Q2 did for the hero glow */
+
+.optimize-icon-wrap, .services-icon-wrap { flex-shrink: 0; }
+
 .services-bg-wrap { background-color: #ff6a13cc; }
 
-/* 60/30/10, coordinator option (a) 21 Dec: the three home case cards carry an orange panel under the photo, black
-   text on it (6.06:1), the same on all three. Scoped to home's cards (.case-study-post-collection-item). */
 .case-study-post-collection-item .cass-study-card-wrap { background-color: #ff6a13; }
 .case-study-post-collection-item .cass-study-card-wrap, .case-study-post-collection-item .cass-study-card-wrap a,
 .case-study-post-collection-item .cass-study-card-wrap div { color: #1a1a1c; }
 .case-study-post-collection-item .button-vertical-line, .case-study-post-collection-item .button-horizontal-line { background-color: #1a1a1c !important; }
 
-/* FAQ stays black on phones (60/30/10 at 390: gray took too much of the black with it, coordinator 21 Dec) */
 @media screen and (max-width: 767px) {
   .section-regular.primary-bg {
     background-color: #1a1a1c; color: #c3c7cc;
@@ -139,32 +160,27 @@ img[src*="/Service-Icon-"], img[src$="Optimize-Card-Icon.svg"], .cta-icon {
     --bg-color--brown-bg: #ff6a13; --bg-color--lite-bg: #2b2c30; --bg-color--body-bg: #2b2c30; --bg-color--primary-dark: #3a3b40;
     --bg-color--lite-secondary-bg: #2b2c30; --bg-color--primary-lite: #3a3b40;
   }
+  .section-regular.primary-bg :focus-visible { outline-color: #ff6a13; }
 }
 
-/* No dead space (Joseph: "remove empty space"; coordinator 21 Dec). The template's 552/500/400px hero bottom padding
-   held the Spline scene, which is removed; the hero now ends at the normal section padding, glow kept (Q2). */
 .banner-section { padding-bottom: var(--_spacings---paddings--default); }
-/* optimize section: the stats line sits under the H2 instead of at the column's foot */
+
 .optimize-left-wrap { justify-content: flex-start; gap: 32px; }
-/* "See the full results" kept on one line (it wrapped to four in the narrow card) */
+
 .optimize-card-area a.button-area { flex: none; white-space: nowrap; }
-/* home case cards: the "Read the task" button keeps its black plate, so its label goes light (15:1) */
+
 .case-study-post-collection-item .case-study-bg-wrap, .case-study-post-collection-item .case-study-bg-wrap div { color: #eceef0; }
 
-/* About: the sub-banner's bottom padding plus the process section's top padding left ~150px of plain gray; the
-   process section starts at half padding instead (coordinator 21 Dec, "remove empty space") */
 .banner-area + .section-regular.lite-bg-image { padding-top: calc(var(--_spacings---paddings--default) / 2); }
 .sub-banner-section { padding-bottom: calc(var(--_spacings---paddings--default) / 2); }
 
-/* How it works: the page's main button under the three cards */
 .jc-page-button { margin-top: 48px; }
 
-/* Results data (map Results 3, Q5): template tokens only. Block text keeps a 58ch measure (below); the chart (inlined, full
-   block width like the tables) brings its own black ground (option_b_chart in build.py); tables use the title font for headers and border-token hairlines. */
 .jc-results-block { max-width: 920px; margin: 0 auto 64px; }
 .jc-results-block .section-title { margin-bottom: 16px; }
 .jc-results-text { margin-bottom: 16px; }
-.jc-results-block[data-chart] .jc-figure { display: block; width: 100%; height: auto; margin: 16px 0 24px; }
+.jc-results-block[data-chart] .jc-figure { display: block; width: 100%; height: 224px; margin: 16px 0 24px; }
+@media screen and (min-width: 768px) { .jc-results-block[data-chart] .jc-figure { height: 360px; } }
 .jc-table { width: 100%; border-collapse: collapse; margin: 8px 0 24px; font-size: 16px; }
 .jc-table th, .jc-table td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--color--primary-border-color); }
 .jc-table thead th { font-family: var(--_typography---font-family--title-font); font-weight: 500; color: var(--color--title-color); }
@@ -173,7 +189,7 @@ img[src*="/Service-Icon-"], img[src$="Optimize-Card-Icon.svg"], .cta-icon {
 .jc-stat-number { font-family: var(--_typography---font-family--title-font); font-size: 48px; line-height: 1.1; color: var(--color--title-color); margin: 0; }
 .jc-stat-number::after { content: ""; display: block; width: 32px; height: 4px; margin-top: 8px; background-color: #ff6a13; }
 .jc-stat-label { margin: 4px 0 0; }
-/* a one-column table (the 30 scores) runs across in rows of six instead of 30 rows down */
+
 .jc-table.jc-one-col thead tr, .jc-table.jc-one-col tbody { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .jc-table.jc-one-col thead th { grid-column: 1 / -1; }
 .jc-table.jc-one-col tbody tr { display: block; }
@@ -184,52 +200,45 @@ img[src*="/Service-Icon-"], img[src$="Optimize-Card-Icon.svg"], .cta-icon {
   .jc-table { font-size: 16px; display: block; overflow-x: auto; }
 }
 
-/* Results task cards: equal height per row, buttons on one line at the foot, a short last row centred */
 .integration-section .w-dyn-items.w-row { justify-content: center; }
 .integration-section .integration-collection-item { display: flex; }
 .integration-section .integration-card-wrap { flex: 1; display: flex; flex-direction: column; }
 .integration-section .integration-details-wrap { flex: 1; display: flex; flex-direction: column; }
 .integration-section .integration-button-wrap { margin-top: auto; }
 
-/* Demo rubric rows read as one list: every row is the same plate (padding, width, type). "Missed." rows keep the
-   dark plate with light text (the template's #615247 brown was 1.35:1 on it); "Met." rows get a light plate with
-   black text. The two answer paragraphs under each example get a gap */
 .pricing-point-area .pricing-point-wrap { padding: 8px 12px; align-self: stretch; }
 .pricing-point-area .pricing-point-wrap:not(.lite-brown) { background-color: #d3d6da; color: #1a1a1c; }
 .pricing-point-wrap.lite-brown { color: #eceef0; }
 .pricing-details-content + .pricing-details-content { margin-top: 12px; }
 
-/* Tap targets (section 9, 44px): home case-card and Results card title links rendered 31 to 42px tall */
 a.case-study-link, a.integration-title { display: inline-flex; align-items: center; min-height: 44px; }
 
-/* Demo: hero text to examples was 210px (70px banner foot + the pricing section's 140px top). The section top
-   drops to 48px so the whole gap is about one normal section padding (120px) */
 .banner-area + .section-regular:has(.pricing-area) { padding-top: 48px; }
 
-/* Contact: until Simone's form lands the address is the way to book. The mail card is one link (a stretched
-   mailto, 44px+), and both cards centre their content so the lede card has no empty foot */
 .contact-top-grid .contact-wrap { justify-content: center; position: relative; }
 .contact-top-grid .contact-link::after { content: ""; position: absolute; inset: 0; }
 .contact-top-grid .contact-link { min-height: 44px; display: inline-flex; align-items: center; }
 .jc-inline-mail { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
-/* Line length (section 9, 45 to 75 characters): paragraphs that ran 78 to 95 a line at 1024 and up */
-/* 68ch measured 76 to 84 characters a line in Roboto ("ch" is the width of a zero, wider than the average
-   letter); 58ch lands near 72 */
 .sub-banner-section p.banner-content { max-width: 58ch; margin-left: auto; margin-right: auto; }
 .jc-results-block p, .w-richtext p { max-width: 58ch; }
 
-/* Motion (checklist 16; motion.js adds the classes, never with reduced motion). Mask reveal: a below-the-fold
-   section photo opens from the bottom edge as it scrolls in. Pulse: a mailto link gives one orange ring on click. */
 @media (prefers-reduced-motion: no-preference) {
-  img.jc-mask { clip-path: inset(100% 0 0 0); transition: clip-path .8s cubic-bezier(.22, 1, .36, 1); }
-  img.jc-mask.jc-shown { clip-path: none; }
+  .jc-rise { opacity: 0; transform: translateY(12px); }
+  .jc-rise.jc-shown { opacity: 1; transform: none; transition: opacity .2s ease-out, transform .2s ease-out; }
+  img.jc-mask { clip-path: inset(100% 0 0 0); }
+  
+  img.jc-mask.jc-shown { clip-path: inset(0 0 0 0); transition: clip-path .25s ease-out; }
+  
+  .jc-rise:focus-within, a:focus img.jc-mask { opacity: 1; transform: none; clip-path: inset(0 0 0 0); transition: none; }
   a.jc-pulse { animation: jc-pulse .45s ease-out; }
   @keyframes jc-pulse { from { box-shadow: 0 0 0 0 #ff6a13b3; } to { box-shadow: 0 0 0 12px #ff6a1300; } }
 }
 
-/* Home fields (map item 7, coordinator 21 Dec): the orbit section holds the H2, the four groups as a grid (4 columns,
-   2x2 at tablet, stacked on phones) and the "How we do it" lines. Orange only on each heading's short rule. */
+@media print {
+  .jc-rise, img.jc-mask { opacity: 1 !important; transform: none !important; clip-path: none !important; transition: none !important; }
+}
+
 .jc-fields { position: relative; z-index: 1; }
 .jc-fields .section-title { margin-bottom: 48px; }
 .jc-fields-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px 32px; }
@@ -241,28 +250,30 @@ a.case-study-link, a.integration-title { display: inline-flex; align-items: cent
 @media screen and (max-width: 991px) { .jc-fields-grid { grid-template-columns: repeat(2, 1fr); } }
 @media screen and (max-width: 767px) { .jc-fields-grid { grid-template-columns: 1fr; gap: 32px; } }
 
-/* Model strip label (SITE-BLIND-CHECK.md:55): small, light on the strip's black band, centred over the marquee */
-.jc-strip-label { margin: 0 0 16px; text-align: center; font-size: 16px; letter-spacing: .04em; text-transform: uppercase; color: #c3c7cc; }
-/* the fields section sits on the gray ground (in the black band list it put home at 34.6% black, outside 30+-5) */
+.jc-strip-label { margin: 0 0 16px; padding: 0 48px; text-align: center; font-size: 16px; letter-spacing: .04em; text-transform: uppercase; color: #c3c7cc; }
+
+.banner-client-logo-section > .w-container { position: relative; }
+.jc-pause { position: absolute; top: -12px; right: 8px; z-index: 1; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid #eceef026; background: #1a1a1c; color: #eceef0; cursor: pointer; }
+.jc-pause svg { width: 20px; height: 20px; fill: currentColor; }
+.jc-pause .jc-pause-play, .jc-pause[aria-pressed="true"] .jc-pause-bars { display: none; }
+.jc-pause[aria-pressed="true"] .jc-pause-play { display: inline; }
+
+.faq-question-wrap:focus-visible { outline-offset: -3px; position: relative; z-index: 1; }
+
 .integration-logo-section { background-color: var(--bg-color--body-bg); padding-top: var(--_spacings---paddings--default); padding-bottom: var(--_spacings---paddings--default); }
 
-/* Gestalt proximity (checklist 19, t26): a footer column title sits close to its links (12px) and well clear of the
-   logo row above; the home hero's text block sits 32px under the H1, not 72px */
 .footer-widget-title-wrap { margin-bottom: 12px; }
 .footer-grid-wrap { padding-top: 72px; }
 @media screen and (max-width: 767px) { .footer-grid-wrap { padding-top: 48px; } }
 .banner-section .banner-content-area { margin-top: 32px; }
-/* Similarity: main buttons keep one height; labels stay on one line from tablet up */
+
 @media screen and (min-width: 768px) { .secondary-button-wrap, .primary-button-wrap { white-space: nowrap; } }
-/* 60/30/10 at 390 (t19): with the home FAQ cut, the fields section carries the phone's black band (≤767px only;
-   on desktop it stays gray, where black would push home past 35%) */
+
 @media screen and (max-width: 767px) {
   .integration-logo-section { padding-top: 40px; padding-bottom: 40px; background-color: #1a1a1c; color: #c3c7cc; --color--title-color: #eceef0; --color--content-color: #c3c7cc; }
   .integration-logo-section .jc-field-title, .integration-logo-section .section-title { color: #eceef0; }
 }
 
-/* Reduced motion: the template's GSAP and ix3 reveals park text at opacity 0 or mid-slide in inline styles until a
-   scroll trigger fires; with motion reduced, everything shows at its end state from the start */
 @media (prefers-reduced-motion: reduce) {
   [style*="opacity"] { opacity: 1 !important; }
   [style*="transform"], [style*="translate"] { transform: none !important; translate: none !important; }
@@ -270,38 +281,36 @@ a.case-study-link, a.integration-title { display: inline-flex; align-items: cent
   [style*="clip-path"] { clip-path: none !important; }
 }
 
-/* How it works (coordinator review 21 Dec): each Q&A block puts the question left and the answer right from 992px up,
-   so the dark panel has no empty half; the ladder heading sits nearer its list than the photo; the book button is
-   the site's normal centred button, not a full-width strip */
 @media screen and (min-width: 992px) {
   .solution-card-details-wrap .solution-left-wrap { max-width: none; width: 100%; display: grid; grid-template-columns: 5fr 7fr; column-gap: 60px; align-items: start; }
   .solution-card-details-wrap .solution-left-wrap > * { margin-top: 0; }
 }
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .solution-card-details-wrap .solution-left-wrap { max-width: none; width: 100%; }
+  .solution-card-details-wrap .solution-content { max-width: 64ch; }
+}
 .solution-left-card-wrap .solution-card-title { margin-top: 40px; margin-bottom: 16px; }
 .jc-page-button { display: flex; justify-content: center; }
 .jc-page-button .button-area { width: auto; flex: 0 0 auto; }
-/* Similarity (t26): the offer cards' .large buttons keep the standard height */
+
 .secondary-button-wrap.large { padding-top: 20px; padding-bottom: 20px; }
-/* Case-study cards: one height per row */
+
 .case-study-collection-list.w-row, .w-dyn-items.w-row:has(> .case-study-collection-item) { display: flex; flex-wrap: wrap; }
 .case-study-collection-item { display: flex; }
 .case-study-collection-item > .cass-study-card-wrap { width: 100%; }
 
-/* Site test 21 Dec, fail 1: the opened phone menu sits on the dark panel, so its links and line icons are light.
-   Scoped to the open menu ([data-nav-menu-open], set by webflow.js), so with no JS the in-flow links stay dark */
 @media screen and (max-width: 991px) {
   [data-nav-menu-open] .nav-link-wrap, [data-nav-menu-open] .nav-link-wrap *, [data-nav-menu-open] .w-dropdown-toggle, [data-nav-menu-open] .w-dropdown-toggle *, [data-nav-menu-open] .w-dropdown-list a { color: #eceef0; }
   [data-nav-menu-open] .nav-link-wrap.w--current, [data-nav-menu-open] .nav-link-wrap.w--current * { color: #ff6a13; }
   [data-nav-menu-open] .nav-icon-wrap img, [data-nav-menu-open] .w-dropdown-toggle img { filter: invert(1) brightness(1.8); }
 }
-/* Fail 2: the blog's quoted model answer is a light box with an orange rule, not the template's dark quote plate */
+
 .jc-blog-body blockquote { background: #f4f5f6 none; color: #1a1a1c; border-left: 4px solid #ff6a13; padding: 20px 24px; margin: 24px 0; font-style: normal; }
 .jc-blog-body blockquote * { color: #1a1a1c; }
-/* Fail 3: the split-text masks are one line box tall and cut descenders (g, y, commas); the letters still slide and
-   fade in, unmasked */
+
 [class*="gsap_split"][class*="-mask"] { overflow: visible !important; }
-/* Fail 4: a table wider than the phone scrolls inside its box; the edge shadows show there is more (they ride the
-   scroll, background-attachment local over scroll) */
+
 .jc-table-scroll { overflow-x: auto; margin: 8px 0 24px;
   background: linear-gradient(to right, #e6e8eb 30%, rgba(230,232,235,0)) left / 40px 100% no-repeat local,
               linear-gradient(to left, #e6e8eb 30%, rgba(230,232,235,0)) right / 40px 100% no-repeat local,
@@ -309,7 +318,7 @@ a.case-study-link, a.integration-title { display: inline-flex; align-items: cent
               radial-gradient(farthest-side at 100% 50%, rgba(26,26,28,.25), transparent) right / 14px 100% no-repeat scroll; }
 .jc-table-scroll .jc-table { margin: 0; min-width: 100%; width: max-content; }
 @media screen and (min-width: 768px) { .jc-table-scroll .jc-table { width: 100%; } }
-/* Fail 5: home's worked example (demo.md example 1) in place of the stock chart photo */
+
 .jc-example { max-width: 860px; margin: 40px auto 0; padding: 40px; background: #1a1a1c; color: #c3c7cc; }
 .jc-example .jc-example-title { color: #eceef0; margin: 0 0 16px; }
 .jc-example p, .jc-example blockquote { margin: 0 0 16px; max-width: none; }
@@ -322,106 +331,106 @@ a.case-study-link, a.integration-title { display: inline-flex; align-items: cent
 .jc-example-rubric .jc-verdict { flex: 0 0 auto; font-weight: 700; }
 .jc-example-rubric li.jc-missed .jc-verdict { color: #ff8a47; }
 @media screen and (max-width: 767px) { .jc-example { padding: 24px 16px; } .jc-example-rubric li { flex-direction: column; gap: 4px; } }
-/* Fails 6, 7: a main button placed inside a card */
-.jc-inline-button { justify-content: flex-start; margin-top: 24px; }
-/* Fail 7: About's closing box spans the row (no empty grey block beside it) */
+
+.jc-inline-button { margin-top: 24px; }
+
 .mission-card-area.fifth { grid-column: 1 / -1; }
-/* About process: the right column was removed, so pills and photo share one row from 992px up; equal pills;
-   the fields strip reads in sentence case */
-@media screen and (min-width: 992px) {
+
+@media screen and (min-width: 768px) {
   .process-grid { grid-template-columns: 1fr; }
   .process-point-area { display: grid; grid-template-columns: 1fr 1fr; column-gap: 60px; align-items: center; }
 }
 .process-point-wrap { align-items: stretch; }
 .process-point-item-wrap { width: 100%; max-width: 360px; }
 .report-content { text-transform: none; }
-/* Fail 8: blog cards show the date and the first sentence */
+
 .jc-blog-card .jc-blog-date { margin: 0 0 8px; font-size: 16px; color: #3d4249; }
 .jc-blog-card .jc-blog-summary { margin: 12px 0 0; }
-/* Fail 9: blog post and case-study detail. Title, date and body share one left edge; the body column sits on the
-   page ground above the decorative grid lines; the scores box clears the CTA's round photo */
+
 .blog-single-area { max-width: 820px; margin-left: auto; margin-right: auto; }
 .blog-single-top-area, .blog-single-top-details-wrap, .blog-single-title-wrap, .jc-blog-body { margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; max-width: none; text-align: left; }
 .jc-blog-body, .case-study-summary-area { position: relative; z-index: 1; background-color: #e6e8eb; }
 .jc-blog-body p, .jc-blog-body li { max-width: none; }
 .case-study-single-left-wrap .sub-page-banner-title-wrap { text-align: left; margin-left: 0; }
-@media screen and (min-width: 992px) { .case-study-summary-area { margin-bottom: 120px; } }
 @media screen and (min-width: 992px) {
   .case-study-summary-wrap { padding-left: 0; padding-right: 0; margin-left: 272px; margin-right: 20px; max-width: 820px; }
 }
-/* Footer (Joseph 21 Dec): one grid across the full width with equal gutters: brand | Pages | More | button.
-   Phone: logo and address, the two link columns side by side, the button, then the copyright */
+
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; column-gap: 48px; row-gap: 40px; justify-content: stretch; align-items: start; }
+
+.jc-footer-button { appearance: none; background: none; border: 0; border-radius: 0; margin: 0; width: 100%; font: inherit;
+  font-size: var(--_font-sizes---paragraph--default); line-height: var(--_font-sizes---line-heights--x-small);
+  padding-left: 0; padding-right: 0; text-align: left; cursor: pointer; }
+.jc-footer-button[hidden] { display: none; }
+
+.footer-widget-wrap:not(:has(a[href], button:not([hidden]))) { display: none; }
 .jc-footer-brand .jc-footer-line { margin: 16px 0 12px; max-width: 36ch; color: #c3c7cc; }
 .jc-footer-mail { display: inline-flex; align-items: center; min-height: 44px; color: #eceef0; }
-.jc-footer-cta { display: flex; justify-content: flex-end; }
+.jc-footer-cta { display: flex; justify-content: flex-start; margin-top: 16px; }
+.jc-footer-cta a.button-area { margin-left: -12px; }
 .footer-grid-wrap { padding-left: 40px; padding-right: 40px; }
 @media screen and (max-width: 991px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
-  .jc-footer-brand, .jc-footer-cta { grid-column: 1 / -1; }
-  .jc-footer-cta { justify-content: flex-start; }
+  .jc-footer-brand { grid-column: 1 / -1; }
 }
 @media screen and (max-width: 767px) {
   .jc-footer-brand .jc-footer-line { display: none; }
   .footer-grid-wrap { padding-left: 16px; padding-right: 16px; }
 }
-/* t13, t14 and site test 10: the Missed word stays AA on its plate; the example, About strip and blog text keep a
-   readable measure; the blog title links and cards meet tap size and one row height */
+
 .jc-example-rubric li.jc-missed .jc-verdict { color: #ffb07a; }
-.jc-example p, .jc-example blockquote { max-width: 62ch; }
-.report-content { max-width: 58ch; margin-left: auto; margin-right: auto; }
-.jc-blog-body p, .jc-blog-body li, .jc-blog-body blockquote { max-width: 62ch; }
+.jc-example p, .jc-example blockquote { max-width: 56ch; }
+.report-content { display: block; max-width: 56ch; margin-left: auto; margin-right: auto; }
+.jc-blog-body p, .jc-blog-body li, .jc-blog-body blockquote { max-width: 56ch; }
 a.blog-post-link { display: inline-flex; align-items: center; min-height: 44px; }
 .w-dyn-items.w-row:has(> .blog-collection-item), .w-dyn-items.w-row:has(> .related-blog-collection-item) { display: flex; flex-wrap: wrap; }
 .blog-collection-item, .related-blog-collection-item { display: flex; }
 .blog-collection-item > *, .related-blog-collection-item > * { width: 100%; }
 @media screen and (min-width: 992px) and (max-width: 1279px) { .case-study-summary-wrap { margin-left: 0; } }
-/* Recheck fail 2: under 768px a wide table becomes one card per row: the row's task as the card title, then each
-   model and its score on its own line (label from data-label, the column header) */
+
 @media screen and (max-width: 767px) {
-  .jc-table-scroll { overflow: visible; background: none; }
+  
+  .jc-table-scroll { display: contents; }
+  .jc-table-scroll .jc-table { margin: 8px 0 24px; }
   .jc-table-scroll .jc-table, .jc-table-scroll .jc-table tbody { display: block; width: 100%; }
   .jc-table-scroll .jc-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .jc-table-scroll .jc-table tr { display: block; margin: 0 0 12px; padding: 12px 16px; background: #d3d6da; border-top: 3px solid #ff6a13; }
   .jc-table-scroll .jc-table tbody th { display: block; padding: 0 0 8px; border: 0; font-family: var(--_typography---font-family--title-font); font-size: 18px; color: #1a1a1c; }
-  .jc-table-scroll .jc-table td { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid rgba(26,26,28,.15); }
+  .jc-table-scroll .jc-table td { display: block; padding: 8px 0; border-bottom: 1px solid rgba(26,26,28,.15); }
   .jc-table-scroll .jc-table td:last-child { border-bottom: 0; }
-  .jc-table-scroll .jc-table td::before { content: attr(data-label); color: #3d4249; }
+  .jc-table-scroll .jc-table td::before { display: block; content: attr(data-label); color: #3d4249; }
 }
-/* Recheck fail 3: blog cards: date, title and summary share the content area's inset; an orange top rule */
+
 .jc-blog-card .blog-post-card-wrap { border-top: 3px solid #ff6a13; height: 100%; }
 .jc-blog-card .blog-post-content-area { display: flex; flex-direction: column; align-items: flex-start; }
 .jc-blog-card .jc-blog-summary { max-width: 62ch; overflow-wrap: anywhere; }
-/* Footer grid cells may shrink (the template gave each column a 200-300px floor) */
+
 .footer-grid > .footer-widget-wrap { min-width: 0; }
 @media screen and (max-width: 767px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; } }
-/* Site test minor items: case-card photos sit flush (text keeps the card's inset); the header button keeps one line */
+
 .cass-study-card-wrap { padding-left: 0; }
 .cass-study-image-area { margin-left: 0; }
 .cass-study-card-wrap > :not(.cass-study-image-area) { padding-left: 32px; padding-right: 32px; }
 .nav-button-wrap { max-width: none; }
 .nav-button-wrap .secondary-button-wrap, .nav-button-wrap .primary-button-wrap { white-space: nowrap; }
-/* Home "How we do it": the lead and its lines run across the full width beside each other from 992px up */
+
 @media screen and (min-width: 992px) {
   .jc-fields-how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 48px; align-items: start; }
   .jc-fields-how > * { margin-top: 0; }
 }
-/* Demo: the Missed cross reads on its dark chip (light icon, orange chip) */
+
 .pricing-point-wrap.lite-brown .pricing-point-icon-wrap { background-color: #ff6a13; }
 .pricing-point-wrap.lite-brown .pricing-point-icon-wrap img { filter: brightness(0) invert(1); }
-/* Footer brand column: the logo sits at the column's top-left, level with the Pages and More titles */
+
 .jc-footer-brand .footer-logo-wrap { justify-content: flex-start; width: auto; max-width: none; padding: 0; border-bottom: 0; min-height: 44px; }
 
-/* Header CTA at normal button size (Joseph, 21 Dec 2026: "the book failure audit is huge") */
 .nav-button-wrap { display: flex; align-items: center; padding: 0 24px; }
-.nav-button-wrap .large-button { padding: 12px 22px; min-height: 0; height: auto; }
+.nav-button-wrap .large-button { padding: 12px 20px; min-height: 0; height: auto; }
 .nav-button-wrap .large-button-text { white-space: nowrap; }
-.nav-button-wrap .large-button-icon-wrap { margin-left: 10px; }
-footer .large-button, .footer-wrap .large-button { padding: 14px 24px; width: auto; align-self: flex-start; }
+.nav-button-wrap .large-button-icon-wrap { margin-left: 8px; }
+footer .large-button, .footer-wrap .large-button { padding: 16px 24px; width: auto; align-self: flex-start; }
 footer .large-button-text, .footer-wrap .large-button-text { white-space: nowrap; }
 
-/* Home "How we do it" (Joseph, 21 Dec 2026: "this isnt algined properly"): sits on the same 4-column grid as the
-   field groups above, so the heading lines up with column 1 and each line with columns 2 to 4. Full width, no 58ch cap. */
 @media screen and (min-width: 992px) {
   .jc-fields-how { max-width: none; grid-template-columns: repeat(4, 1fr); column-gap: 32px; border-top: 1px solid rgba(0,0,0,.12); padding-top: 32px; }
   .jc-fields-how .jc-field-title { margin: 0; }
@@ -430,7 +439,145 @@ footer .large-button-text, .footer-wrap .large-button-text { white-space: nowrap
   .jc-fields-how { border-top: 1px solid rgba(0,0,0,.12); padding-top: 24px; }
 }
 
-/* Blog card titles: block, not inline-flex, so the split-text word spans keep their spaces and wrap (tester Recheck 2) */
 a.blog-post-link { display: block; min-height: 44px; }
-/* Open phone menu: the Book button stands out from the dark panel */
+
 [data-nav-menu-open] .nav-button-wrap .large-button { background-color: #ff6a13; color: #1b1b1d; }
+
+.jc-consent { position: fixed; z-index: 1000; left: 16px; right: 16px; bottom: 16px; max-width: 640px; margin: 0 auto; box-sizing: border-box;
+  padding: 20px 24px; background-color: #1a1a1c; color: #eceef0; border: 1px solid #3d4249; font-size: 16px; line-height: 1.5;
+  max-height: 60vh; max-height: 60dvh; overflow-y: auto; overscroll-behavior: contain; }
+
+.jc-consent { display: flex; flex-direction: column; overflow: hidden; }
+
+.jc-consent .jc-consent-text { flex: 0 1 auto; min-height: 0; overflow-y: auto; border: 4px solid transparent; margin: -4px -4px 0; }
+.jc-consent-actions { flex: none; }
+@media screen and (max-width: 359px) { .jc-consent-actions .jc-consent-btn { min-width: 100px; flex: 1 1 100px; } }
+.jc-consent p { margin: 0 0 12px; color: #eceef0; font-size: 16px; }
+.jc-consent a.jc-consent-link { color: #ff6a13; text-decoration: underline; }
+.jc-consent-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }   
+.jc-consent-btn { min-width: 120px; min-height: 48px; padding: 12px 24px; margin: 0; border: 1px solid #eceef0; border-radius: 0;
+  background-color: #eceef0; color: #1a1a1c; font-family: inherit; font-size: 16px; font-weight: 500; line-height: 1.5; cursor: pointer; }
+.jc-consent-btn:focus-visible { outline: 3px solid #ff6a13; outline-offset: 2px; }
+
+.jc-consent a.jc-consent-link:focus-visible { outline-color: #ff6a13; }
+a.jc-inline-mail:focus-visible { outline-offset: 0; }
+.jc-consent-btn[aria-pressed="true"] { box-shadow: inset 0 0 0 2px #1a1a1c; }
+
+.jc-legal { max-width: 720px; margin: 0 auto; }
+.jc-legal h2 { margin: 48px 0 16px; }
+.jc-legal h3 { margin: 32px 0 12px; }
+.jc-legal p, .jc-legal li { margin-bottom: 12px; }
+.jc-legal-section { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--color--primary-border-color); }
+
+.jc-newsletter { margin-top: 16px; max-width: 360px; }
+.jc-nl-label { display: block; margin-bottom: 8px; color: #eceef0; font-size: 16px; }
+.jc-nl-row { display: flex; gap: 8px; }
+.jc-nl-input { flex: 1; min-height: 48px; padding: 8px 12px; font-size: 16px; }
+.jc-nl-button { min-height: 48px; padding: 12px 20px; background-color: #ff6a13; color: #1a1a1c; border: 0; font-size: 16px; }
+.jc-nl-consent { margin-top: 8px; color: #c3c7cc; font-size: 16px; }
+.jc-nl-consent a { color: #eceef0; text-decoration: underline; }
+.jc-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+@media screen and (min-width: 992px) and (max-width: 1279px) {
+  .navbar-logo-wrap { padding-left: 12px; padding-right: 12px; }
+  .nav-menu-wrap { grid-column-gap: 4px; }
+  .nav-menu-wrap .nav-link-wrap { padding-left: 4px; padding-right: 4px; }
+  .nav-menu-wrap .nav-link-wrap, .nav-menu-wrap .nav-dropdown-toggle { white-space: nowrap; }
+  .nav-menu-wrap .nav-dropdown-toggle { padding-left: 8px; padding-right: 16px; }
+  .nav-button-wrap { padding: 0 8px; }
+  .nav-button-wrap .large-button-icon-wrap { flex-shrink: 0; }
+}
+
+.jc-footer-cta .secondary-button-wrap > div:last-child { flex-shrink: 0; }
+
+button.secondary-button-wrap { border: 0; font-family: inherit; min-height: 48px; padding: 12px 24px; cursor: pointer; }
+
+@media screen and (min-width: 768px) {
+  .cta-bottom-wrap { justify-content: center; margin-top: 48px; }
+  .cta-sub-title-wrap:not(:has(*)) { display: none; }
+  .cta-link-area { max-width: 390px; }
+  .cta-link-block { justify-content: center; }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1279px) { .cta-title { padding-left: 32px; padding-right: 32px; } }
+
+@media screen and (min-width: 992px) {
+  section:has(+ .cta-section) { padding-bottom: 188px; }
+  section.case-study-section:has(+ .cta-section) { padding-bottom: 108px; }
+}
+
+@media screen and (max-width: 991px) { section:has(.case-study-summary-area, .jc-blog-card):has(+ .cta-section) { padding-bottom: 152px; } }
+@media screen and (max-width: 767px) { section:has(.case-study-summary-area, .jc-blog-card):has(+ .cta-section) { padding-bottom: 132px; } }
+
+@media screen and (max-width: 991px) { section.case-study-section:has(+ .cta-section) { padding-bottom: 152px; } }
+@media screen and (max-width: 767px) { section.case-study-section:has(+ .cta-section) { padding-bottom: 132px; } }
+@media screen and (max-width: 479px) { section:has(.case-study-summary-area, .jc-blog-card):has(+ .cta-section) { padding-bottom: 92px; } }
+
+@media screen and (max-width: 991px) { .blog-single-top-area, .jc-blog-body { padding-left: 20px; padding-right: 20px; } }
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .cass-study-grid > .case-study-card-wrap, .mission-grid > .mission-card-area:nth-last-child(2):nth-child(odd) { grid-column: 1 / -1; }
+  
+  .cass-study-grid > .case-study-card-wrap .cass-study-image-wrap { height: 280px; }
+  .cass-study-grid > .case-study-card-wrap .cass-study-image { height: 100%; object-fit: cover; }
+  .cass-study-grid > .case-study-card-wrap .case-study-button-wrap { display: flex; width: max-content; }
+}
+
+@media screen and (min-width: 992px) {
+  .solution-grid > .solution-left-card-wrap:only-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 60px; }
+  .solution-left-card-wrap:only-child .solution-left-card-image-area { grid-row: 1 / span 2; }
+  .solution-left-card-wrap:only-child .solution-left-card-image-wrap { margin-bottom: 0; }
+  .solution-left-card-wrap:only-child .solution-card-title { margin-top: 0; align-self: end; }
+  .solution-left-card-wrap:only-child .solution-point-area { align-self: start; }
+}
+
+.jc-steps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; max-width: 1200px; margin: 0 auto 48px; padding: 0; list-style: none; }
+.jc-step { padding: 24px; background-color: var(--bg-color--white); border-top: 4px solid var(--bg-color--secondary); }
+.jc-step::before { content: counter(list-item); display: block; font-family: var(--_typography---font-family--title-font); font-size: 20px; color: var(--color--content-color); }
+.jc-step-label { margin: 4px 0 8px; font-family: var(--_typography---font-family--title-font); font-size: 32px; font-weight: 500; line-height: 1.2; color: var(--color--title-color); }
+.jc-step-text { margin: 0; font-size: 16px; line-height: 1.6; color: var(--color--content-color); }
+@media screen and (min-width: 768px) { .jc-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media screen and (min-width: 992px) { .jc-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.banner-area:has(.sub-banner-section) .banner-circle-area { -webkit-mask-image: linear-gradient(#000 45%, transparent 96%); mask-image: linear-gradient(#000 45%, transparent 96%); }
+
+@media screen and (min-width: 768px) and (max-width: 1279px) { .case-study-summary-wrap { padding-left: 16px; padding-right: 16px; } }
+
+@media screen and (min-width: 768px) and (max-width: 991px) { .pricing-grid > .pricing-card-wrap:last-child:nth-child(odd) { flex: 0 0 100%; max-width: 100%; } }
+
+@media screen and (max-width: 767px), screen and (max-height: 500px) {
+  .jc-consent { left: 8px; right: 8px; bottom: 8px; padding: 8px 12px; line-height: 1.35; max-height: 48vh; max-height: 48dvh; }
+  .jc-consent p { margin-bottom: 4px; line-height: 1.35; }
+  .jc-consent-actions { gap: 8px; }
+  .jc-consent-actions .jc-consent-btn { flex: 1 1 0; min-height: 44px; padding: 8px 12px; }
+}
+@media screen and (max-width: 767px) and (min-height: 700px) { .jc-consent { max-height: 34vh; max-height: 34dvh; } }
+
+@media screen and (max-height: 300px) { .jc-consent { max-height: 44vh; max-height: 44dvh; } }
+.jc-consent-text:focus-visible { outline: 3px solid #ff6a13; outline-offset: -3px; }
+
+body:has(.jc-consent) .services-area { position: relative; top: auto; }
+body:has(.jc-consent) .case-study-sticky-wrap { position: static; }
+
+h1[tabindex="-1"] { scroll-margin: 8px; }
+
+.jc-bar { display: none; }
+@media screen and (max-width: 767px), screen and (max-height: 500px) and (max-width: 991px) {
+  :root { --jc-bar-h: calc(68px + env(safe-area-inset-bottom, 0px)); }
+  html { scroll-padding-bottom: calc(var(--jc-bar-h) + 8px); }   
+  body { padding-bottom: var(--jc-bar-h); }
+  .jc-bar { display: flex; justify-content: center; align-items: center; position: fixed; z-index: 900; left: 0; right: 0; bottom: 0;
+    box-sizing: border-box; height: var(--jc-bar-h); padding: 0 8px env(safe-area-inset-bottom, 0px); background-color: #1a1a1c; }
+  .jc-bar a.button-area { flex: 1; max-width: 400px; padding: 4px; }   
+  .jc-bar .secondary-button-wrap { justify-content: center; white-space: nowrap; padding-top: 12px; padding-bottom: 12px; }   
+  .jc-bar a:focus-visible { outline-color: #ff6a13; outline-offset: 0; }
+  body:has(.jc-consent) .jc-bar, body:has([data-nav-menu-open]) .jc-bar { display: none; }
+}
+
+@media screen and (min-width: 768px) {
+  .blog-wrap:has(.related-blog-collection-item:only-child) { width: calc(100% - 20px); max-width: 800px; margin-left: auto; margin-right: auto; }
+  .blog-wrap .related-blog-collection-item:only-child { width: 100%; padding-left: 0; padding-right: 0; }
+  .related-blog-collection-item:only-child .blog-post-card-wrap { max-width: 560px; }
+  section.section-regular:has(.related-blog-collection-item:only-child) { padding-top: 64px; }
+}
+@media screen and (min-width: 768px) and (max-width: 991px) { .blog-wrap:has(.related-blog-collection-item:only-child) { padding-left: 16px; padding-right: 16px; } }
