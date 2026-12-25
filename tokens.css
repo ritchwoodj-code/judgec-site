@@ -587,7 +587,7 @@ h1[tabindex="-1"] { scroll-margin: 8px; }
   html { scroll-padding-bottom: calc(var(--jc-bar-h) + 8px); }   
   body { padding-bottom: var(--jc-bar-h); }
   .jc-bar { display: flex; justify-content: center; align-items: center; position: fixed; z-index: 900; left: 0; right: 0; bottom: 0;
-    box-sizing: border-box; height: var(--jc-bar-h); padding: 0 8px env(safe-area-inset-bottom, 0px); background-color: #1a1a1c; }
+    box-sizing: border-box; height: var(--jc-bar-h); padding: 0 8px env(safe-area-inset-bottom, 0px); background-color: #1a1a1cfd; }   
   .jc-bar a.button-area { flex: 1; max-width: 400px; padding: 4px; }   
   .jc-bar .secondary-button-wrap { justify-content: center; white-space: nowrap; padding-top: 12px; padding-bottom: 12px; }   
   .jc-bar a:focus-visible { outline-color: #ff6a13; outline-offset: 0; }
