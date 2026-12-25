@@ -1,0 +1,163 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.567
+If your company uses AI for expert work, this is worth three minutes.
+
+00:00:05.133 --> 00:00:06.133
+We gave Claude Opus five jobs,
+
+00:00:06.133 --> 00:00:09.200
+the kind of work a professional gets paid to do.
+
+00:00:09.767 --> 00:00:12.067
+Here's how we did it, and some of what it missed.
+
+00:00:13.767 --> 00:00:16.600
+Every job starts with a set of files and a request,
+
+00:00:16.600 --> 00:00:18.000
+just like it would at work.
+
+00:00:18.567 --> 00:00:20.367
+We work out the right answer first.
+
+00:00:20.933 --> 00:00:24.300
+Then the AI does the job three times, and we check what it hands back.
+
+00:00:24.867 --> 00:00:27.567
+The score is the average of the three, out of 100.
+
+00:00:27.567 --> 00:00:29.667
+A fully right answer gets 100.
+
+00:00:31.367 --> 00:00:33.367
+The first job was construction.
+
+00:00:33.367 --> 00:00:37.733
+An architect needs metal cover plates for the wall openings in an old building,
+
+00:00:37.733 --> 00:00:39.633
+and the shop has sent its order.
+
+00:00:40.200 --> 00:00:42.133
+We asked if the shop could start making them.
+
+00:00:42.700 --> 00:00:44.000
+It averaged 44.
+
+00:00:45.467 --> 00:00:47.233
+It caught that the order was wrong.
+
+00:00:47.233 --> 00:00:50.500
+But it skipped openings that were drawn on the plans without a label.
+
+00:00:51.767 --> 00:00:54.833
+The shop would've come up short on every floor.
+
+00:00:56.533 --> 00:00:58.000
+Next was quality.
+
+00:00:58.000 --> 00:01:02.067
+A manager has to sign off on a contractor summary before leadership sees it.
+
+00:01:02.633 --> 00:01:03.800
+Was it ready to go up?
+
+00:01:03.800 --> 00:01:06.633
+The AI had the audit reports to check it against.
+
+00:01:07.200 --> 00:01:08.933
+Average score, 41.
+
+00:01:10.400 --> 00:01:13.533
+All three runs gave an equipment count from the wrong month.
+
+00:01:13.533 --> 00:01:15.367
+The right one was in a footnote.
+
+00:01:16.633 --> 00:01:19.067
+Two of the reports also disagree with each other,
+
+00:01:19.067 --> 00:01:20.567
+and it never brought that up.
+
+00:01:22.267 --> 00:01:26.700
+For finance, an analyst keeps a spreadsheet built on last year's numbers.
+
+00:01:26.700 --> 00:01:30.333
+Then the company's next annual report prints some of them differently.
+
+00:01:30.900 --> 00:01:32.500
+The job was to find every change.
+
+00:01:33.067 --> 00:01:34.367
+That one averaged 40.
+
+00:01:35.833 --> 00:01:37.467
+In two of the three runs,
+
+00:01:37.467 --> 00:01:39.167
+it skipped changes that were deep in the notes.
+
+00:01:40.433 --> 00:01:42.900
+So the analyst would've kept using some old numbers.
+
+00:01:44.600 --> 00:01:46.567
+Then we had it check another AI model.
+
+00:01:46.567 --> 00:01:49.900
+The team wanted to say their new version was better at math.
+
+00:01:50.467 --> 00:01:51.500
+So, was it?
+
+00:01:52.067 --> 00:01:53.567
+This one came in at 37.
+
+00:01:55.033 --> 00:01:57.700
+Some of the test questions were already in the model's training,
+
+00:01:57.700 --> 00:01:59.067
+so they shouldn't count.
+
+00:01:59.067 --> 00:02:01.800
+It miscounted those questions in every run.
+
+00:02:03.067 --> 00:02:06.533
+That threw off the accuracy scores it gave for both versions.
+
+00:02:08.233 --> 00:02:10.433
+The last one was cybersecurity.
+
+00:02:10.433 --> 00:02:13.667
+A credit union was about to renew with a payments vendor,
+
+00:02:13.667 --> 00:02:15.833
+and its risk committee had questions.
+
+00:02:16.400 --> 00:02:18.967
+The AI had the vendor's records to answer from.
+
+00:02:19.533 --> 00:02:22.300
+It averaged 33, the lowest of the five.
+
+00:02:23.767 --> 00:02:26.233
+It miscounted two things in every run:
+
+00:02:26.233 --> 00:02:29.567
+security controls that were withdrawn but still listed,
+
+00:02:29.567 --> 00:02:31.500
+and incidents reported late.
+
+00:02:32.767 --> 00:02:35.167
+Both numbers were headed for the committee's minutes.
+
+00:02:36.867 --> 00:02:38.667
+Those are five sample tests.
+
+00:02:38.667 --> 00:02:42.100
+Yours would use your kind of work and the AI you already have.
+
+00:02:42.667 --> 00:02:44.900
+You'd see its score, and what it missed.

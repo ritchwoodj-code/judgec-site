@@ -1,0 +1,2236 @@
+{
+  "version": 1,
+  "lines": {
+    "greeting": "Hi, welcome to JudgeC! Ask a question, or pick one below.",
+    "aboutThisChat": "This chat gives set answers, and a person can step in if you need one.",
+    "noConfidential": "Please don't paste confidential files or private information here.",
+    "suggest": "Here's what other people are wondering:",
+    "somebodyShortly": "Somebody will be with you shortly.",
+    "respondDay": "We'll respond within the next 2 to 3 hours.",
+    "respondNight": "We're away for the night. We'll be back at 8 AM Pacific and we'll answer you then.",
+    "askEmail": "Want to leave your email? If you have to go, we'll send our answer there.",
+    "messageSent": "Got it. Your message was sent.",
+    "connectionProblem": "We couldn't send that. Please check your connection and try again, or email hello@judgec.app."
+  },
+  "entries": [
+    {
+      "id": "price-audit",
+      "question": "How much is an audit?",
+      "ask": [
+        "audit price",
+        "audit cost",
+        "how much for an audit",
+        "whats an audit cost",
+        "how much does the audit run",
+        "price of a failure audit",
+        "cost of audit",
+        "how much do u charge for an audit",
+        "audti price",
+        "what would an audit set me back",
+        "audit fee",
+        "what do i pay for an audit",
+        "how much money is an audit"
+      ],
+      "keywords": [
+        "price",
+        "cost",
+        "much",
+        "charge",
+        "fee",
+        "audit",
+        "pay",
+        "paying",
+        "ballpark",
+        "quote",
+        "dollars",
+        "damage"
+      ],
+      "answer": "A failure audit is $22,500. That's a fixed price, and you pay it one time.",
+      "related": [
+        "what-you-get",
+        "how-long",
+        "price-all"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "price-all",
+      "question": "What are your prices?",
+      "ask": [
+        "pricing",
+        "prices",
+        "price list",
+        "how much",
+        "how much does it cost",
+        "what do you charge",
+        "cost",
+        "rates",
+        "whats the price",
+        "how much is it",
+        "pricng",
+        "how much are your services",
+        "do you have a price sheet",
+        "what are your rates",
+        "how much does everything cost"
+      ],
+      "keywords": [
+        "price",
+        "prices",
+        "pricing",
+        "pricey",
+        "cost",
+        "costs",
+        "rates",
+        "charge",
+        "list",
+        "much",
+        "expensive",
+        "everything",
+        "options",
+        "services",
+        "sheet",
+        "worth"
+      ],
+      "answer": "A failure audit is $22,500, one time. A pilot with 25 confirmed tasks is $45,000, and an eval machine is $270,000 per quarter with a one-year commitment. If you've written your own tasks, a read before review is $390 per task.",
+      "related": [
+        "price-audit",
+        "which-offer",
+        "start"
+      ],
+      "link": {
+        "href": "/",
+        "label": "See what we offer"
+      }
+    },
+    {
+      "id": "price-machine",
+      "question": "How much is an eval machine?",
+      "ask": [
+        "eval machine price",
+        "machine cost",
+        "how much for the machine",
+        "quarterly price",
+        "what does the quarterly program cost",
+        "cost per quarter",
+        "price of your own machine",
+        "how much is it every quarter",
+        "machine pricing",
+        "evel machine cost",
+        "what do we pay per quarter for a machine"
+      ],
+      "keywords": [
+        "machine",
+        "quarterly",
+        "quarter",
+        "program",
+        "price",
+        "cost",
+        "much",
+        "subscription",
+        "ongoing",
+        "fee",
+        "every",
+        "each"
+      ],
+      "answer": "An eval machine is $270,000 per quarter, with a one-year commitment. We run it for you, with fresh tasks and a failure report each quarter.",
+      "related": [
+        "what-is-machine",
+        "price-all",
+        "price-audit"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "price-pilot",
+      "question": "How much is a pilot?",
+      "ask": [
+        "pilot price",
+        "pilot cost",
+        "how much for the pilot",
+        "price for 25 tasks",
+        "cost per task",
+        "how much per task",
+        "what does the pilot run",
+        "25 task price",
+        "piolt cost",
+        "price per confirmed task"
+      ],
+      "keywords": [
+        "pilot",
+        "price",
+        "cost",
+        "much",
+        "25",
+        "twenty-five",
+        "confirmed",
+        "task",
+        "tasks",
+        "per",
+        "amount",
+        "total"
+      ],
+      "answer": "The pilot is a fixed $45,000 for 25 confirmed tasks. That works out to $1,800 per confirmed task.",
+      "related": [
+        "what-is-pilot",
+        "price-all",
+        "start"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "price-read",
+      "question": "How much is a read before review?",
+      "ask": [
+        "read before review price",
+        "cost to check my tasks",
+        "how much to review my own tasks",
+        "price to look over our tasks",
+        "task review cost",
+        "390 per task",
+        "how much for a read",
+        "what do you charge to check tasks we wrote",
+        "review price"
+      ],
+      "keywords": [
+        "read",
+        "review",
+        "check",
+        "own",
+        "tasks",
+        "price",
+        "cost",
+        "much",
+        "390",
+        "wrote",
+        "reading"
+      ],
+      "answer": "A read before review is $390 per task.",
+      "related": [
+        "what-is-read",
+        "price-all",
+        "start"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "payment-discount",
+      "question": "Are there discounts or payment plans?",
+      "ask": [
+        "discount",
+        "any deals",
+        "can i pay monthly",
+        "payment plan",
+        "startup discount",
+        "can you do it cheaper",
+        "is the price negotiable",
+        "nonprofit pricing",
+        "do you take credit cards",
+        "how do i pay",
+        "refund policy",
+        "invoice",
+        "too expensive"
+      ],
+      "keywords": [
+        "discount",
+        "deal",
+        "negotiable",
+        "monthly",
+        "installments",
+        "refund",
+        "invoice",
+        "card",
+        "payment",
+        "terms",
+        "cheaper",
+        "split",
+        "cancel",
+        "nonprofit",
+        "months"
+      ],
+      "answer": "That's a good one for a person to answer, so I'll pass it along.",
+      "related": [
+        "price-all",
+        "which-offer"
+      ],
+      "human": true
+    },
+    {
+      "id": "free-trial",
+      "question": "Is there a free test?",
+      "ask": [
+        "free trial",
+        "can i try it free",
+        "free audit",
+        "do you do free tests",
+        "free sample",
+        "try before i buy",
+        "anything free",
+        "is it free",
+        "no cost test",
+        "test my ai free"
+      ],
+      "keywords": [
+        "free",
+        "trial",
+        "try",
+        "sample",
+        "complimentary",
+        "cost",
+        "trials"
+      ],
+      "answer": "I'll let a person answer that one. While you wait, our demo and sample tests are free to look at.",
+      "related": [
+        "demo",
+        "sample-tests",
+        "price-audit"
+      ],
+      "link": {
+        "href": "/demo",
+        "label": "See the demo"
+      },
+      "human": true
+    },
+    {
+      "id": "what-is-audit",
+      "question": "What is a failure audit?",
+      "ask": [
+        "what is an audit",
+        "whats an audit",
+        "what do you mean by audit",
+        "explain the audit",
+        "what does a failure audit do",
+        "audit meaning",
+        "tell me about the audit",
+        "what is a failure adit",
+        "what happens in an audit",
+        "ai audit"
+      ],
+      "keywords": [
+        "audit",
+        "failure",
+        "what",
+        "mean",
+        "explain",
+        "about",
+        "definition",
+        "ai",
+        "looks"
+      ],
+      "answer": "It's a written look at where your AI breaks in a field you pick. We build tasks from real documents, run your model on them and grade every run.",
+      "related": [
+        "what-you-get",
+        "price-audit",
+        "how-it-works"
+      ],
+      "link": {
+        "href": "/how-it-works",
+        "label": "How an audit works"
+      }
+    },
+    {
+      "id": "what-you-get",
+      "question": "What do I get from an audit?",
+      "ask": [
+        "what do i get",
+        "whats included",
+        "deliverables",
+        "what comes with it",
+        "what will you send me",
+        "what do i get back",
+        "what do we receive",
+        "whats in the report",
+        "what does the audit include",
+        "do i get a report",
+        "wat do i get",
+        "what do we get at the end",
+        "what is in the report"
+      ],
+      "keywords": [
+        "get",
+        "receive",
+        "included",
+        "deliverables",
+        "report",
+        "analysis",
+        "package",
+        "back",
+        "send",
+        "final",
+        "end",
+        "files",
+        "contain"
+      ],
+      "answer": "You get a written failure analysis with the issues grouped by kind, a worked example of each and a score for every task. You also get a package where one command regrades every answer.",
+      "related": [
+        "regrade",
+        "how-long",
+        "price-audit"
+      ],
+      "link": {
+        "href": "/how-it-works",
+        "label": "How an audit works"
+      }
+    },
+    {
+      "id": "how-long",
+      "question": "How long does an audit take?",
+      "ask": [
+        "how long",
+        "turnaround",
+        "timeline",
+        "how many days",
+        "how many weeks",
+        "when will it be done",
+        "how fast",
+        "how soon can you finish",
+        "delivery date",
+        "how lng does it take",
+        "whats the wait",
+        "when do we get the report",
+        "is it days or weeks"
+      ],
+      "keywords": [
+        "long",
+        "time",
+        "turnaround",
+        "timeline",
+        "days",
+        "weeks",
+        "fast",
+        "soon",
+        "delivery",
+        "deadline",
+        "when",
+        "day",
+        "month",
+        "months",
+        "usual",
+        "finish"
+      ],
+      "answer": "We fix the delivery date when we sign, so you'll know it up front.",
+      "related": [
+        "start",
+        "what-you-get",
+        "what-we-need"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "how-it-works",
+      "question": "How does an audit work?",
+      "ask": [
+        "how does it work",
+        "how it works",
+        "whats the process",
+        "walk me through it",
+        "what are the steps",
+        "how do you do it",
+        "how do you test ai",
+        "how does this work",
+        "explain how you work",
+        "hw does it work",
+        "how does the testing work"
+      ],
+      "keywords": [
+        "how",
+        "work",
+        "works",
+        "process",
+        "steps",
+        "test",
+        "method",
+        "walk",
+        "testing",
+        "beginning",
+        "end",
+        "stages"
+      ],
+      "answer": "We build tasks from real documents in your field and give your AI the same files at least three times per task. Then we score every answer and write up what it missed.",
+      "related": [
+        "scoring",
+        "what-we-need",
+        "what-you-get"
+      ],
+      "link": {
+        "href": "/how-it-works",
+        "label": "How an audit works"
+      }
+    },
+    {
+      "id": "what-judgec-does",
+      "question": "What does JudgeC do?",
+      "ask": [
+        "what do you do",
+        "what is judgec",
+        "what is this",
+        "what is this site",
+        "who are you guys",
+        "what do you sell",
+        "what does this company do",
+        "what is judge c",
+        "tell me about judgec",
+        "what do u guys do",
+        "services",
+        "what do you offer",
+        "what does your company do",
+        "what do you guys do exactly"
+      ],
+      "keywords": [
+        "judgec",
+        "company",
+        "do",
+        "offer",
+        "sell",
+        "services",
+        "what",
+        "about",
+        "business",
+        "site",
+        "english",
+        "confused"
+      ],
+      "answer": "We test AI on real professional work and show you where it goes wrong. You can start with a failure audit, or have us run an eval machine for your field.",
+      "related": [
+        "what-is-audit",
+        "which-offer",
+        "who-for"
+      ],
+      "link": {
+        "href": "/",
+        "label": "See what we offer"
+      }
+    },
+    {
+      "id": "which-offer",
+      "question": "Which option is right for me?",
+      "ask": [
+        "which one should i pick",
+        "what do you recommend",
+        "audit or pilot",
+        "audit or machine",
+        "difference between audit and machine",
+        "where should i begin",
+        "which service do i need",
+        "help me choose",
+        "not sure what i need",
+        "compare options"
+      ],
+      "keywords": [
+        "which",
+        "option",
+        "choose",
+        "recommend",
+        "difference",
+        "compare",
+        "best",
+        "right",
+        "need",
+        "pilot",
+        "machine",
+        "options",
+        "small",
+        "better"
+      ],
+      "answer": "If you want to know where your AI breaks, a failure audit is the place to start. If you need fresh tasks all the time, look at an eval machine. If you write your own tasks, a read before review may fit.",
+      "related": [
+        "what-is-audit",
+        "what-is-machine",
+        "what-is-read"
+      ],
+      "link": {
+        "href": "/",
+        "label": "See what we offer"
+      }
+    },
+    {
+      "id": "what-is-machine",
+      "question": "What is an eval machine?",
+      "ask": [
+        "eval machine",
+        "what is the machine",
+        "whats an eval machine",
+        "tell me about the machine",
+        "custom machine",
+        "quarterly program",
+        "what does the machine do",
+        "ongoing testing",
+        "can you test every quarter",
+        "do i own the machine",
+        "evl machine"
+      ],
+      "keywords": [
+        "machine",
+        "eval",
+        "custom",
+        "quarterly",
+        "ongoing",
+        "own",
+        "fresh",
+        "program",
+        "every",
+        "keep"
+      ],
+      "answer": "We set up our method in your industry and run it for you, with fresh tasks each quarter. You get the new tasks, the graded runs and a failure report, and the machine stays with us.",
+      "related": [
+        "price-machine",
+        "which-offer",
+        "what-is-audit"
+      ],
+      "link": {
+        "href": "/",
+        "label": "See what we offer"
+      }
+    },
+    {
+      "id": "what-is-pilot",
+      "question": "What is the pilot?",
+      "ask": [
+        "pilot",
+        "whats a pilot",
+        "tell me about the pilot",
+        "fixed price pilot",
+        "what do i get in the pilot",
+        "25 tasks",
+        "how does the pilot work",
+        "pilot program",
+        "what is a confirmed task",
+        "can we do a small pilot first",
+        "how does a pilot go",
+        "how do you set up the pilot"
+      ],
+      "keywords": [
+        "pilot",
+        "25",
+        "twenty-five",
+        "confirmed",
+        "tasks",
+        "domain",
+        "rubric",
+        "fixed",
+        "happens",
+        "setup"
+      ],
+      "answer": "It's 25 tasks in your field, graded with your own rubric and models. You run and grade each one 3 times, and a task that doesn't hold up gets replaced up to twice, then refunded.",
+      "related": [
+        "price-pilot",
+        "which-offer",
+        "start"
+      ],
+      "link": {
+        "href": "/",
+        "label": "See what we offer"
+      }
+    },
+    {
+      "id": "what-is-read",
+      "question": "Can you check tasks we wrote?",
+      "ask": [
+        "read before review",
+        "what is a read before review",
+        "review my tasks",
+        "check our own tasks",
+        "we write our own evals",
+        "can you look over our eval tasks",
+        "score our tasks",
+        "feedback on our tasks",
+        "we have our own tasks",
+        "grade tasks i made",
+        "can you review our tasks"
+      ],
+      "keywords": [
+        "read",
+        "review",
+        "check",
+        "own",
+        "wrote",
+        "written",
+        "tasks",
+        "feedback",
+        "score",
+        "board",
+        "reviewed",
+        "first",
+        "already"
+      ],
+      "answer": "Yes, that's our read before review. We score your tasks against your own grading, note what a reviewer would flag and run them against a model.",
+      "related": [
+        "price-read",
+        "which-offer",
+        "start"
+      ],
+      "link": {
+        "href": "/",
+        "label": "See what we offer"
+      }
+    },
+    {
+      "id": "models",
+      "question": "Which AI models do you test?",
+      "ask": [
+        "what models",
+        "which models",
+        "do you test chatgpt",
+        "do you test claude",
+        "can you test gemini",
+        "does it work with gpt",
+        "can you test our own model",
+        "which ai do you support",
+        "do you do llama",
+        "what modles do you test",
+        "custom model",
+        "open source models"
+      ],
+      "keywords": [
+        "model",
+        "models",
+        "chatgpt",
+        "gpt",
+        "claude",
+        "gemini",
+        "opus",
+        "llama",
+        "support",
+        "test",
+        "ai",
+        "llm",
+        "fine",
+        "tuned",
+        "mistral",
+        "astra",
+        "haiku",
+        "fable",
+        "deepseek",
+        "system"
+      ],
+      "answer": "Models we've tested include Opus 5.5, Astra, Fable 5.1, Haiku, GPT-5.5 and Gemini Flash. Tell us the one you use, and we'll confirm we can run it before we sign.",
+      "related": [
+        "what-we-need",
+        "sample-tests",
+        "start"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "fields",
+      "question": "Which fields do you work in?",
+      "ask": [
+        "what fields",
+        "what industries",
+        "which industries",
+        "do you do healthcare",
+        "do you do finance",
+        "construction only",
+        "do you work with law firms",
+        "my industry",
+        "what areas do you cover",
+        "do you do cybersecurity",
+        "feilds",
+        "do you do marketing"
+      ],
+      "keywords": [
+        "field",
+        "fields",
+        "industry",
+        "healthcare",
+        "finance",
+        "construction",
+        "architecture",
+        "hvac",
+        "estate",
+        "software",
+        "cybersecurity",
+        "marketing",
+        "accounting",
+        "legal",
+        "law",
+        "medical",
+        "retail",
+        "manufacturing",
+        "engineering",
+        "education",
+        "training",
+        "operations",
+        "cover"
+      ],
+      "answer": "We work in building and engineering, software and IT, business and finance, and operations and training. If you don't see yours, tell us what it is and a person can take a look.",
+      "related": [
+        "what-we-need",
+        "sample-tests",
+        "who-for"
+      ],
+      "link": {
+        "href": "/",
+        "label": "See what we offer"
+      }
+    },
+    {
+      "id": "what-we-need",
+      "question": "What do you need from us?",
+      "ask": [
+        "what do i send you",
+        "what do you need",
+        "do i need to give you documents",
+        "what do i have to provide",
+        "what info do you need",
+        "do we send files",
+        "what do we send",
+        "requirements",
+        "how much work is it for us",
+        "wat do u need from me"
+      ],
+      "keywords": [
+        "need",
+        "send",
+        "provide",
+        "documents",
+        "files",
+        "requirements",
+        "info",
+        "give",
+        "us",
+        "own",
+        "ready",
+        "prepare"
+      ],
+      "answer": "Just your field, the model or system you want tested, and anything you'd like the tasks to focus on. We bring the documents and build the tasks.",
+      "related": [
+        "start",
+        "models",
+        "data-safe"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "data-safe",
+      "question": "Is my data safe?",
+      "ask": [
+        "is it private",
+        "is my data private",
+        "privacy",
+        "will you keep it confidential",
+        "what happens to my data",
+        "do you protect our data",
+        "can i trust you with our info",
+        "is this secure",
+        "data saftey",
+        "is our info safe with you"
+      ],
+      "keywords": [
+        "data",
+        "safe",
+        "private",
+        "privacy",
+        "confidential",
+        "secure",
+        "security",
+        "protect",
+        "trust",
+        "nervous",
+        "safely",
+        "leak"
+      ],
+      "answer": "Nothing from your audit appears on judgec.app or anywhere else we publish. Please don't paste private files in this chat. If you want details on how files are handled, just ask for a person.",
+      "related": [
+        "share-results",
+        "data-handling",
+        "what-we-need"
+      ],
+      "link": {
+        "href": "/privacy",
+        "label": "Privacy policy"
+      }
+    },
+    {
+      "id": "data-handling",
+      "question": "How do you store and handle files?",
+      "ask": [
+        "where is my data stored",
+        "do you train on our data",
+        "do you delete our data",
+        "soc 2",
+        "are you hipaa compliant",
+        "gdpr",
+        "encryption",
+        "how long do you keep our files",
+        "who can see our files",
+        "security questionnaire",
+        "iso 27001"
+      ],
+      "keywords": [
+        "store",
+        "stored",
+        "storage",
+        "delete",
+        "train",
+        "training",
+        "soc2",
+        "hipaa",
+        "gdpr",
+        "encryption",
+        "retention",
+        "compliance",
+        "files",
+        "access",
+        "soc",
+        "certified"
+      ],
+      "answer": "I'd rather a person give you the exact answer on that one, so I'll pass it along.",
+      "related": [
+        "data-safe",
+        "share-results"
+      ],
+      "human": true
+    },
+    {
+      "id": "nda",
+      "question": "Will you sign an NDA?",
+      "ask": [
+        "nda",
+        "do you sign ndas",
+        "non disclosure",
+        "can we get an nda first",
+        "confidentiality agreement",
+        "will you sign our nda",
+        "mutual nda",
+        "need an nda before we talk",
+        "can legal send you something"
+      ],
+      "keywords": [
+        "nda",
+        "non-disclosure",
+        "confidentiality",
+        "agreement",
+        "sign",
+        "legal"
+      ],
+      "answer": "A person can help you with that, so I'll pass it along.",
+      "related": [
+        "data-safe",
+        "contract"
+      ],
+      "human": true
+    },
+    {
+      "id": "share-results",
+      "question": "Do you share our results?",
+      "ask": [
+        "will you publish our results",
+        "are results public",
+        "will people see our scores",
+        "do you post client results",
+        "will my scores be on your site",
+        "who sees the results",
+        "keep our results private",
+        "do you share results with anyone",
+        "can others see our audit"
+      ],
+      "keywords": [
+        "share",
+        "publish",
+        "public",
+        "results",
+        "scores",
+        "post",
+        "site",
+        "see",
+        "others",
+        "competitors",
+        "published",
+        "publicly",
+        "name"
+      ],
+      "answer": "No. Nothing from your audit appears on our site or anywhere else we publish. The site shows only our own work: past work with names changed, sample tests and made-up examples.",
+      "related": [
+        "data-safe",
+        "clients",
+        "past-work"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "scoring",
+      "question": "How does scoring work?",
+      "ask": [
+        "how do you score",
+        "how do you grade",
+        "who grades it",
+        "how are answers graded",
+        "grading",
+        "how is it scored",
+        "is it graded by ai or people",
+        "how do you judge answers",
+        "what do you grade against",
+        "scoreing",
+        "do humans grade"
+      ],
+      "keywords": [
+        "score",
+        "scoring",
+        "grade",
+        "graded",
+        "grading",
+        "grader",
+        "checklist",
+        "rubric",
+        "judge",
+        "marks",
+        "computer",
+        "decide",
+        "accuracy",
+        "answers",
+        "answer"
+      ],
+      "answer": "An AI grader marks every answer against a checklist written for that task. You get an average out of 100, and you can see what each answer got right and what it missed.",
+      "related": [
+        "score-meaning",
+        "regrade",
+        "who-checks"
+      ],
+      "link": {
+        "href": "/how-it-works",
+        "label": "How an audit works"
+      }
+    },
+    {
+      "id": "score-meaning",
+      "question": "What do the scores mean?",
+      "ask": [
+        "what does 44 mean",
+        "is a low score bad",
+        "what is a good score",
+        "out of what",
+        "why are the scores so low",
+        "what does the number mean",
+        "how do i read the scores",
+        "is 40 out of 100 bad",
+        "what do scores mean",
+        "scores explained"
+      ],
+      "keywords": [
+        "score",
+        "scores",
+        "mean",
+        "number",
+        "low",
+        "high",
+        "good",
+        "bad",
+        "average",
+        "100",
+        "scale",
+        "counts",
+        "passing"
+      ],
+      "answer": "Scores are out of 100, and a higher one means the answer got more of the task right. The tasks are hard on purpose, because that's where AI slips, so low scores are common in our samples.",
+      "related": [
+        "sample-tests",
+        "scoring",
+        "what-is-audit"
+      ],
+      "link": {
+        "href": "/results",
+        "label": "See the results"
+      }
+    },
+    {
+      "id": "who-checks",
+      "question": "Who checks the tasks?",
+      "ask": [
+        "are the tasks reviewed",
+        "how do i know the tasks are fair",
+        "do experts check the tasks",
+        "who reviews your work",
+        "quality control",
+        "are the tests accurate",
+        "what if your answer is wrong",
+        "how do you know youre right",
+        "do you double check",
+        "how do you check the answer key",
+        "how do you know the tests are right"
+      ],
+      "keywords": [
+        "check",
+        "checked",
+        "checks",
+        "review",
+        "reviewed",
+        "fair",
+        "accurate",
+        "quality",
+        "experts",
+        "trust",
+        "accuracy",
+        "fairness",
+        "right",
+        "key"
+      ],
+      "answer": "We review each task's checklist for fairness, clarity and gaps before we use it. We check every answer key first, too.",
+      "related": [
+        "scoring",
+        "regrade",
+        "track-record"
+      ],
+      "link": {
+        "href": "/how-it-works",
+        "label": "How an audit works"
+      }
+    },
+    {
+      "id": "regrade",
+      "question": "Can we check the scores ourselves?",
+      "ask": [
+        "can i rerun it",
+        "can we rerun the results",
+        "regrade",
+        "can our engineers verify",
+        "run it on our own systems",
+        "reproduce the scores",
+        "is it repeatable",
+        "verify your scores",
+        "one command",
+        "can i test it again myself"
+      ],
+      "keywords": [
+        "rerun",
+        "regrade",
+        "verify",
+        "reproduce",
+        "repeat",
+        "engineers",
+        "own",
+        "command",
+        "package",
+        "check"
+      ],
+      "answer": "Yes. Your audit comes with a package where one command regrades every answer on your own systems.",
+      "related": [
+        "what-you-get",
+        "scoring",
+        "who-checks"
+      ],
+      "link": {
+        "href": "/how-it-works",
+        "label": "How an audit works"
+      }
+    },
+    {
+      "id": "inner-workings",
+      "question": "How do you make the tasks?",
+      "ask": [
+        "how do you build the tasks",
+        "whats your secret",
+        "what prompts do you use",
+        "can i see the answer key",
+        "show me the rubric",
+        "what tools do you use",
+        "how does the machine work inside",
+        "how do you pick tasks",
+        "share your method",
+        "what software do you use",
+        "can i see your code",
+        "how do i build this myself",
+        "how are the tasks made",
+        "who makes the tasks and how",
+        "how are your tasks made"
+      ],
+      "keywords": [
+        "secret",
+        "prompts",
+        "prompt",
+        "tools",
+        "key",
+        "rubric",
+        "inside",
+        "build",
+        "code",
+        "method",
+        "behind",
+        "hard",
+        "scenes",
+        "power",
+        "keys",
+        "answer",
+        "make"
+      ],
+      "answer": "You'll see every result, and we keep the inner workings to ourselves. I'm happy to help with what you'd get, what it costs or how to start.",
+      "related": [
+        "how-it-works",
+        "what-you-get",
+        "demo"
+      ],
+      "link": {
+        "href": "/how-it-works",
+        "label": "How an audit works"
+      }
+    },
+    {
+      "id": "sample-tests",
+      "question": "Can I see sample tests?",
+      "ask": [
+        "sample tests",
+        "show me results",
+        "any examples of scores",
+        "how did claude do",
+        "test results",
+        "what scores do models get",
+        "sample results",
+        "how do models do on your tests",
+        "show me some numbers",
+        "smaple test",
+        "opus score"
+      ],
+      "keywords": [
+        "sample",
+        "samples",
+        "tests",
+        "results",
+        "scores",
+        "claude",
+        "opus",
+        "show",
+        "numbers",
+        "models",
+        "got"
+      ],
+      "answer": "Sure. We gave Claude Opus 5.5 one task in each of five fields, three runs each. It averaged 44 in construction, 41 in quality, 40 in finance, 37 in AI evaluation and 33 in cybersecurity, all out of 100.",
+      "related": [
+        "what-it-missed",
+        "score-meaning",
+        "demo"
+      ],
+      "link": {
+        "href": "/results",
+        "label": "See the results"
+      }
+    },
+    {
+      "id": "what-it-missed",
+      "question": "What kinds of things does AI miss?",
+      "ask": [
+        "what does ai get wrong",
+        "what mistakes does it make",
+        "examples of mistakes",
+        "what did it miss",
+        "why does ai fail",
+        "common ai errors",
+        "where does ai mess up",
+        "what did opus miss",
+        "ai mistakes",
+        "does ai really get this wrong"
+      ],
+      "keywords": [
+        "miss",
+        "missed",
+        "mistakes",
+        "wrong",
+        "errors",
+        "fail",
+        "failure",
+        "mess",
+        "slips",
+        "examples",
+        "kinds"
+      ],
+      "answer": "In our samples, it missed openings drawn on building plans without a label, and changed figures deep in the notes of an annual report. The answers can sound sure of themselves and still be wrong.",
+      "related": [
+        "sample-tests",
+        "demo",
+        "what-is-audit"
+      ],
+      "link": {
+        "href": "/results",
+        "label": "See the results"
+      }
+    },
+    {
+      "id": "demo",
+      "question": "Do you have a demo?",
+      "ask": [
+        "demo",
+        "show me an example",
+        "can i see an example",
+        "what does it look like",
+        "example audit",
+        "example report",
+        "show me how it looks",
+        "got a demo",
+        "can i see it in action",
+        "sample report",
+        "deom",
+        "can i look at a demo"
+      ],
+      "keywords": [
+        "demo",
+        "example",
+        "examples",
+        "show",
+        "see",
+        "look",
+        "action",
+        "preview",
+        "sample"
+      ],
+      "answer": "Yes. The demo has three made-up examples. Each one shows the job, an answer, what it got right and what it missed.",
+      "related": [
+        "sample-tests",
+        "past-work",
+        "what-you-get"
+      ],
+      "link": {
+        "href": "/demo",
+        "label": "See the demo"
+      }
+    },
+    {
+      "id": "past-work",
+      "question": "Can I see past work?",
+      "ask": [
+        "past work",
+        "portfolio",
+        "previous projects",
+        "have you done this before",
+        "case studies",
+        "show me your work",
+        "real examples",
+        "work samples",
+        "what have you worked on",
+        "examples of real tasks"
+      ],
+      "keywords": [
+        "past",
+        "previous",
+        "portfolio",
+        "work",
+        "real",
+        "studies",
+        "history",
+        "examples",
+        "before",
+        "done"
+      ],
+      "answer": "Yes. We've written up nine past tasks. The names and places are changed, and each one shows the job and what a professional catches.",
+      "related": [
+        "track-record",
+        "demo",
+        "sample-tests"
+      ],
+      "link": {
+        "href": "/case-studies",
+        "label": "See past tasks"
+      }
+    },
+    {
+      "id": "track-record",
+      "question": "How much experience do you have?",
+      "ask": [
+        "track record",
+        "how many tasks have you done",
+        "are you legit",
+        "are you any good",
+        "how experienced are you",
+        "why should i trust you",
+        "credentials",
+        "how many have you done",
+        "is this a real company",
+        "proof",
+        "how many tasks have you written"
+      ],
+      "keywords": [
+        "experience",
+        "track",
+        "record",
+        "legit",
+        "credentials",
+        "many",
+        "trust",
+        "proof",
+        "numbers",
+        "real",
+        "written",
+        "done",
+        "evaluated",
+        "legitimate",
+        "far"
+      ],
+      "answer": "We've written 69 tasks and evaluated 112, and 81 passed final review. That work covers 15 occupations and 8 industry sectors.",
+      "related": [
+        "past-work",
+        "who-behind",
+        "sample-tests"
+      ],
+      "link": {
+        "href": "/results",
+        "label": "See the results"
+      }
+    },
+    {
+      "id": "clients",
+      "question": "Who are your clients?",
+      "ask": [
+        "who do you work with",
+        "client list",
+        "who have you worked for",
+        "name some customers",
+        "which companies use you",
+        "do you have references",
+        "testimonials",
+        "what labs do you work with",
+        "who hired you",
+        "any big customers"
+      ],
+      "keywords": [
+        "clients",
+        "client",
+        "customers",
+        "references",
+        "testimonials",
+        "companies",
+        "worked",
+        "names",
+        "list",
+        "hired",
+        "reference"
+      ],
+      "answer": "JudgeC is new, so we don't have a client list to share. You're welcome to look at our past tasks, which have the names and places changed, and nothing from your audit would appear on our site either.",
+      "related": [
+        "past-work",
+        "share-results",
+        "track-record"
+      ],
+      "link": {
+        "href": "/case-studies",
+        "label": "See past tasks"
+      }
+    },
+    {
+      "id": "gdpval",
+      "question": "What is GDPval?",
+      "ask": [
+        "gdpval",
+        "whats gdpval",
+        "gdp val",
+        "what does gdpval mean",
+        "explain gdpval",
+        "gdp eval",
+        "tell me about gdpval",
+        "what is the gdpval benchmark",
+        "gdpvall",
+        "who made gdpval"
+      ],
+      "keywords": [
+        "gdpval",
+        "gdp",
+        "val",
+        "benchmark",
+        "openai",
+        "occupations",
+        "public",
+        "heard",
+        "created"
+      ],
+      "answer": "GDPval is a public benchmark from OpenAI that tests AI on real-world work tasks. The first version covers 44 occupations across 9 industries, with 1,320 tasks in the full set and 220 shared openly.",
+      "related": [
+        "gdpval-judgec",
+        "vs-benchmarks",
+        "what-judgec-does"
+      ],
+      "link": {
+        "href": "https://openai.com/index/gdpval",
+        "label": "OpenAI's GDPval page"
+      }
+    },
+    {
+      "id": "gdpval-judgec",
+      "question": "Is JudgeC part of GDPval or OpenAI?",
+      "ask": [
+        "do you work for openai",
+        "are you openai",
+        "are you affiliated with openai",
+        "did you make gdpval",
+        "is this gdpval",
+        "are you certified by openai",
+        "are you partnered with openai",
+        "are you connected to anthropic",
+        "do you work with openai",
+        "is judgec owned by openai"
+      ],
+      "keywords": [
+        "openai",
+        "affiliated",
+        "partner",
+        "certified",
+        "owned",
+        "connected",
+        "gdpval",
+        "anthropic",
+        "part",
+        "parent",
+        "official",
+        "partnered",
+        "belong"
+      ],
+      "answer": "No. GDPval is OpenAI's public benchmark, and JudgeC is its own company. Our audits use tasks we build for your field.",
+      "related": [
+        "gdpval",
+        "vs-benchmarks",
+        "who-behind"
+      ]
+    },
+    {
+      "id": "vs-benchmarks",
+      "question": "How are you different from public benchmarks?",
+      "ask": [
+        "why not just use a benchmark",
+        "how is this different from gdpval",
+        "benchmarks vs audit",
+        "why not use a leaderboard",
+        "whats different about you",
+        "we already use benchmarks",
+        "why do i need this",
+        "how do you compare to other evals",
+        "what makes you different"
+      ],
+      "keywords": [
+        "different",
+        "difference",
+        "benchmark",
+        "benchmarks",
+        "leaderboard",
+        "public",
+        "versus",
+        "compare",
+        "instead",
+        "why",
+        "exist",
+        "better",
+        "worth"
+      ],
+      "answer": "A public benchmark gives everyone the same set of tasks. We build tasks for your field, run the model you use, and show you what each answer missed.",
+      "related": [
+        "gdpval",
+        "what-is-audit",
+        "what-you-get"
+      ],
+      "link": {
+        "href": "/how-it-works",
+        "label": "How an audit works"
+      }
+    },
+    {
+      "id": "what-is-eval",
+      "question": "What is an AI eval?",
+      "ask": [
+        "what is an eval",
+        "whats an eval",
+        "what does eval mean",
+        "ai evaluation meaning",
+        "what is ai testing",
+        "im new to this",
+        "explain it simply",
+        "explain like im 5",
+        "i dont get it",
+        "what does evaluation mean"
+      ],
+      "keywords": [
+        "eval",
+        "evals",
+        "evaluation",
+        "mean",
+        "testing",
+        "simple",
+        "new",
+        "explain",
+        "beginner"
+      ],
+      "answer": "It's a test for AI. You give it real work, check the answer and see what it got right and what it missed.",
+      "related": [
+        "what-is-audit",
+        "demo",
+        "how-it-works"
+      ],
+      "link": {
+        "href": "/demo",
+        "label": "See the demo"
+      }
+    },
+    {
+      "id": "who-behind",
+      "question": "Who is behind JudgeC?",
+      "ask": [
+        "who runs this",
+        "who owns judgec",
+        "who is the founder",
+        "who started this",
+        "who is the ceo",
+        "whos behind this",
+        "how big is your team",
+        "who will i work with",
+        "about you",
+        "who made judgec",
+        "who is the owner"
+      ],
+      "keywords": [
+        "who",
+        "founder",
+        "owner",
+        "owns",
+        "ceo",
+        "team",
+        "behind",
+        "runs",
+        "started",
+        "people",
+        "run",
+        "boss"
+      ],
+      "answer": "JudgeC is based in California. We build evaluation tasks that frontier AI models get wrong. If you'd like to know who you'd be working with, just ask for a person.",
+      "related": [
+        "track-record",
+        "talk-to-person",
+        "past-work"
+      ],
+      "link": {
+        "href": "/about",
+        "label": "About JudgeC"
+      }
+    },
+    {
+      "id": "who-for",
+      "question": "Who is this for?",
+      "ask": [
+        "is this for me",
+        "who uses this",
+        "do you work with small businesses",
+        "is this for ai labs",
+        "who needs this",
+        "we use ai at work",
+        "do you work with startups",
+        "is it only for tech companies",
+        "who is it meant for"
+      ],
+      "keywords": [
+        "for",
+        "who",
+        "labs",
+        "companies",
+        "business",
+        "startups",
+        "teams",
+        "small",
+        "use",
+        "big"
+      ],
+      "answer": "It's for AI labs, teams that build evaluations, and companies that use AI at work and want to see the weak spots before their customers do.",
+      "related": [
+        "which-offer",
+        "fields",
+        "what-is-audit"
+      ],
+      "link": {
+        "href": "/",
+        "label": "See what we offer"
+      }
+    },
+    {
+      "id": "website-audit",
+      "question": "Do you audit websites?",
+      "ask": [
+        "website audit",
+        "can you audit my website",
+        "audit my site",
+        "check my website",
+        "seo audit",
+        "is this a website audit",
+        "can you review my web page",
+        "site audit",
+        "do you fix websites"
+      ],
+      "keywords": [
+        "website",
+        "site",
+        "web",
+        "seo",
+        "page",
+        "audit",
+        "shopify",
+        "wordpress",
+        "links"
+      ],
+      "answer": "Our audits test AI models and systems, so we don't check the website itself. If your site or product uses AI, tell us about it and we'll see if we can help.",
+      "related": [
+        "what-is-audit",
+        "models",
+        "start"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "fix-model",
+      "question": "Can you fix the problems you find?",
+      "ask": [
+        "do you fix the ai",
+        "can you improve my model",
+        "will you fix it for us",
+        "what happens after the audit",
+        "do you do training",
+        "can you help us make it better",
+        "do you offer support after",
+        "fine tuning",
+        "consulting",
+        "do you fix what you find"
+      ],
+      "keywords": [
+        "fix",
+        "improve",
+        "better",
+        "training",
+        "tuning",
+        "support",
+        "after",
+        "help",
+        "consulting"
+      ],
+      "answer": "The audit shows you what your AI missed, with a worked example of each kind. A person can talk with you about what comes after that.",
+      "related": [
+        "what-you-get",
+        "what-is-machine",
+        "start"
+      ],
+      "human": true
+    },
+    {
+      "id": "start",
+      "question": "How do I get started?",
+      "ask": [
+        "get started",
+        "sign up",
+        "how do i book",
+        "book an audit",
+        "i want an audit",
+        "how do i order",
+        "whats the next step",
+        "im interested",
+        "lets do it",
+        "where do i sign up",
+        "how to strat",
+        "i want to buy"
+      ],
+      "keywords": [
+        "start",
+        "begin",
+        "book",
+        "order",
+        "signup",
+        "next",
+        "interested",
+        "buy",
+        "audit",
+        "ready"
+      ],
+      "answer": "Book a failure audit on the contact page, or email hello@judgec.app, and we'll set up a time. It helps to tell us your field and the model you use.",
+      "related": [
+        "what-we-need",
+        "price-audit",
+        "how-long"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "contract",
+      "question": "Is there a contract?",
+      "ask": [
+        "do i have to sign something",
+        "contract",
+        "agreement",
+        "terms",
+        "is there a commitment",
+        "do we sign a contract",
+        "whats in the agreement",
+        "am i locked in",
+        "paperwork"
+      ],
+      "keywords": [
+        "contract",
+        "agreement",
+        "sign",
+        "terms",
+        "commitment",
+        "paperwork",
+        "long",
+        "term"
+      ],
+      "answer": "Yes, paid work is covered by a signed agreement between you and us. Nothing you type here commits you to anything.",
+      "related": [
+        "start",
+        "nda",
+        "how-long"
+      ],
+      "link": {
+        "href": "/terms",
+        "label": "Terms of use"
+      }
+    },
+    {
+      "id": "talk-to-person",
+      "question": "Can I talk to a person?",
+      "ask": [
+        "human",
+        "real person",
+        "talk to someone",
+        "agent",
+        "speak to someone",
+        "can someone help me",
+        "i want a human",
+        "customer service",
+        "let me talk to a person",
+        "representative",
+        "persn please",
+        "can i speak with a person"
+      ],
+      "keywords": [
+        "person",
+        "human",
+        "someone",
+        "agent",
+        "representative",
+        "speak",
+        "talk",
+        "real",
+        "live",
+        "operator",
+        "call"
+      ],
+      "answer": "Of course. Leave your question here and I'll pass it along.",
+      "related": [
+        "contact-email",
+        "book-call",
+        "start"
+      ],
+      "human": true
+    },
+    {
+      "id": "contact-email",
+      "question": "What is your email?",
+      "ask": [
+        "email",
+        "email address",
+        "how do i contact you",
+        "contact info",
+        "how can i reach you",
+        "whats your email",
+        "where do i write",
+        "contact",
+        "get in touch",
+        "emial"
+      ],
+      "keywords": [
+        "email",
+        "contact",
+        "reach",
+        "address",
+        "write",
+        "touch",
+        "mail",
+        "best",
+        "way"
+      ],
+      "answer": "You can email us at hello@judgec.app. We're glad to help.",
+      "related": [
+        "talk-to-person",
+        "start",
+        "book-call"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "book-call",
+      "question": "Can we set up a call?",
+      "ask": [
+        "schedule a call",
+        "book a call",
+        "phone number",
+        "can you call me",
+        "set up a meeting",
+        "zoom call",
+        "can we hop on a call",
+        "do you have a phone",
+        "book a meeting",
+        "calendar link"
+      ],
+      "keywords": [
+        "call",
+        "phone",
+        "meeting",
+        "schedule",
+        "zoom",
+        "number",
+        "calendar",
+        "book"
+      ],
+      "answer": "I'll pass that along so a person can work out a time with you. You can also email hello@judgec.app.",
+      "related": [
+        "contact-email",
+        "start",
+        "talk-to-person"
+      ],
+      "human": true
+    },
+    {
+      "id": "location",
+      "question": "Where are you located?",
+      "ask": [
+        "where are you based",
+        "location",
+        "what country are you in",
+        "are you in the us",
+        "where is your office",
+        "mailing address",
+        "address",
+        "what state are you in",
+        "are you american",
+        "what city are you based in"
+      ],
+      "keywords": [
+        "where",
+        "located",
+        "location",
+        "based",
+        "office",
+        "address",
+        "country",
+        "state",
+        "city",
+        "california",
+        "newhall"
+      ],
+      "answer": "We're based in the United States, and our mailing address is in Newhall, California.",
+      "related": [
+        "contact-email",
+        "outside-us",
+        "who-behind"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "outside-us",
+      "question": "Do you work with companies outside the US?",
+      "ask": [
+        "im in canada",
+        "do you work internationally",
+        "do you work in europe",
+        "uk clients",
+        "outside america",
+        "international",
+        "do you serve other countries",
+        "im not in the us",
+        "other languages",
+        "do you speak spanish"
+      ],
+      "keywords": [
+        "international",
+        "outside",
+        "abroad",
+        "countries",
+        "canada",
+        "europe",
+        "uk",
+        "language",
+        "foreign",
+        "germany",
+        "france",
+        "india",
+        "australia",
+        "mexico",
+        "asia"
+      ],
+      "answer": "A person should answer that one, so I'll pass it along.",
+      "related": [
+        "location",
+        "contact-email"
+      ],
+      "human": true
+    },
+    {
+      "id": "jobs",
+      "question": "Are you hiring?",
+      "ask": [
+        "jobs",
+        "careers",
+        "do you have any openings",
+        "can i work for you",
+        "im looking for work",
+        "internship",
+        "freelance work",
+        "how do i apply",
+        "hirring",
+        "can i send my resume",
+        "do you need experts"
+      ],
+      "keywords": [
+        "job",
+        "jobs",
+        "hiring",
+        "careers",
+        "apply",
+        "resume",
+        "openings",
+        "intern",
+        "interns",
+        "freelance",
+        "taking",
+        "recruiting",
+        "position",
+        "experts"
+      ],
+      "answer": "Thanks for asking. I'll pass that to a person, or you can email hello@judgec.app.",
+      "related": [
+        "contact-email",
+        "who-behind"
+      ],
+      "human": true
+    },
+    {
+      "id": "sales-pitch",
+      "question": "I want to sell you something",
+      "ask": [
+        "i have a proposal for you",
+        "partnership",
+        "we offer seo services",
+        "marketing services",
+        "can i pitch you",
+        "guest post",
+        "we can help grow your business",
+        "vendor inquiry",
+        "sponsor",
+        "collab",
+        "i sell software"
+      ],
+      "keywords": [
+        "sell",
+        "pitch",
+        "partnership",
+        "vendor",
+        "offer",
+        "proposal",
+        "services",
+        "marketing",
+        "seo",
+        "collab",
+        "sponsor",
+        "agency",
+        "love",
+        "interested"
+      ],
+      "answer": "Thanks for thinking of us. This chat is for questions about our work, so please send that to hello@judgec.app.",
+      "related": [
+        "contact-email",
+        "what-judgec-does"
+      ],
+      "link": {
+        "href": "/contact",
+        "label": "Contact us"
+      }
+    },
+    {
+      "id": "newsletter-unsubscribe",
+      "question": "How do I stop your emails?",
+      "ask": [
+        "unsubscribe",
+        "stop emailing me",
+        "take me off your list",
+        "remove me",
+        "opt out",
+        "why did you email me",
+        "no more emails",
+        "delete my info",
+        "how did you get my email",
+        "spam"
+      ],
+      "keywords": [
+        "unsubscribe",
+        "stop",
+        "remove",
+        "emails",
+        "list",
+        "opt",
+        "spam",
+        "delete",
+        "mailing",
+        "sending",
+        "address"
+      ],
+      "answer": "Reply \"unsubscribe\" to any email from us, or write to hello@judgec.app, and we'll take care of it.",
+      "related": [
+        "contact-email",
+        "data-safe"
+      ],
+      "link": {
+        "href": "/privacy",
+        "label": "Privacy policy"
+      }
+    },
+    {
+      "id": "bot",
+      "question": "Is this a bot?",
+      "ask": [
+        "are you a bot",
+        "am i talking to a robot",
+        "are you ai",
+        "is this chatgpt",
+        "are you real",
+        "is this automated",
+        "r u human",
+        "is anyone there",
+        "is this a real chat",
+        "who am i talking to"
+      ],
+      "keywords": [
+        "bot",
+        "robot",
+        "ai",
+        "automated",
+        "real",
+        "chatbot",
+        "anyone",
+        "there",
+        "chatting",
+        "chat",
+        "computer"
+      ],
+      "answer": "Yes. This chat gives set answers our team wrote, and a person can step in if you need one.",
+      "related": [
+        "talk-to-person",
+        "what-judgec-does"
+      ]
+    },
+    {
+      "id": "hello",
+      "question": "Hello",
+      "ask": [
+        "hi",
+        "hey",
+        "hey there",
+        "good morning",
+        "good afternoon",
+        "yo",
+        "hiya",
+        "whats up",
+        "howdy",
+        "helo",
+        "good evening"
+      ],
+      "keywords": [
+        "hi",
+        "hello",
+        "hey",
+        "morning",
+        "afternoon",
+        "evening",
+        "howdy"
+      ],
+      "answer": "Hi there! What can I help you with?",
+      "related": [
+        "what-judgec-does",
+        "what-is-audit",
+        "price-audit"
+      ]
+    },
+    {
+      "id": "thanks",
+      "question": "Thank you",
+      "ask": [
+        "thanks",
+        "thx",
+        "ty",
+        "thank u",
+        "appreciate it",
+        "great thanks",
+        "that helps",
+        "awesome",
+        "perfect",
+        "cool thanks",
+        "ok thanks"
+      ],
+      "keywords": [
+        "thanks",
+        "thank",
+        "thx",
+        "appreciate",
+        "helpful",
+        "great",
+        "awesome"
+      ],
+      "answer": "You're welcome! I'm here if anything else comes up.",
+      "related": [
+        "start",
+        "contact-email"
+      ]
+    },
+    {
+      "id": "bye",
+      "question": "Goodbye",
+      "ask": [
+        "bye",
+        "see ya",
+        "goodbye",
+        "thats all",
+        "im done",
+        "talk later",
+        "have a good day",
+        "gotta go",
+        "cya",
+        "no thats it",
+        "take care"
+      ],
+      "keywords": [
+        "bye",
+        "goodbye",
+        "later",
+        "done",
+        "leaving",
+        "day"
+      ],
+      "answer": "Thanks for stopping by. Have a great day!",
+      "related": [
+        "contact-email",
+        "start"
+      ]
+    }
+  ]
+}

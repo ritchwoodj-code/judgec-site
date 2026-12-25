@@ -1,6 +1,6 @@
 
 (function () {
-  var VERSION = 1;
+  var VERSION = 2;
   var CATEGORIES = [];
   var KEY = 'jc-consent';
   var memory = null;

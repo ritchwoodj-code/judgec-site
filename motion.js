@@ -74,7 +74,7 @@
     window.addEventListener('beforeprint', function () { photos.forEach(function (img) { img.loading = 'eager'; }); });
   }
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
+    var a = e.target.closest && e.target.closest('a[href^="mailto:"]:not([data-jc-action])');
     if (!a) return;
     a.classList.remove('jc-pulse');
     void a.offsetWidth;

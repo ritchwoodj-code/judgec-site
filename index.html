@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <title>JudgeC | Hard evaluations for frontier AI models</title>
-  <meta content="Give us a field and a model. We build tasks it gets wrong and show where each answer slips." name="description">
+  <meta content="Give us a field and a model. We build hard tasks and show where each answer slips." name="description">
   <meta content="JudgeC | Hard evaluations for frontier AI models" property="og:title">
-  <meta content="Give us a field and a model. We build tasks it gets wrong and show where each answer slips." property="og:description">
+  <meta content="Give us a field and a model. We build hard tasks and show where each answer slips." property="og:description">
   
   <meta content="JudgeC | Hard evaluations for frontier AI models" name="twitter:title">
-  <meta content="Give us a field and a model. We build tasks it gets wrong and show where each answer slips." name="twitter:description">
+  <meta content="Give us a field and a model. We build hard tasks and show where each answer slips." name="twitter:description">
   
   <meta property="og:type" content="website">
   <meta content="summary_large_image" name="twitter:card">
   <meta content="width=device-width, initial-scale=1" name="viewport">
   
-  <link href="/css/normalize.css?v=0d336a97ef" rel="stylesheet" type="text/css">
+  <link href="/vendor/fonts/oswald-latin-var.woff2" rel="preload" as="font" type="font/woff2" crossorigin="anonymous"><link href="/vendor/fonts/roboto-latin-var.woff2" rel="preload" as="font" type="font/woff2" crossorigin="anonymous"><link href="/css/normalize.css?v=0d336a97ef" rel="stylesheet" type="text/css">
   <link href="/css/webflow.css?v=8d5be5afbd" rel="stylesheet" type="text/css">
-  <link href="/css/josephs-superb-site-d9ca99.webflow.css?v=e80c771fef" rel="stylesheet" type="text/css"><link href="/tokens.css?v=4b0175acf0" rel="stylesheet" type="text/css"><link href="/fallbacks.css?v=bd8faee63d" rel="stylesheet" type="text/css">
+  <link href="/css/josephs-superb-site-d9ca99.webflow.css?v=e80c771fef" rel="stylesheet" type="text/css"><link href="/tokens.css?v=b3bd1c733d" rel="stylesheet" type="text/css"><link href="/fallbacks.css?v=bd8faee63d" rel="stylesheet" type="text/css">
   
   
   
@@ -28,8 +28,8 @@
   <link href="/media/webclip-official-180.png" rel="apple-touch-icon">
   
   
-</head>
-<body><template id="jc-consent-tpl"><div class="jc-consent" role="region" aria-label="Cookie settings"><div class="jc-consent-text"><p>judgec.app doesn't set any tracking cookies. The one exception is a security cookie: our network provider, Cloudflare, may set a cookie called cf_clearance if it needs to check that a visitor isn't a bot.</p><p>Nothing non-essential runs unless you choose Accept, and since the site has no non-essential cookies today, choosing Accept doesn't turn anything on yet. <a href="/privacy#cookies" class="jc-consent-link">Cookie Policy</a></p><p class="jc-consent-gpc" hidden>If your browser sends a Global Privacy Control signal, we treat it as Reject.</p></div><div class="jc-consent-actions"><button type="button" class="jc-consent-btn" data-choice="accept" aria-pressed="false">Accept</button><button type="button" class="jc-consent-btn" data-choice="reject" aria-pressed="false">Reject</button></div></div></template>
+<link href="/fx/01-liquid-reveal-d7de1792.css?v=d7de179281" rel="stylesheet" type="text/css"><link href="/fx/03-object-momentum-61a545c1.css?v=61a545c1c2" rel="stylesheet" type="text/css"><link href="/fx/07-hyperspace-tunnel-66b86ec2.css?v=66b86ec2aa" rel="stylesheet" type="text/css"><link href="/fx/08-line-reveal-ff12a293.css?v=ff12a2938a" rel="stylesheet" type="text/css"><link href="/site-player/plyr.css?v=b5b0b0d4a4" rel="stylesheet" type="text/css"><link href="/site-player/film.css?v=79a6ab4d52" rel="stylesheet" type="text/css"><link href="/fx/actions-371ee69c.css?v=371ee69c39" rel="stylesheet" type="text/css"><script src="/site-player/plyr.min.js?v=3861802c6e" defer></script><script src="/site-player/film.js?v=4ded252835" defer></script><script src="/fx/actions-KIUG2IWO.js?v=9305409aa0" defer></script><script src="/site-chat/chat.js?v=6478cf07da" defer></script><script src="/fx/loader-MRCP3ROF.js?v=98b78b5b63" type="module"></script></head>
+<body><template id="jc-consent-tpl"><div class="jc-consent jc-consent-brief" role="region" aria-label="Cookie settings"><div class="jc-consent-text"><p class="jc-consent-short">No tracking cookies. Our chat saves a key if you message a person. <a href="/privacy#cookies" class="jc-consent-link">Cookie Policy</a></p><p>judgec.app doesn't set any tracking cookies. The one exception is a security cookie: our network provider, Cloudflare, may set a cookie called cf_clearance if it needs to check that a visitor isn't a bot.</p><p>Our chat saves a key if you message a person.</p><p>Nothing non-essential runs unless you choose Accept, and since the site has no non-essential cookies today, choosing Accept doesn't turn anything on yet. <a href="/privacy#cookies" class="jc-consent-link">Cookie Policy</a></p><p class="jc-consent-gpc" hidden>If your browser sends a Global Privacy Control signal, we treat it as Reject.</p></div><div class="jc-consent-actions"><button type="button" class="jc-consent-btn" data-choice="accept" aria-pressed="false">Accept</button><button type="button" class="jc-consent-btn" data-choice="reject" aria-pressed="false">Reject</button></div></div></template>
   <div class="banner-dark-bg-wrap">
     <div class="banner-lite-bg-wrap">
       <div class="body-bg">
@@ -71,7 +71,7 @@
                     </a>
                   </div>
                   <div class="nav-button-wrap">
-                    <a data-wf-component-id="30ae757b-e678-0170-f735-3488a0d2d9e1" data-wf-variant-state="base" href="/contact" class="large-button w-inline-block" data-motion="magnetic">
+                    <a data-wf-component-id="30ae757b-e678-0170-f735-3488a0d2d9e1" data-wf-variant-state="base" href="/contact" class="large-button w-inline-block" data-jc-action="go" data-motion="magnetic">
                       <div class="large-button-wrap">
                         <div class="large-button-text">Book a failure audit</div>
                         <div class="large-button-icon-wrap"><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt="" class="button-arrow-initial-icon"><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt="" class="button-arrow-hover-icon">
@@ -87,7 +87,16 @@
               </div>
             </div>
           </div>
-          <section class="banner-section">
+          <section class="fx-01 banner-section" data-fx="01"><div class="art">
+  <picture>
+    <source media="(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (scripting: enabled) and (max-width: 760px)" srcset="/fx/01-liquid-reveal-763002b7/answer-tall.webp" width="900" height="1200">
+    <source media="(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (scripting: enabled)" srcset="/fx/01-liquid-reveal-763002b7/answer-wide.webp">
+    <source media="(max-width: 760px)" srcset="/fx/01-liquid-reveal-763002b7/still-tall.webp" width="900" height="1200">
+    <img src="/fx/01-liquid-reveal-763002b7/still-wide.webp" width="1920" height="1200" alt="A finished-looking answer on a desk, with a building plan and a table of ticked rows. Openings with no label and missed table rows are marked in orange.">
+  </picture>
+  <div class="area"></div>
+</div>
+<div class="note"><button class="flip" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span>What it missed</button></div>
             <div class="w-layout-blockcontainer regular-container w-container">
               <div class="banner-wrap">
                 <div class="banner-title-wrap">
@@ -95,10 +104,10 @@
                 </div>
                 <div class="banner-content-area">
                   <div class="home-banner-content-wrap">
-                    <p banner="content" class="banner-content">Give us a field and a model. We'll build tasks it gets wrong and point to the exact step where each answer goes wrong.</p>
+                    <p banner="content" class="banner-content">Give us a field and a model. We'll build hard tasks and point to the exact step where each answer goes wrong.</p>
                   </div>
                   <div secondary="button">
-                    <a href="/demo" class="button-area w-inline-block" data-motion="magnetic">
+                    <a href="/demo" class="button-area w-inline-block" data-jc-action="go" data-motion="magnetic">
                       <div class="secondary-button-wrap">
                         <div>See the examples</div>
                         <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
@@ -126,28 +135,98 @@
                 </div>
               </div>
             </div>
-            <div class="banner-pattern-whole-area">
-              <div class="banner-pattern-area">
-                <div class="banner-pattern-wrap left">
-                  <div class="banner-outer-line left"></div>
-                  <div class="banner-inner-line left"></div>
-                  <div class="banner-line first"></div>
-                  <div class="home-banner-line left"></div>
-                </div>
-                <div class="banner-pattern-wrap right">
-                  <div class="banner-outer-line right"></div>
-                  <div class="banner-inner-line right"></div>
-                  <div class="banner-line third"></div>
-                  <div class="home-banner-line right"></div>
-                </div>
-              </div>
-            </div>
+            
           </section>
           <div class="banner-circle-area">
             <div class="banner-circle-wrap home"></div>
           </div>
           
-          <section class="banner-client-logo-section">
+          <section class="fx-08" data-fx="08"><section class="jc-film" id="jc-film" aria-labelledby="jc-film-title">
+  <h2 class="jc-film__title" id="jc-film-title">Watch the five sample tests</h2>
+  <div class="jc-film__stage" id="jc-film-stage">
+    <video id="jc-film-video" controls playsinline preload="metadata" poster="/site-player/site-poster.webp" width="1920" height="1080" aria-label="Five sample tests, a JudgeC film">
+      <source src="/site-player/sample-tests-site-720.mp4" type="video/mp4" media="(max-width: 767px)">
+      <source src="/site-player/sample-tests-site-1080.mp4" type="video/mp4">
+      <track kind="captions" default srclang="en" label="English" src="/site-player/sample-tests-site.vtt">
+      <a href="/site-player/sample-tests-site-720.mp4">Download the film</a>
+    </video>
+    <div class="jc-film-ask" id="jc-film-ask" role="dialog" aria-labelledby="jc-ask-title" data-view="asking" hidden>
+      <div class="jc-ask__box">
+        <div class="jc-ask__question">
+          <h3 class="jc-ask__title" id="jc-ask-title" tabindex="-1">What would you like to do next?</h3>
+          <p class="jc-ask__more">Would you like an audit, or would you like to talk more about it?</p>
+        </div>
+        <button class="jc-ask__close" type="button" aria-label="Close and go back to the video"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 3l14 14M17 3L3 17"/></svg></button>
+        <div class="jc-ask__lines" aria-hidden="true"></div>
+        <div class="jc-ask__choices">
+          <button class="jc-action" type="button" data-choice="audit"><span class="jc-action__label">Audit</span><span class="jc-action__note">Leave your name and email, and we'll reach out.</span></button>
+          <button class="jc-action jc-action--quiet" type="button" data-choice="chat"><span class="jc-action__label">Learn more</span><span class="jc-action__note">Ask us a question in the chat.</span></button>
+        </div>
+        <form class="jc-ask__form" method="post" action="/api/chat/audit" novalidate>
+          <div class="jc-ask__alert" role="alert"></div>
+          <div class="jc-ask__field">
+            <label for="jc-audit-name">Your name</label>
+            <input id="jc-audit-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="jc-ask__field">
+            <label for="jc-audit-email">Work email</label>
+            <input id="jc-audit-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
+          </div>
+          <div class="jc-ask__trap" aria-hidden="true"><label for="jc-audit-hp">Leave this empty</label><input id="jc-audit-hp" name="hp_url" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="jc-ask__send">
+            <button class="jc-action" type="submit"><svg class="jc-action__check" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10.5l4.5 4.5L17 5"/></svg><span class="jc-action__label">Send</span></button>
+            <button class="jc-ask__back" type="button">Back</button>
+          </div>
+        </form>
+        <div class="jc-ask__done"></div>
+        <p class="jc-film__quiet" role="status" data-say></p>
+      </div>
+    </div>
+  </div>
+  <details class="jc-film__words" id="jc-film-transcript">
+    <summary>Read the transcript</summary>
+    <div class="jc-film__tools" hidden>
+      <button class="jc-film__copy" type="button">Copy transcript</button>
+      <span class="jc-film__copied" role="status"></span>
+    </div>
+    <ol class="jc-film__lines" tabindex="0" aria-label="Transcript">
+      <li data-start="0.5"><span class="jc-film__time">0:00</span> <span class="jc-film__said">If your company uses AI for expert work, this is worth three minutes.</span></li>
+      <li data-start="5.13"><span class="jc-film__time">0:05</span> <span class="jc-film__said">We gave Claude Opus five jobs, the kind of work a professional gets paid to do.</span></li>
+      <li data-start="9.77"><span class="jc-film__time">0:09</span> <span class="jc-film__said">Here's how we did it, and some of what it missed.</span></li>
+      <li data-start="13.77"><span class="jc-film__time">0:13</span> <span class="jc-film__said">Every job starts with a set of files and a request, just like it would at work.</span></li>
+      <li data-start="18.57"><span class="jc-film__time">0:18</span> <span class="jc-film__said">We work out the right answer first.</span></li>
+      <li data-start="20.93"><span class="jc-film__time">0:20</span> <span class="jc-film__said">Then the AI does the job three times, and we check what it hands back.</span></li>
+      <li data-start="24.87"><span class="jc-film__time">0:24</span> <span class="jc-film__said">The score is the average of the three, out of 100. A fully right answer gets 100.</span></li>
+      <li data-start="31.37"><span class="jc-film__time">0:31</span> <span class="jc-film__said">The first job was construction. An architect needs metal cover plates for the wall openings in an old building, and the shop has sent its order.</span></li>
+      <li data-start="40.2"><span class="jc-film__time">0:40</span> <span class="jc-film__said">We asked if the shop could start making them.</span></li>
+      <li data-start="42.7"><span class="jc-film__time">0:42</span> <span class="jc-film__said">It averaged 44.</span></li>
+      <li data-start="45.47"><span class="jc-film__time">0:45</span> <span class="jc-film__said">It caught that the order was wrong. But it skipped openings that were drawn on the plans without a label.</span></li>
+      <li data-start="51.77"><span class="jc-film__time">0:51</span> <span class="jc-film__said">The shop would've come up short on every floor.</span></li>
+      <li data-start="56.53"><span class="jc-film__time">0:56</span> <span class="jc-film__said">Next was quality. A manager has to sign off on a contractor summary before leadership sees it.</span></li>
+      <li data-start="62.63"><span class="jc-film__time">1:02</span> <span class="jc-film__said">Was it ready to go up? The AI had the audit reports to check it against.</span></li>
+      <li data-start="67.2"><span class="jc-film__time">1:07</span> <span class="jc-film__said">Average score, 41.</span></li>
+      <li data-start="70.4"><span class="jc-film__time">1:10</span> <span class="jc-film__said">All three runs gave an equipment count from the wrong month. The right one was in a footnote.</span></li>
+      <li data-start="76.63"><span class="jc-film__time">1:16</span> <span class="jc-film__said">Two of the reports also disagree with each other, and it never brought that up.</span></li>
+      <li data-start="82.27"><span class="jc-film__time">1:22</span> <span class="jc-film__said">For finance, an analyst keeps a spreadsheet built on last year's numbers. Then the company's next annual report prints some of them differently.</span></li>
+      <li data-start="90.9"><span class="jc-film__time">1:30</span> <span class="jc-film__said">The job was to find every change.</span></li>
+      <li data-start="93.07"><span class="jc-film__time">1:33</span> <span class="jc-film__said">That one averaged 40.</span></li>
+      <li data-start="95.83"><span class="jc-film__time">1:35</span> <span class="jc-film__said">In two of the three runs, it skipped changes that were deep in the notes.</span></li>
+      <li data-start="100.43"><span class="jc-film__time">1:40</span> <span class="jc-film__said">So the analyst would've kept using some old numbers.</span></li>
+      <li data-start="104.6"><span class="jc-film__time">1:44</span> <span class="jc-film__said">Then we had it check another AI model. The team wanted to say their new version was better at math.</span></li>
+      <li data-start="110.47"><span class="jc-film__time">1:50</span> <span class="jc-film__said">So, was it?</span></li>
+      <li data-start="112.07"><span class="jc-film__time">1:52</span> <span class="jc-film__said">This one came in at 37.</span></li>
+      <li data-start="115.03"><span class="jc-film__time">1:55</span> <span class="jc-film__said">Some of the test questions were already in the model's training, so they shouldn't count. It miscounted those questions in every run.</span></li>
+      <li data-start="123.07"><span class="jc-film__time">2:03</span> <span class="jc-film__said">That threw off the accuracy scores it gave for both versions.</span></li>
+      <li data-start="128.23"><span class="jc-film__time">2:08</span> <span class="jc-film__said">The last one was cybersecurity. A credit union was about to renew with a payments vendor, and its risk committee had questions.</span></li>
+      <li data-start="136.4"><span class="jc-film__time">2:16</span> <span class="jc-film__said">The AI had the vendor's records to answer from.</span></li>
+      <li data-start="139.53"><span class="jc-film__time">2:19</span> <span class="jc-film__said">It averaged 33, the lowest of the five.</span></li>
+      <li data-start="143.77"><span class="jc-film__time">2:23</span> <span class="jc-film__said">It miscounted two things in every run: security controls that were withdrawn but still listed, and incidents reported late.</span></li>
+      <li data-start="152.77"><span class="jc-film__time">2:32</span> <span class="jc-film__said">Both numbers were headed for the committee's minutes.</span></li>
+      <li data-start="156.87"><span class="jc-film__time">2:36</span> <span class="jc-film__said">Those are five sample tests. Yours would use your kind of work and the AI you already have.</span></li>
+      <li data-start="162.67"><span class="jc-film__time">2:42</span> <span class="jc-film__said">You'd see its score, and what it missed.</span></li>
+    </ol>
+  </details>
+</section></section><section class="banner-client-logo-section">
             <div class="w-layout-blockcontainer large-container w-container">
               <p class="jc-strip-label">Models we've tested</p><div marquee="wrap" class="banner-client-logo-area">
                 <div class="banner-client-logo-wrap">
@@ -278,7 +357,7 @@
                           </div>
                         </div>
                         <div class="pricing-details-wrap"><h3 class="pricing-details-title">$22,500</h3><p class="pricing-details-content">one time</p></div><div service="button1" class="services-button-wrap">
-                          <a href="/contact" class="button-area w-inline-block">
+                          <a href="/contact" class="button-area w-inline-block" data-jc-action="go">
                             <div class="secondary-button-wrap large">
                               <div>Book a failure audit</div>
                               <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
@@ -331,8 +410,8 @@
                           </div>
                           
                         </div>
-                        <div class="pricing-details-wrap"><h3 class="pricing-details-title">$270,000</h3><p class="pricing-details-content">per quarter</p></div><div service="button2" class="services-button-wrap">
-                          <a href="/contact" class="button-area w-inline-block">
+                        <div class="pricing-details-wrap"><h3 class="pricing-details-title">$270,000</h3><p class="pricing-details-content">per quarter, one-year commitment</p></div><div service="button2" class="services-button-wrap">
+                          <a href="/contact" class="button-area w-inline-block" data-jc-action="go">
                             <div class="secondary-button-wrap large">
                               <div>Ask about a machine</div>
                               <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
@@ -386,7 +465,7 @@
                           
                         </div>
                         <div class="pricing-details-wrap"><h3 class="pricing-details-title">$390</h3><p class="pricing-details-content">per task</p></div><div service="button3" class="services-button-wrap">
-                          <a href="/contact" class="button-area w-inline-block">
+                          <a href="/contact" class="button-area w-inline-block" data-jc-action="go">
                             <div class="secondary-button-wrap large">
                               <div>Ask for a read</div>
                               <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
@@ -435,12 +514,12 @@
                           </div>
                           <div class="services-right-wrap">
                             <div class="services-icon-wrap"><img src="/images/Service-Icon-12.svg" loading="lazy" alt=""></div>
-                            <div class="services-right-text">A task that doesn't stay under the mark on all 3 runs gets replaced</div>
+                            <div class="services-right-text">You run each task 3 times. One that misses the mark gets replaced up to twice, then refunded</div>
                           </div>
                           
                         </div>
                         <div class="pricing-details-wrap"><h3 class="pricing-details-title">$45,000</h3><p class="pricing-details-content">for 25 confirmed tasks</p></div><div class="pricing-details-wrap"><h3 class="pricing-details-title">$1,800</h3><p class="pricing-details-content">per confirmed task</p></div><div service="button4" class="services-button-wrap">
-                          <a href="/contact" class="button-area w-inline-block">
+                          <a href="/contact" class="button-area w-inline-block" data-jc-action="go">
                             <div class="secondary-button-wrap large">
                               <div>Ask about a pilot</div>
                               <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" width="11" alt=""></div>
@@ -646,7 +725,10 @@
             </div>
           </div>
         </section>
-        <section class="integration-logo-section">
+        <section class="fx-03 integration-logo-section" data-fx="03"><div class="art">
+  <picture><source media="(max-width: 760px), (max-aspect-ratio: 1/1)" srcset="/fx/03-object-momentum-f8c39f2b/still-tall.webp" width="675" height="645"><img src="/fx/03-object-momentum-f8c39f2b/still-wide.webp" width="1920" height="1200" loading="lazy" alt="A pile of rolled drawings, binders, folders and reports, with an orange mark on one page."></picture>
+  <div class="area"></div>
+</div>
           <div class="w-layout-blockcontainer large-container w-container">
             <div class="jc-fields"><h2 class="section-title">The fields we work in</h2><div class="jc-fields-grid"><div class="jc-field-group"><h3 class="jc-field-title">Building and engineering</h3><p class="jc-field-list">Construction and cost estimating, architecture, electrical engineering, fire protection and life safety, HVAC and building systems, healthcare facilities</p></div><div class="jc-field-group"><h3 class="jc-field-title">Software and IT</h3><p class="jc-field-list">Software, network and IT risk, cybersecurity</p></div><div class="jc-field-group"><h3 class="jc-field-title">Business and finance</h3><p class="jc-field-list">Finance, data analytics, marketing, real estate, business strategy</p></div><div class="jc-field-group"><h3 class="jc-field-title">Operations and training</h3><p class="jc-field-list">Quality assurance, training and education, data entry and operations</p></div></div><div class="jc-fields-how"><h3 class="jc-field-title">How we do it:</h3><p>Every field runs the same way, using the documents people in that field work from.</p><p>We write up each wrong answer and what a professional would have caught.</p><p>With an eval machine, we do it again every quarter.</p></div></div>
           </div>
@@ -661,7 +743,7 @@
             </div>
             <div class="jc-example"><h3 class="jc-example-title">Example 1: The clinic water heater</h3><p class="jc-example-job"><strong>The job:</strong> A dental clinic is adding an electric tankless water heater under its sterilizer sink, and the submittal needs a yes or no.</p><blockquote class="jc-example-answer"><strong>A typical answer:</strong> "Approved. The unit fits the 24-inch sink cabinet with room for service clearance, its rated flow covers the sterilizer sink, and the listed model matches the specified type. No exceptions."</blockquote><p class="jc-example-wrong"><strong>Where it goes wrong:</strong> The outlets on that wall share a circuit with the staff room, and the panel schedule shows too little left on it to carry the heater.</p><ul class="jc-example-rubric"><li class="jc-met">Confirms the unit fits the cabinet with service clearance. <span class="jc-verdict">Met.</span></li><li class="jc-met">Confirms the flow rate covers the sink. <span class="jc-verdict">Met.</span></li><li class="jc-met">Confirms the model matches the specified type. <span class="jc-verdict">Met.</span></li><li class="jc-missed">Confirms the heater has a circuit that can carry it. <span class="jc-verdict">Missed.</span></li><li class="jc-missed">Asks for a dedicated circuit or a revised panel schedule. <span class="jc-verdict">Missed.</span></li></ul></div>
             <div secondary="button" class="features-button-wrap">
-              <a href="/demo" class="button-area w-inline-block">
+              <a href="/demo" class="button-area w-inline-block" data-jc-action="go">
                 <div class="secondary-button-wrap">
                   <div>See the examples</div>
                   <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
@@ -694,50 +776,23 @@
         </section>
         
         
-        <section class="cta-section">
-          <div class="w-layout-blockcontainer large-container w-container">
-            <div class="cta-area">
-              <div class="cta-logo-area">
-                <div class="cta-logo-wrap"><img src="/media/photos/P20-800.webp" loading="lazy" alt="Handwritten page with red pen edits and circled words, next to pens, crumpled paper and a pink notebook." srcset="/media/photos/P20-480.webp 480w, /media/photos/P20-800.webp 800w, /media/photos/P20-1200.webp 1200w" width="800" height="800"></div>
-              </div>
-              <div class="cta-whole-wrap">
-                <div class="cta-wrap">
-                  <h2 section="title" class="cta-title">Have a model you'd like <span class="jc-accent">tested</span>?</h2>
-                  
-                  <div class="cta-bottom-wrap">
-                    <div class="cta-sub-title-wrap">
-                      
-                    </div>
-                    <div class="cta-link-area">
-                      
-                      
-                      <div class="cta-line-divider"></div>
-                      <a href="mailto:hello@judgec.app?subject=Failure%20audit" class="cta-link-block w-inline-block">
-                        <div><img src="/images/CTA-Icon-02.svg" loading="lazy" width="25" height="19" alt="" class="cta-icon"></div>
-                        <div>hello@judgec.app</div>
-                      </a>
-                      <div class="cta-line-divider"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="cta-line-area">
-                <div class="cta-center-line-wrap right"></div>
-                <div class="cta-center-line-wrap left"></div>
-                <div class="cta-line-wrap top-right"></div>
-                <div class="cta-line-wrap top-left"></div>
-                <div class="cta-line-wrap bottom-right"></div>
-                <div class="cta-line-wrap bottom-left"></div>
-              </div>
-            </div>
-          </div>
-        </section>
+        <section class="fx-07" data-fx="07"><div class="stage">
+  <img class="still" src="/fx/07-hyperspace-tunnel-6f653bd0/tunnel.webp" alt="" width="1000" height="1000" loading="lazy">
+  <h2 class="ask">Have a model you'd like <span class="jc-accent">tested</span>?</h2>
+  <div class="page">
+    <h3>Failure audit</h3>
+    <p>A written failure analysis of your model in your field, with every run graded.</p>
+    <ul><li>The misses we found, grouped by kind</li><li>One command regrades every answer</li><li>Nothing from your audit goes on our site</li></ul>
+    <a class="book" href="/contact" data-jc-action="go">Book a failure audit</a>
+    <a class="mail" href="mailto:hello@judgec.app?subject=Failure%20audit">hello@judgec.app</a>
+  </div>
+</div></section>
         <section data-wf-component-id="57511b95-fe4e-9d6b-d9ec-9771015e6b6c" data-wf-variant-state="base">
           <div class="w-layout-blockcontainer large-container w-container">
             <div animate="card" class="footer-grid-wrap">
               <div class="w-layout-grid footer-grid"><div class="footer-widget-wrap jc-footer-brand"><a href="/" class="footer-logo-wrap w-inline-block w--current" aria-current="page">
           <div><img src="/media/judgec-lockup-white.png" alt="JudgeC" class="jc-logo-lockup" width="358" height="72"></div>
-        </a><p class="jc-footer-line">Judge C LLC builds evaluation tasks that frontier models get wrong, and runs the private machine that makes them.</p><a class="jc-footer-mail" href="mailto:hello@judgec.app?subject=Failure%20audit">hello@judgec.app</a><div class="jc-footer-cta"><a href="/contact" class="button-area w-inline-block">
+        </a><p class="jc-footer-line">JudgeC builds evaluation tasks that frontier models get wrong, and runs the private machine that makes them.</p><a class="jc-footer-mail" href="mailto:hello@judgec.app?subject=Failure%20audit">hello@judgec.app</a><a class="jc-footer-social" href="https://www.linkedin.com/company/144304980" target="_blank" rel="noopener"><img src="/media/linkedin.svg" alt="JudgeC on LinkedIn (opens in a new tab)" width="24" height="24"></a><div class="jc-footer-cta"><a href="/contact" class="button-area w-inline-block" data-jc-action="go">
                       <div class="secondary-button-wrap">
                         <div>Book a failure audit</div>
                         <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
@@ -839,7 +894,7 @@
   <script src="/vendor/gsap/ScrollTrigger.min.js?v=b0b14d67b5" type="text/javascript"></script>
   <script src="/vendor/gsap/SplitText.min.js?v=419f7027a5" type="text/javascript"></script>
   <script src="/vendor/gsap-init.js?v=6532dce27f" type="text/javascript"></script>
-<div class="jc-bar"><a href="/contact" class="button-area w-inline-block">
+<div class="jc-bar"><a href="/contact" class="button-area w-inline-block" data-jc-action="go">
                       <div class="secondary-button-wrap">
                         <div>Book a failure audit</div>
                         <div><img src="/images/Lite-Arrow-Icon.svg" loading="lazy" alt=""></div>
@@ -862,5 +917,5 @@
                           <div class="button-horizontal-line"></div>
                         </div>
                       </div>
-                    </a></div><script src="/motion.js?v=198196f864" type="text/javascript"></script><script src="/consent.js?v=920660251f" type="text/javascript"></script></body>
+                    </a></div><script src="/motion.js?v=5573489403" type="text/javascript"></script><script src="/consent.js?v=5eabe0be36" type="text/javascript"></script></body>
 </html>

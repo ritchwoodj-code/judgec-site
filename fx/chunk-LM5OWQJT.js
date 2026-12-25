@@ -1,0 +1,1 @@
+function u(m,{signal:a,fail:f,slower:s}){let e=0,r=0,t=0;function n(i){if(e=0,a.aborted)return;let o=r?i-r:1e3/60;if(r=i,t=o>34?t+1:Math.max(0,t-.25),t>40&&(t=0,!s?.()))return f("slow frames");m(Math.min(o,50)/1e3)?e=requestAnimationFrame(n):r=0}return a.addEventListener("abort",()=>cancelAnimationFrame(e)),()=>{!e&&!a.aborted&&(e=requestAnimationFrame(n))}}export{u as a};
